@@ -68,7 +68,7 @@ Before you tag a step, end its `NOTES.md` with three lines, in your own words. T
 2. **Hard:** what was hard, and how you got past it.
 3. **Next on my own:** one thing you will learn next, by yourself, with where you will learn it.
 
-Here is an example from step 3:
+Here is an example from step 5:
 
 > **Learned:** a scheduled run remembers only what is in its files, not what we said in the chat.
 > **Hard:** my first reminder list included an invoice the customer had disputed. I caught it by checking each line against policy 5.1, and added the rule to my brief.
