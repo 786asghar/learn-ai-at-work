@@ -8,7 +8,15 @@ Diagnose a failed run from its record, fix one thing and make the fix last, then
 
 > ⏱️ **About 7 to 9 hours**, including the reading and the transfer challenge. Good places to pause: after instruction 4, after instruction 6, after instruction 8, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 5 to 7 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [11.2 Where a failure lives: five causes, cheapest first](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/where-a-failure-lives/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, read it all.
+
+> 🌍 **This step takes you outside Copperleaf.** Instruction 9, the transfer challenge, is required: you do a job from another field (marketing, HR, project management or operations), on inputs you make up from scratch, with its own brief, review contract and envelope. It is the bootcamp's proof that you learned the method, not just Copperleaf.
+
 > 🧭 **Your prompts in this step: Construct.** For each task, the step says what your prompt must ask for. Write the prompt yourself first, then open the example under it, compare, and use whichever is better. Every good prompt here names its files, the as-of date where it matters, where to save, and ends with *never commit or push*; anything that drafts for a customer adds *draft only, send nothing*. Keep the prompts you wrote in `NOTES.md`.
+
+> 🎯 **The AI skill in this step:** diagnosing a failed AI run from its record, fixing the cheapest cause first, and making the fix last. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -19,6 +27,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [11.3 Fix one thing, and make the fix last](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/three-levers/): the fix and the rerun.
 - [11.4 Check a quiet run in your own app](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/both-ai-vendors/): reading a run's record in each app.
 - [Lab 11: where each failure lives](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/lab/): the book's version of this step. The Copperleaf version below replaces it.
+- [Automating Repeatable Processes with AI](https://agentfactory.panaversity.org/automating-repeatable-processes/overview/) (optional, for the transfer challenge): a case study of the same method carried outside receivables, into a team process with named gates, a ladder from manual to automated work, and a playbook you can follow.
 - [Check yourself](https://agentfactory.panaversity.org/managing-ai-workers/when-the-worker-goes-wrong/check-yourself/): the final round, with a score for each exam domain. Do it on your own, without AI help, when you finish the step: your submission checklist asks for its scores.
 
 ## Why this step matters
@@ -77,7 +86,7 @@ These files belong to the bootcamp. Read them, but don't change them.
 I'm doing Step 23 of the bootcamp. Copy these into step-23-when-it-goes-wrong/work/, unchanged. From step-22-governance/work/: role-contract.md and the ksor folder. From step-21-recurring-work/work/: brief.md, review-contract.md and authority-envelope.md. Never commit or push.
 ```
 
-**2. Stop and hold.** The first move is to stop the run and hold its output. Write at the top of `work/incident.md` what you'd do in Copperleaf's real world: the drafted hold notice and reminders are held, not sent, and Rosa is told. If you set up any scheduled task in steps 3, 15 or 21 that still runs, pause it now in the app ([Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) says where tasks live).
+**2. Stop and hold.** The first move is to stop the run and hold its output. Write at the top of `work/incident.md` what you'd do in Copperleaf's real world: the drafted hold notice and reminders are held, not sent, and Rosa is told. If a task you set up in an earlier step still runs, pause it now in the app. The likely one is step 21's Monday report, in your cloud project ([Finding things in the apps](../step-00-readiness-check/README.md#a-scheduled-task) says where tasks live).
 
 **3. Read the record before you change anything.** Write a prompt that has Claude read the three files in `failed-run/` as a report, using chapter 11.1. Your prompt works if Claude changes nothing, quotes the record, and can tell you whether the run worked or only ran.
 
@@ -90,13 +99,13 @@ Read the three files in step-23-when-it-goes-wrong/failed-run/ as a report; don'
 
 </details>
 
-**4. Find where the failure lives, cheapest first.** Write a prompt that finds the cause, using chapter 11.2. Your prompt works if the possible causes are checked cheapest first, each ruled out or confirmed with evidence from the record, and the accounts the run got wrong are checked against the source files and your step 2 `figures.csv`.
+**4. Find where the failure lives, cheapest first.** Write a prompt that finds the cause, using chapter 11.2. Your prompt works if the possible causes are checked cheapest first, each ruled out or confirmed with evidence from the record, and the accounts the run got wrong are checked against the source files and your step 4 `figures.csv`.
 
 <details>
 <summary>Compare with an example prompt</summary>
 
 ```text
-Using chapter 11.2's five causes (the brief, the inputs, tools and permissions, capacity, task fit), check each one against the record, cheapest first, and say for each: ruled out, or the cause, with the evidence. Then answer: which accounts did the run get wrong, and what would the right result have been? Check the right result against copperleaf/customers.csv, the policy and step-02-three-deliverables/work/claude/figures.csv.
+Using chapter 11.2's five causes (the brief, the inputs, tools and permissions, capacity, task fit), check each one against the record, cheapest first, and say for each: ruled out, or the cause, with the evidence. Then answer: which accounts did the run get wrong, and what would the right result have been? Check the right result against copperleaf/customers.csv, the policy and step-04-three-deliverables/work/claude/figures.csv.
 ```
 
 </details>
@@ -171,6 +180,16 @@ Commit the brief and review contract in GitHub Desktop before you run it, as you
 - [ ] **It worked, not just ran.** The rerun's holds and reminder stages are right.
 - [ ] **The fix lasts.** It is in the brief, the KSoR and both projects, and in the contract's change log.
 - [ ] **The method travels.** The transfer job's inputs are made up from scratch, its review contract was committed before the run, and every claim in its output is traced or marked unverified.
+
+### Good, weak and failed: compare your own work
+
+These examples describe a made-up failure, not the one in your `failed-run/` folder, so they show the standard of a diagnosis without giving its answer. Compare your own `incident.md` with them before you tick the boxes above.
+
+| | The diagnosis in `incident.md` | Why |
+| --- | --- | --- |
+| ✅ Good | "10:02: stopped the weekly job and held its drafts. Record, step 5: the run read last week's bank file, because this week's arrived after the run started. Causes, cheapest first: the brief (asks for this week's file: fine), **the inputs (the cause: the file was late)**, then the tools and permissions, the capacity and the task's fit, each ruled out with evidence. One change: the job now stops and reports if this week's file isn't there. Rerun with the right file: every reminder stage checked by me." | Stops first, quotes the record, checks every cause with evidence, changes one thing, and checks that the rerun worked, not just that it ran |
+| ⚠️ Weak | "Something was wrong with the data. Fixed it, and the rerun is fine." | No record quoted and no cause named, so nobody can tell whether the same failure will come back |
+| ❌ Failed | "Changed the brief, the skill and the model at once. The rerun finished without errors." | Three changes, so nobody knows which one mattered. And "finished without errors" is a run, not a check that it worked |
 
 ## Practice questions
 
