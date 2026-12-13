@@ -110,6 +110,16 @@ This bootcamp, **Put AI Workers to Work**, teaches knowledge workers, starting f
 
 Why a bootcamp, and not just the book? Many learners find the PCAO-F exam hard, because reading alone isn't enough: you forget what you don't practise. The philosophy below explains how the class turns that into practice.
 
+## How you learn: Read, Build, Defend
+
+This bootcamp is taught with the **Panaversity AI Learning Framework (PALF): Read, Build, Defend**:
+
+- **Read** the book at home, before class, for understanding.
+- **Build** the step in class and at home, in your own fork, for skill.
+- **Defend** your work, through the book's Check yourself round, project defences and grading against a public rubric, for proof.
+
+That is why the classes follow the steps, not the book's chapters. The reading moves home, and class time goes to building, where the instructor helps most. Come to class having read, or you will spend it catching up instead of building. [The Panaversity AI Learning Framework](ai-learning-framework.md) explains each stage for this bootcamp.
+
 ## Our philosophy: learn by doing
 
 You can't learn to drive by reading about driving; you learn by driving. Reading about AI is the same: it gives you the words, but not the skill of handing a job to an AI and judging what comes back. That skill comes only from doing the work, getting it wrong, checking it and fixing it.
@@ -180,14 +190,14 @@ Your work stays in your own fork. Never open a pull request to the bootcamp's re
 - **Class opens with a recall and a short concept talk.** The instructor asks what you remember from last class, then spends 10 to 15 minutes on the new words and big ideas, with a Copperleaf example. If you didn't read, a few **book catch-up** slides give you the minimum, but they are not enough to do the work well: read before you come.
 - **In class, you do the work.** You do the step's work in your own Claude thread. The instructor shows how to check it: trace every figure and claim to Copperleaf's files, test a limit instead of trusting it, and write the checks before the run. Then you swap seats and check a classmate's work the same way.
 - **The class works through a few practice questions together.** The instructor picks homework questions that students find hard and explains the deciding clue in each.
-- **Every class ends with a commit.** Nobody leaves until their work is checked, committed and pushed in GitHub Desktop. Each finished step is tagged `step-NN-done`.
+- **Every class ends with a check and a commit.** Before the class ends, check, commit and push the work done in class in GitHub Desktop where you can. If you need more time, agree a completion plan with your instructor. Each finished step is tagged `step-NN-done`.
 - **The rest is done at home:** work the class didn't finish, the book's Check yourself round with a score for each domain, the step's practice questions without AI, the reflection in NOTES.md, and the reading for the next class.
 - **Help fades as your skill grows.** In classes 1 to 6 the instructor shows the first prompt of each step. In classes 7 to 10 you adapt the prompts, in class 11 you write your own, and in classes 12 and 13 you work on your own.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/class-rhythm-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="../assets/class-rhythm-light.png">
-  <img src="../assets/class-rhythm-light.png" alt="One class: read the Learn first lessons at home; in class, do the job in Claude and learn to check it; nobody leaves until the work is checked, committed and pushed; after class, finish the work, the Check yourself round, the practice questions without AI and the reflection. The instructor’s help fades: shown prompts in classes 1 to 6, adapted prompts in 7 to 10, your own prompts in 11, on your own in 12 and 13." width="100%">
+  <img src="../assets/class-rhythm-light.png" alt="One class: read the Learn first lessons at home; in class, do the job in Claude and learn to check it; the class ends with a check, a commit and a push, or an agreed completion plan; after class, finish the work, the Check yourself round, the practice questions without AI and the reflection. The instructor’s help fades: shown prompts in classes 1 to 6, adapted prompts in 7 to 10, your own prompts in 11, on your own in 12 and 13." width="100%">
 </picture>
 
 **ChatGPT is optional, and skipped in class.** Every step ends with an optional part that repeats the job in ChatGPT. It earns no points, so class time goes to Claude only; do it at home if you want the extra practice. Where a step asks for a second AI's opinion, a fresh Claude chat that hasn't seen the work is enough.
