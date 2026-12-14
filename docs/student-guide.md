@@ -341,21 +341,23 @@ A Pro mark means some part of the class uses a Pro feature; each class's Claude 
 
 **Deliverables:** Claude Desktop and GitHub Desktop installed and signed in; your fork cloned with GitHub Desktop; a Claude project on that folder with the standing instruction "never commit or push"; Step 00's NOTES.md with the seven check results; the first commit, pushed.
 
-**Description:** The class starts with the two apps everything else runs on. You install Claude Desktop and GitHub Desktop and sign in, creating your Claude and GitHub accounts as you go (A1, A2, A5). Your first job is done straight away in Claude Desktop. You paste in Copperleaf's meeting notes and ask for an action plan and a follow-up email. Then you check it line by line and find the mistake hidden in the notes. The four safety ideas follow from that one job. The rest of the class is setup done together on the projector: fork the bootcamp (A3), clone it with GitHub Desktop (A4), let Claude make files (A6), and create the Claude project (A7). The seven short checks are done at home. Setup is where beginners give up when alone, so ask a helper as soon as you are stuck.
+**Before class:** Step 00's [pre-work checklist](../step-00-readiness-check/README.md#first-accounts-and-apps) (about 1 hour): create your GitHub and Claude accounts, install GitHub Desktop and Claude Desktop, and fork and clone the bootcamp (A1 to A5; A6, file creation, is on by default). If you get stuck, note where and bring it to class.
 
-**In class:** the installs and the meeting-notes job; then GitHub basics, learned by doing them on your own fork: fork, clone, the Claude project (or the free-route setup, A9), meeting your coordinator (Step 00's check 7: a quick question, two threads at once, steering one thread), and one full round of change, read, commit and push. This is the heaviest class for beginners, and it may be split over two meetings.
+**Description:** The class starts with the two apps you installed at home. Your first job is done straight away in Claude Desktop. You paste in Copperleaf's meeting notes and ask for an action plan and a follow-up email. Then you check it line by line and find the mistake hidden in the notes. The four safety ideas follow from that one job. Then you create the Claude project together (A7) and take the seven short checks in class, because checking is the skill this bootcamp is built on: Claude answers, and you check its evidence. Anyone whose pre-work got stuck is fixed first by a helper.
+
+**In class:** fixing any stuck pre-work, and the meeting-notes job; then the Claude project (or the free-route setup, A9), the seven checks with meeting your coordinator (Step 00's check 7: a quick question, two threads at once, steering one thread), and one full round of change, read, commit, tag and push. This is the heaviest class for beginners, and it may be split over two meetings.
 
 **GitHub basics, one word at a time.** Each word is taught at the moment you do it, not in a lecture:
 
 | Word | What it means | When you do it in class 1 |
 | --- | --- | --- |
 | Repository (repo) | A project's folder of files, with the full history of every change | You open the bootcamp's repository on GitHub |
-| Fork | Your own copy of someone else's repository, on GitHub | You click **Fork** |
-| Clone | A copy of your fork on your own computer, linked to GitHub | You clone it in GitHub Desktop |
+| Fork | Your own copy of someone else's repository, on GitHub | You clicked **Fork** in the pre-work; in class you find your fork on GitHub |
+| Clone | A copy of your fork on your own computer, linked to GitHub | You cloned it in the pre-work; in class Claude works in that folder |
 | Change (diff) | What changed in a file since it was last kept, line by line | You read Claude's first file in GitHub Desktop |
 | Commit | Keeping a checked set of changes, with a short summary | You make your first commit |
 | Push | Sending your commits from your computer to your fork on GitHub | You push and see the commit on GitHub |
-| Tag | A name on one commit, such as `step-00-done`, that marks a finished step | You see how a tag is made, then tag step-00-done at home when Step 00 is finished |
+| Tag | A name on one commit, such as `step-00-done`, that marks a finished step | You tag step-00-done when Step 00's checks are recorded |
 | Sync | Bringing the bootcamp's latest version into your fork, then your computer | You see the Sync fork button, used before every step |
 
 The book's [Appendix: versions and pull requests](https://agentfactory.panaversity.org/appendices/claude-and-chatgpt-2/appendix-versions-and-pull-requests/) is the home reading for these words.
@@ -374,7 +376,7 @@ The book's [Appendix: versions and pull requests](https://agentfactory.panaversi
 
 Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#finding-things-in-the-apps) gives the click paths for the rest.
 
-**At home:** the seven checks of Step 00, Part B, each with its own short test; the results in NOTES.md, committed, tagged step-00-done and pushed; then the reading for class 2.
+**At home:** close any gaps from the checks (read the pages listed under each one you missed, take its test again, and update NOTES.md); then the reading for class 2.
 
 **Claude plan:** free, except Pro for the Claude project on the folder (A7). Check that your project has the new coordinator; if not, join the [waitlist](https://claude.com/form/projects) and use the [stand-in](../step-00-readiness-check/README.md#no-coordinator-yet-the-stand-in) until it arrives. Without Pro, you set up the free route (A9).
 
