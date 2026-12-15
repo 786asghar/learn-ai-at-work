@@ -26,7 +26,7 @@ This bootcamp prepares you for the exam; it doesn't replace it. "Main" is the st
 | Skill | Main (instr.) | Evidence | Also | How it is assessed |
 | --- | --- | --- | --- | --- |
 | Capability Selection | 14 (5) | `step-14-role-contract/work/feature-choices.md` | 4, 5, 13 (2), 26 (7, part A) | Step 14 grade |
-| Model and Effort Selection | 1 (10, 11) | `step-01-what-ai-actually-is/work/model-choices.md` | 3 (4) | Step 1 grade; `NOTES.md` in step 3 |
+| Model and Effort Selection | 1 (8, 9) | `step-01-what-ai-actually-is/work/model-choices.md` | 3 (4) | Step 1 grade; `NOTES.md` in step 3 |
 | Context and Memory Management | 20 (7) | `step-20-knowledge-and-state/work/memory-and-sources.md` | 7 (6), 1 (6), 11 (5), 12 (8) | Step 20 grade and defence |
 
 ## Domain 4: Workflow Design and Integration (18%)
