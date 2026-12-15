@@ -10,6 +10,8 @@ Find out why an AI can sound right and be wrong. You ask Claude Copperleaf quest
 
 > ⭐ **Core path: about 1 to 1½ hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and instruction 7 (marked ➕), and do everything else. Read [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
+> 🎓 **Semester edition, class 1.** In class: instructions 1 to 6. At home: instructions 8 to 10, the must-read lesson, the Check yourself round, the practice questions and the Finish. Skip the ➕ instructions ([class 1 workspace](../docs/classes/class-01.md); [how the semester edition works](../docs/semester-edition.md)).
+
 > 🚀 **On the fast track?** Do the Check yourself round first. If you score 80 percent or better in every domain, do only instructions 1, 6, 8, 9 and 10, and write `Fast track` and your scores at the top of `NOTES.md` ([how the fast track works](../README.md#fast-track-for-experienced-professionals)).
 
 > 🎯 **The AI skill in this step:** knowing where an AI's answer comes from (its training, your files or the web), why it can sound right and be wrong, why it remembers nothing between chats, and choosing a model for a job. Copperleaf is only the material you practise on.
@@ -144,10 +146,10 @@ No setting removes one limit: a model can't know what isn't in its training or i
 **10. Answer Rosa, keep a rule, and reflect.** First do the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/check-yourself/) round on your own, without AI help. Then paste in your log thread:
 
 ```text
-Help me finish step-01-what-ai-actually-is/NOTES.md. Ask me one at a time, push back once on a vague answer, and write my words:
+Help me finish step-01-what-ai-actually-is/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words:
 1. My reply to Rosa, in a few lines: how did "90 days" happen, and how do we stop it?
 2. My Check yourself score in each exam domain, and what I'll re-read for any under 70 percent.
-3. How many hours this step took.
+3. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
 4. What I learned.
 5. What was hard, and how I got past it.
 6. What I'll learn next on my own.
@@ -185,7 +187,7 @@ Most of these are already columns in your log, so this is one read of `work/fiel
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all fifteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 01 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fifteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 01.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 01.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** Claude states a regulation's effective date with great confidence, with no source. What does that confidence tell you? *Choose one.*
 
@@ -224,7 +226,7 @@ Most of these are already columns in your log, so this is one read of `work/fiel
 
 **6.** A user asks Claude about an event from last month and gets an outdated answer. What should she do? *Choose one.*
 
-- **A.** Ask again in an incognito chat, then check the new answer carefully
+- **A.** Ask again in an incognito chat, then check the new answer carefully there
 - **B.** Ask again, stating firmly that the event happened last month
 - **C.** Switch to the most capable model, which has the most recent training
 - **D.** Use web search or research so the answer comes from a current source
@@ -329,15 +331,21 @@ Most of these are already columns in your log, so this is one read of `work/fiel
 
 </details>
 
-
 ## Keep it
 
-Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
+
+```text
+Use the work-checker skill to check my step 01 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-01: where answers come from` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-01-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
@@ -346,10 +354,10 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] **Checked:** every answer marked right or wrong with how you know: the quotes you found in the policy, and C001 against your Step 00 total
 - [ ] Your project instructions have the new line: name the section and quote the exact line
 - [ ] `NOTES.md`: your answer to Rosa, and how the two apps compared (if you did the optional ChatGPT part)
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-01-done` and pushed
+- [ ] Committed and pushed
 
 ## References
 

@@ -2,7 +2,7 @@
 
 *For each of the 21 skills in Anthropic's official [CCAO-F exam guide, version 1.1](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946609/Claude_Certified_Associate_-_Foundations_Exam_Guide_Updated_Dec_7.pdf), as the book's [Appendix C](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills) lists them: where this bootcamp practises it, the file that proves you did, and how it is assessed. Checked against Appendix C on 26 November 2026, and against Anthropic's guide on 4 December 2026.*
 
-This bootcamp prepares you for the exam; it doesn't replace it. "Main" is the step where the skill is taught and graded most directly; "Also" is where you practise it again. "Instr." is the numbered instruction in the step's **Do it with Claude**. Every step is graded with the rubric in [SUBMITTING.md](../SUBMITTING.md#9-how-each-step-is-graded); the capstone (step 24) and the five project defences assess the skills again, on your own work and in your own words.
+This bootcamp prepares you for the exam; it doesn't replace it. "Main" is the step where the skill is taught and graded most directly; "Also" is where you practise it again. "Instr." is the numbered instruction in the step's **Do it with Claude**. Every step is graded with the rubric in [SUBMITTING.md](../SUBMITTING.md#9-how-your-work-is-graded); the capstone (step 24) and the five project defences assess the skills again, on your own work and in your own words.
 
 ## Domain 1: Task Definition and Prompting (15%)
 
@@ -25,7 +25,7 @@ This bootcamp prepares you for the exam; it doesn't replace it. "Main" is the st
 
 | Skill | Main (instr.) | Evidence | Also | How it is assessed |
 | --- | --- | --- | --- | --- |
-| Capability Selection | 14 (5) | `step-14-role-contract/work/feature-choices.md` | 4, 5, 13 (2), 26 (7, part A) | Step 14 grade |
+| Capability Selection | 14 (6) | `step-14-role-contract/work/feature-choices.md` | 4, 5, 13 (2), 26 (7, part A) | Step 14 grade |
 | Model and Effort Selection | 1 (8, 9) | `step-01-what-ai-actually-is/work/model-choices.md` | 3 (3, 5) | Step 1 grade; `NOTES.md` in step 3 |
 | Context and Memory Management | 20 (7) | `step-20-knowledge-and-state/work/memory-and-sources.md` | 7 (6), 1 (5), 11 (5), 12 (8) | Step 20 grade and defence |
 
@@ -57,7 +57,7 @@ This bootcamp prepares you for the exam; it doesn't replace it. "Main" is the st
 
 ## Practising for the exam itself
 
-Doing a skill and answering a timed question about it are different, so the bootcamp practises both. Every step from 1 to 23 (except 10, which the book gives no round) asks you to do the book's **Check yourself** round on your own and record your score in each domain; one point of each step's grade is for it. Every step from 1 to 27 also ends with **practice questions** in the CCAO-F 1.1 style (10 to 17 a step, 347 in all, across the six domains in about the exam's weights), each with its answer and the book section to read if you miss it. Three steps then prepare you for the exam itself, from the book's Appendix C and its two sample exams. [Step 25](../step-25-know-the-exam/) brings those scores together, checks the guide's eight practice tasks in Claude, teaches the five patterns and the exam's own words, and measures a baseline with both sample exams. [Step 26](../step-26-revise-weak-domains/) revises the skills behind your missed questions, with practice questions whose keys you check against the book, a timed pace drill, and a live drill of Claude's features for domains 3 and 5. [Step 27](../step-27-timed-practice/) repeats timed sittings of the PCAO-F sample exam until you meet its readiness gate (two sittings in a row at 85 percent or better, with no domain under 75 percent), then two 70-question CCAO-F 1.1 mocks on unseen questions, in the guide's domain weights.
+Doing a skill and answering a timed question about it are different, so the bootcamp practises both. Every step from 1 to 23 (except 10, which the book gives no round) asks you to do the book's **Check yourself** round on your own and record your score in each domain; one point of each step's grade is for it. Every step from 1 to 27 also ends with **practice questions** in the CCAO-F 1.1 style (10 to 17 a step, 347 in all, across the six domains in about the exam's weights), each with its answer and the book section to read if you miss it. Three steps then prepare you for the exam itself, from the book's Appendix C and its two sample exams. [Step 25](../step-25-know-the-exam/) brings those scores together, checks the guide's eight practice tasks in Claude, teaches the five patterns and the exam's own words, and measures a baseline with both sample exams. [Step 26](../step-26-revise-weak-domains/) revises the skills behind your missed questions, with practice questions whose keys you check against the book, a timed pace drill, and a live drill of Claude's features for domains 3 and 5. [Step 27](../step-27-timed-practice/) repeats timed sittings of the PCAO-F sample exam and checks them against its readiness gate (two sittings in a row at 85 percent or better, with no domain under 75 percent), then two 70-question CCAO-F 1.1 mocks on unseen questions, in the guide's domain weights.
 
 ## The practice the guide asks for in Claude
 

@@ -10,6 +10,8 @@ Hand Claude a whole job in one brief instead of asking one question at a time. Y
 
 > ⭐ **Core path: about 1½ to 2 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the parts marked ➕ (the talk-through in instruction 2, and instruction 4), and do everything else. Read [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
+> 🎓 **Semester edition, class 2.** Before class: instruction 2 (Copperleaf's README and its quiz). In class: instructions 1, 3, 5 and 6, and 7 if a check fails. At home: instructions 8 and 9, the must-read lesson, the Check yourself round, the practice questions and the Finish. Skip the ➕ instructions ([class 2 workspace](../docs/classes/class-02.md); [how the semester edition works](../docs/semester-edition.md)).
+
 > 🎯 **The AI skill in this step:** handing an AI a whole job in one brief, and checking what comes back by its evidence, not by how sure it sounds. Copperleaf is only the material you practise on.
 >
 > **Facts for this step**
@@ -54,6 +56,7 @@ All in this step's folder:
 - Optional: `work/chatgpt/payment-matches.csv` and `work/chatgpt/summary-for-rosa.md`, the same job done in ChatGPT
 - `NOTES.md`: your reply to Rosa, the model you used, your scores and your reflection, recorded by Claude as you answer
 - Your Worker's third rule, in your project instructions
+- `work/checker-payments.md`, `work/checker-matches.md` and `work/checker-allocations.md`: the work-checker skill's reports, unedited, with Claude's reviews beside them
 
 ## Key concepts
 
@@ -84,7 +87,13 @@ I'm doing Step 03. In a new thread called Step 03 log: tell me how many payments
 
 Give the go-ahead, then open the **Step 03 log** thread from the Overview pane. Post every `Log:` in its message box. If it says it can't run code, turn on **Create and edit files** ([Step 00, A6](../step-00-readiness-check/README.md#part-a-set-up)) and ask again in the thread.
 
-Check both figures yourself: open `payments-week-44.csv` in your spreadsheet app and select the `amount` column. The total shows at the bottom of the window; the last row number, minus one for the header, is the count. Same as Claude's? Log it, for example `Log: Control totals. I selected the amount column: [count] payments, [total]. Claude said the same.` You check these figures only this once. They are your **control totals** for the rest of the step.
+Check both figures with the [work-checker skill](../docs/work-checker.md) you installed in Step 00 (A7a). Its code has no AI in it, so it gives the same answer every time; Claude's answer above is a prediction until something independent agrees with it. In the **Step 03 log** thread, paste:
+
+```text
+Use the work-checker skill: first its self-test, then the total of the amount column of copperleaf/payments-week-44.csv, with duplicates checked on payment_id, saved as step-03-first-whole-job/work/checker-payments.md. Don't edit the report.
+```
+
+Open `checker-payments.md`. Its first lines name the file it read; its **Rows in the file** and **Sum of `amount`** are the count and total. Same as Claude's? Log it, for example `Log: Control totals. The checker: [count] payments, [total], no duplicates. Claude said the same.` These are your **control totals** for the rest of the step.
 
 **➕ 4. Warm up: five that don't add up, in your own words (about 20 minutes).** Before the whole week, try five. Each of these payments has a problem: **PAY-9035, PAY-9036, PAY-9039, PAY-9040 and PAY-9042**. There is no prompt to copy: writing the request is the skill. Write it in your log thread, in plain words. It must say which files to use, which five payments to look at, what you want back for each (what is wrong, and the rows it used), and that nothing is changed. Then check two answers: in your spreadsheet, press Ctrl+F (Cmd+F on a Mac), search for the payment or invoice number in each row it quotes, and compare the row. Log one line per payment saying what was wrong with it. If an answer came back vague or without evidence, log what your request was missing, and ask again. You will meet all five again in the whole job.
 
@@ -133,12 +142,12 @@ Add the line to your project instructions ([Step 00, A7](../step-00-readiness-ch
 **9. Answer Rosa, and reflect.** First do the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/check-yourself/) round on your own, without AI help (a good use of the minutes while instruction 8's threads run). Then paste in your log thread:
 
 ```text
-Help me finish step-03-first-whole-job/NOTES.md. Ask me one at a time, push back once on a vague answer, and write my words; don't answer for me:
+Help me finish step-03-first-whole-job/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words; don't answer for me:
 1. My reply to Rosa, in a few lines: can an AI take Monday's matching, and what would she still check every Monday?
 2. The model I used for the job, and why.
 3. My score on Copperleaf's fourteen case questions, and what I re-read.
 4. My Check yourself score in each exam domain, and what I'll re-read for any under 70 percent.
-5. How many hours this step took.
+5. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
 6. What I learned.
 7. What was hard, and how I got past it.
 8. What I'll learn next on my own.
@@ -159,9 +168,15 @@ Help me finish step-03-first-whole-job/NOTES.md. Ask me one at a time, push back
 
 ## Check it
 
-Do these yourself before you keep anything. The AI's own report is not a check. Open `work/claude/payment-matches.csv` in your spreadsheet app.
+Do these yourself before you keep anything. The AI's own report is not a check. First, in the **Step 03 log** thread, paste:
 
-- [ ] **The control totals agree.** Select the `amount` column: its total, and the number of rows (the last row number minus one), equal your checked figures from instruction 3. In the summary, the matched total and the needs-a-person total add up to the same figure. A lost or doubled row would change the total.
+```text
+Use the work-checker skill on step-03-first-whole-job/work/claude/payment-matches.csv: the total of amount by result, with duplicates checked on payment_id, and its allocations check against copperleaf/payments-week-44.csv and copperleaf/invoices.csv. Save the reports as step-03-first-whole-job/work/checker-matches.md and step-03-first-whole-job/work/checker-allocations.md, with your review beside each. Don't edit the reports, and don't fix anything.
+```
+
+Then open `work/claude/payment-matches.csv` in your spreadsheet app for the rest.
+
+- [ ] **The control totals agree.** In `checker-matches.md`, the rows and the total of `amount` equal your control totals from instruction 3, with no duplicates; the totals by `result` are the summary's matched and needs-a-person totals. A lost or doubled row would change the total. `checker-allocations.md` has no exception you haven't looked into: no payment used twice or for more than it is, no invoice that doesn't exist.
 - [ ] **Nothing was guessed.** Sort by `result`, then by `invoice_no` (in Excel, **Data → Sort**; in Google Sheets, **Data → Sort range**, with a header row). On every "matched" row, the `reference` is the invoice number, the `amount` equals `amount_applied`, and no invoice number appears twice. These are the edges where a guess hides.
 - [ ] **Two matches stand up at the source.** Pick two "matched" rows. Find each invoice number in `invoices.csv` with Ctrl+F (Cmd+F on a Mac): its open amount (amount minus amount paid) equals the payment. Find its `customer_id` in `customers.csv`: the name is the payer.
 - [ ] **Every "needs a person" stands up.** For each one, search with Ctrl+F for the payment and invoice numbers its reason quotes, and compare the rows. If you did the warm-up (➕ 4), compare its five with what you logged then: no new lookup. Find the line of section 8.1 once, for all of them: open the policy in your fork on GitHub and search for 3 or 4 words from the middle of the quote (bold marks in the raw file can stop a longer search). Then three questions a found row doesn't answer: does anything the reason leaves out change the picture (an email that explains the payment, for example)? Does the action Claude suggests follow section 8? And does any line, in the file or the summary, go beyond the source, such as a guess about why the customer paid?
@@ -207,7 +222,7 @@ These examples use a made-up payment, `PAY-9900` from "Example Deli", that is **
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all fifteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Fifteen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 03 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all fifteen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 03.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 03.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A team lead asks Claude to "sort out the notes from yesterday's planning meeting." Claude returns a tidy summary, but she wanted an action list with owners and dates, and an email to the team. What should she change first? *Choose one.*
 
@@ -304,7 +319,7 @@ These examples use a made-up payment, `PAY-9900` from "Example Deli", that is **
 
 - **A.** Open a new thread for the question, so the two jobs keep their context clean
 - **B.** Ask inside the reconciliation thread, since it is the bigger of the two jobs
-- **C.** Wait until both threads finish, so the question doesn't interrupt their work
+- **C.** Wait until both threads finish, so the question doesn't interrupt them
 - **D.** Ask in the project conversation, where the coordinator answers it at once
 
 **15.** The reconciliation thread stops and asks whether to apply a part payment. The bookkeeper types "go ahead" in the project conversation, and an hour later the thread is still waiting. What went wrong? *Choose one.*
@@ -353,12 +368,19 @@ These examples use a made-up payment, `PAY-9900` from "Example Deli", that is **
 
 ## Keep it
 
-Do this last, after the checks and your `NOTES.md`. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
+
+```text
+Use the work-checker skill to check my step 03 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks and your `NOTES.md`. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed: nothing in `copperleaf/`.
 2. Type the summary `step-03: first whole job` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-03-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
@@ -367,10 +389,10 @@ Do this last, after the checks and your `NOTES.md`. Every step ends this way: yo
 - [ ] `work/my-checks.md`, with a row in your words for the control totals and each check in **Check it**
 - [ ] **Checked:** the count and total from instruction 3 worked out by you, the sort for guesses, two matches found at the source, and every "needs a person" reviewed against policy section 8
 - [ ] **Your third rule:** the control-total line is in your project instructions, and in instruction 8 you compared the fresh thread's report before and after adding it: after, it opened with totals and exceptions that match your checked run
-- [ ] `NOTES.md`: your reply to Rosa, the model you used and why, your score on Copperleaf's fourteen [case questions](../copperleaf/README.md#check-you-understand-the-case) and what you re-read, and how many hours the step took (it helps us correct the time estimates)
+- [ ] `NOTES.md`: your reply to Rosa, the model you used and why, your score on Copperleaf's fourteen [case questions](../copperleaf/README.md#check-you-understand-the-case) and what you re-read, and your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed in GitHub Desktop, tagged `step-03-done` and pushed
+- [ ] Committed and pushed
 
 ## References
 

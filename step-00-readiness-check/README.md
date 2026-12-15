@@ -6,6 +6,8 @@ Set up your accounts, apps and Claude project, then take seven short checks of t
 
 > 🍃 **Copperleaf's ask:** Copperleaf gives every new member of the finance team a day to set up their laptop and accounts before handing over real work. This step is that day.
 
+> 🎓 **Semester edition, class 1.** Before class: Part A's accounts and apps, A1 to A6 (about 1 hour). In class: A7 (or A9 on the free route), the seven checks and Part C ([class 1 workspace](../docs/classes/class-01.md); [how the semester edition works](../docs/semester-edition.md)).
+
 ## How it works
 
 1. **Set up** ([Part A](#part-a-set-up), about 1.5 hours): accounts, apps, your copy of the bootcamp and your Claude project.
@@ -25,6 +27,7 @@ A1 to A6 are installs and sign-ins (about 1 hour), with nothing to check yet. Yo
 - [ ] GitHub Desktop is signed in to your GitHub account (A1, A2)
 - [ ] Your fork, `<your-username>/learn-ai-at-work`, is cloned to your computer, and you can open the folder (A3, A4)
 - [ ] Claude Desktop opens and is signed in (A5)
+- [ ] The work-checker and practice-questions skills are installed, both self-tests pass, and the skills can reach the book's website (A7a)
 
 Stuck on one? Write down where you stopped and what the screen says, and open [claude.ai](https://claude.ai), start a new chat and describe it to Claude.
 
@@ -93,9 +96,21 @@ Then check one claim yourself: is the folder Claude names the one listed in the 
 
 > 💡 **Keep your computer awake.** Claude works on your computer, so a long job stops if it sleeps. Turn on **Settings → Desktop app → Keep computer awake**, and keep the lid open.
 
+**A7a. Install the bootcamp's two skills.** Your folder has them ready in `skills/`; don't unzip them. The **work-checker** (`skills/work-checker-skill.zip`) is the tool you check your work with from step 03 on: code that has no AI in it does the counting and adding up, and Claude reviews the words. The **practice-questions** skill (`skills/practice-questions-skill.zip`) takes you through each step's practice questions one at a time and explains every answer. On any plan, including free:
+
+> 🧩 **First, what is a skill?** A skill is a small folder of instructions, and sometimes code, that teaches Claude one kind of task: a procedure manual a new colleague keeps on the desk. Its heart is a file called `SKILL.md`: a name, a one-line description of when to use it, then the steps. Claude keeps only each skill's name and description in mind, and opens the full steps when a task matches, or when you name the skill ("Use the work-checker skill to…"). Some skills also carry code that Claude runs, which is how the work-checker does arithmetic with no AI in it. A skill can do things on your behalf, so install only ones you trust: these two come with the bootcamp, and you can read every file in `skills/`. In step 08 you write a skill of your own ([Sana's skill](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/sanas-skill/) in the book shows one).
+
+1. In Claude Desktop, open **Settings → Capabilities** and check that **Create and edit files** is on (A6). Skills need it.
+2. On the same page, let the skills' code reach the book. There is no book folder on your computer: the skills read *The AI Agent Factory* from its website, `https://agentfactory.panaversity.org/`. Turn on network access for code (**Allow network egress**), and if it offers a list of allowed domains, add `agentfactory.panaversity.org` (or choose all domains). On a Team or Enterprise plan only the organization's owner can change this: ask them to add the domain.
+3. In the sidebar, click **Plugins**, then **Add**, then **Upload plugin**, and choose `skills/work-checker-skill.zip` from your bootcamp folder. Do the same for `skills/practice-questions-skill.zip`. If your sidebar shows **Customize** instead, open **Customize → Skills**, click **+**, then **Create skill**, then **Upload a skill**.
+4. Check that **work-checker** and **practice-questions** are listed and switched on.
+5. In a new chat in your project, type: `Use the work-checker skill to run its self-test, and tell me how many tests passed.` All 18 should pass. Then type `Use the practice-questions skill to run its self-test and check it can reach the book.`: all 21 tests should pass and it should say the book is reachable. If it can't reach the book, go back to 2 and start a new chat.
+
+[The work-checker skill](../docs/work-checker.md) and [the practice-questions skill](../docs/practice-questions.md) say what each does, how to ask for it and what to do if something goes wrong. On a Team or Enterprise plan, your organization's owner may need to allow skills first.
+
 **A8. Optional: ChatGPT.** Skip this if you work only in Claude. ChatGPT can't open your folder, so create a ChatGPT project called `learn-ai-at-work` ([Projects in ChatGPT](https://help.openai.com/en/articles/10169521-projects-in-chatgpt)), attach the files each step names (or a zip, as in check 2), and save what it makes into the step's `work/` folder yourself. On a free ChatGPT account, use an ordinary chat.
 
-**A9. On the free route?** You can do the whole bootcamp without a subscription, more slowly ([What it costs](../README.md#what-it-costs-two-routes)). Skip A7 and use an ordinary Claude chat: attach the files each step names (or a zip), paste its prompts, and save what Claude makes into the step's `work/` folder yourself. If a step needs a feature your plan lacks (a project, scheduled task, trigger, connector, skill or cloud session), do it by hand and label the result **simulated** in the file and in `NOTES.md`. It earns fewer points but can still pass ([what counts as evidence](../README.md#what-counts-as-evidence-on-each-route)). In Part C, save the results table Claude writes in the chat as `step-00-readiness-check/NOTES.md`, and write "free route, no project" for check 7.
+**A9. On the free route?** You can do the whole bootcamp without a subscription, more slowly ([What it costs](../README.md#what-it-costs-two-routes)). Skip A7 and use an ordinary Claude chat: attach the files each step names (or a zip), paste its prompts, and save what Claude makes into the step's `work/` folder yourself. If a step needs a feature your plan lacks (a project, scheduled task, trigger, connector or cloud session), do it by hand and label the result **simulated** in the file and in `NOTES.md`. It earns fewer points but can still pass ([what counts as evidence](../README.md#what-counts-as-evidence-on-each-route)). In Part C, save the results table Claude writes in the chat as `step-00-readiness-check/NOTES.md`, and write "free route, no project" for check 7.
 
 ## Part B: The seven checks
 
@@ -296,7 +311,7 @@ Don't change README.md, and don't commit or push: I'll do that myself in GitHub 
 
 1. In GitHub Desktop's **Changes** tab, read the change to `NOTES.md` and make sure it says what you told Claude, and nothing you didn't.
 2. Type the summary `step-00: readiness check` and click **Commit to main**.
-3. In the **History** tab, right-click that commit, choose **Create Tag…**, and name it `step-00-done`.
+3. In the **History** tab, right-click that commit, choose **Create Tag…**, and name it `step-00-done`. This is practice: later you tag only the end of each milestone (`milestone-1-done` and so on), the same way.
 4. Click **Push origin**.
 
 **C3. Close the gaps.** For any check you missed, read its pages, take the test again, have Claude update your row, and commit and push. Missed most of them? Read the book's [Claude and ChatGPT 2.0](https://agentfactory.panaversity.org/claude-and-chatgpt-2/overview/) up to *Build Something* first. Then go on to Step 01. You meet Copperleaf properly in [step 03](../step-03-first-whole-job/README.md); its [README](../copperleaf/README.md) is there if you want to look something up before then.
@@ -368,7 +383,7 @@ Click the model menu under the message box; the current model has a tick. This s
 
 ### Skills and connectors
 
-- **Claude:** skills and connectors are both under **Settings → Plugins**. To add a skill, upload its folder as a zip. To add a connector, find it there and connect it, then read what it asks to do before you approve. Each connector's settings list its tools, and each tool can be set to **Always allow**, **Needs approval** or **Blocked** (on paid plans also **Always ask**); step 19 shows how to choose.
+- **Claude:** skills and connectors are both under **Plugins** in the sidebar (on older layouts, **Customize**). To add a skill, upload its folder as a zip (**Add → Upload plugin**), as you did for the work-checker skill in A7a. To add a connector, find it there and connect it, then read what it asks to do before you approve. Each connector's settings list its tools, and each tool can be set to **Always allow**, **Needs approval** or **Blocked** (on paid plans also **Always ask**); step 19 shows how to choose.
 - **ChatGPT:** connectors are under **Settings → Apps** (some plans call them connectors). Skills, where your plan has them, are in the same area.
 
 ### A scheduled task
@@ -398,6 +413,10 @@ When it finishes, review the branch in GitHub Desktop:
 
 Work in the cloud needs a paid plan, and the book explains what it can and can't reach in [The Code tab](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/claude-code-tab/). ChatGPT's equivalent is a task in **Work** that runs in the cloud; you attach the files and download what it makes.
 
+### The work-checker skill
+
+From step 03 on, you ask for the [work-checker skill](../docs/work-checker.md) you installed in A7a by name: "Use the work-checker skill to…". Its code counts rows, adds up columns, compares two files and finds where each figure in a document comes from; Claude then reviews the words against the policy and gives you leads, each with a quote. You look into each exception and lead, decide, and log it. To update it when the bootcamp changes `skills/work-checker-skill.zip`, upload the new zip in its place.
+
 ## What you will make
 
 - Your GitHub account, your fork cloned to your computer, and your Claude project linked to your folder, with its instructions
@@ -412,6 +431,7 @@ Step 00 isn't graded and has no form entry. Before you start Step 01, make sure 
 - [ ] Your Claude project has your folder linked, and instructions that say never to commit or push
 - [ ] You passed all seven checks, or read the pages for the ones you didn't and passed them on a second try
 - [ ] Your project instructions include the two rules from check 6
+- [ ] The work-checker and practice-questions skills are installed, both self-tests passed (18 and 21 tests), and the practice-questions skill reached the book's website (A7a)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words, recorded by Claude as you answered its questions: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] `step-00-readiness-check/NOTES.md` is committed, tagged `step-00-done` and pushed to your fork
 

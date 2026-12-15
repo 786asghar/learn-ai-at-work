@@ -10,6 +10,8 @@ Turn one set of checked figures into the three things a business uses: a sheet, 
 
 > ⭐ **Core path: about 1½ to 2 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instructions marked ➕ (4a, 5a, 9 and 10), and do everything else. Read [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
+> 🎓 **Semester edition, class 3.** In class: instructions 1 to 6, and 7a (the fourth rule, which step 05 needs in the same class). At home: instructions 7 and 8, the must-read lesson, the Check yourself round, the practice questions and the Finish. Skip the ➕ instructions ([class 3 workspace](../docs/classes/class-03.md); [how the semester edition works](../docs/semester-edition.md)).
+
 > 🎯 **The AI skill in this step:** turning one set of checked figures into a sheet, a doc and slides, each fit for its reader, and keeping all three true to the figures. Copperleaf is only the material.
 >
 > **Facts for this step**
@@ -50,6 +52,7 @@ An **aged receivables report** is one of the first things an owner, an auditor o
 - `work/my-checks.md`: your log of every check and change. Claude writes the rows; you give the results
 - `NOTES.md`, recorded by Claude as you answer, and one new line in your project instructions: figures come from the checked file
 - Optional: `work/chatgpt/` and, on a paid plan, `work/dashboard-note.md`
+- `work/checker-figures.md` and `work/checker-ages.md`: the work-checker skill's reports on your figures, unedited, with Claude's reviews beside them
 
 ## Key concepts
 
@@ -66,7 +69,7 @@ An **aged receivables report** is one of the first things an owner, an auditor o
 
 Do this step's work in one [thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name) called **Step 04**: a thread can reach the files on your computer, and the main chat can't. Your project instructions already cover plans, commits, the copperleaf folder and quoting sources, so the prompts don't repeat them. Log every check and change: type `Log:` and say what you did (several at once is fine); Claude adds the rows and asks you for the results.
 
-> 🆓 **On the free route:** docs and slides work on every plan, but sheets need a paid plan. Make the book's free-plan version instead: in instruction 4, ask for a doc called "Aged receivables sheet" that holds only the two tables, and in instruction 7 save it as a Word copy, `work/claude/aged-receivables.docx`. Its totals are Claude's own arithmetic, not formulas, so check each band total yourself (filter `figures.csv` by `age_band` and select the amounts). Without a project on your folder, download each copy and move it into `work/claude/` yourself (Step 00, A9).
+> 🆓 **On the free route:** docs and slides work on every plan, but sheets need a paid plan. Make the book's free-plan version instead: in instruction 4, ask for a doc called "Aged receivables sheet" that holds only the two tables, and in instruction 7 save it as a Word copy, `work/claude/aged-receivables.docx`. Its totals are Claude's own arithmetic, not formulas, so check each band total against `checker-figures.md`. Without a project on your folder, download each copy and move it into `work/claude/` yourself (Step 00, A9).
 
 **1. Start your Step 04 thread and its log.** Get your copy up to date and open your project's main chat, as in step 03. Then paste:
 
@@ -87,18 +90,24 @@ Then show me: open before the payments, minus applied, equals open now; applied 
 
 If it shows a plan first, check it matches the brief and reply `Go ahead`. If it says it can't run code or create files, see [Step 00, A6](../step-00-readiness-check/README.md#first-accounts-and-apps): exact figures for 40 rows need code, not mental arithmetic.
 
-**3. Check the figures before anything else.** A mistake here would be copied into all three deliverables. Open `figures.csv` in your spreadsheet app, and log each check:
+**3. Check the figures before anything else.** A mistake here would be copied into all three deliverables. In your Step 04 thread, paste:
 
-1. **Open now.** Select the `amount_open` column. The sum at the bottom of the window must equal Claude's "open now".
-2. **It ties to last week's cash.** Claude's applied plus unallocated must equal the total of last week's payments you checked in step 03. Every payment is either applied or waiting.
+```text
+Use the work-checker skill on step-04-three-deliverables/work/claude/figures.csv: the total of amount_open by age_band, with duplicates checked on invoice_no, saved as step-04-three-deliverables/work/checker-figures.md; and the ages worked out again as of 2026-11-02, checking days_overdue and age_band, saved as step-04-three-deliverables/work/checker-ages.md. Write your review beside each. Don't edit the reports, and don't fix anything.
+```
+
+Then log each check:
+
+1. **Open now.** `checker-figures.md`'s **Sum of `amount_open`** must equal Claude's "open now", with no duplicates, and its totals by `age_band` must equal Claude's band totals and disputed total.
+2. **It ties to last week's cash.** Claude's applied plus unallocated must equal your control total of last week's payments from step 03 (`checker-payments.md`). Every payment is either applied or waiting. If they differ, ask the skill which payments the figures applied, and compare them with step 03's matches and Rosa's three decisions.
 3. **The edges.** Press **Ctrl+F** (Windows) or **Command+F** (Mac) and find three invoices: **INV-4197** (Rosa's decision cleared it, so it isn't there), **INV-4247** (a part payment: what is left should match Rosa's file) and **INV-4199** (disputed, on its own line, not in a band).
-4. **One age, and the rule behind the rest.** Find the oldest invoice and work out its days overdue yourself, from its due date to 2 November 2026 (a date calculator on the web is fine), and check its band. Then ask:
+4. **Every age, and the rule behind them.** `checker-ages.md` works out every invoice's days overdue and band again from its due date: any exception is a row to look into. Then ask:
 
    ```text
    In one line: how did you work out days overdue and the age band?
    ```
 
-   Is it the rule your prompt gave? One checked example plus the right rule covers every row.
+   Is it the rule your prompt gave? The checker shows the rows agree; the rule tells you they will agree next month too.
 
 When all four pass, type `Log: checked figures: the open total, each band total, the overdue total (1 to 90 days) and the disputed total, from your report`. Every deliverable is compared with this row.
 
@@ -163,17 +172,10 @@ If saving fails, export each one yourself (the arrow beside its name, then **Exp
 
 See that a copy is only a copy: type one word into the memo artifact, and it doesn't appear in `overdue-memo.docx`. Delete the word again. If you change an artifact later, save its copy again. Log it.
 
-**8. Finish, keep a rule, and see it work.** First do the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) round on your own, without AI help. Then paste:
+**7a. Keep a rule, and see it work.** Paste in your Step 04 thread:
 
 ```text
-Help me finish step-04-three-deliverables/NOTES.md. Write the three artifacts' names and where their copies are. Then ask me one at a time, push back once on a vague answer, and write my words:
-1. Which reader each deliverable is for, and one thing I changed to suit them. Ask me; don't answer for me.
-2. My Check yourself score in each exam domain, and what I'll re-read for any under 70 percent.
-3. How many hours this step took.
-4. What I learned.
-5. What was hard, and how I got past it.
-6. What I'll learn next on my own.
-Then suggest one line for our project instructions that makes this step's main check automatic, such as "Take every figure for a deliverable from the checked figures file, exactly as written, and name that file on it." Show it; don't add it yourself.
+Suggest one line for our project instructions that makes this step's main check automatic, such as "Take every figure for a deliverable from the checked figures file, exactly as written, and name that file on it." Show it; don't add it yourself.
 ```
 
 Don't add it yet. First see what your Worker does without it. In your project's main chat, send:
@@ -185,6 +187,18 @@ In a new thread that sees only this message: Amira wants one slide for the bank 
 Open that [thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name) and read its own reply and slide, not the main chat's summary. Compare it with your checked figures: which file did it use, are the total owed and overdue total yours, are they rounded, and is the file named on the slide? Log what you see.
 
 Now add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)). It is your Worker's fourth rule. Send the same message again, open the new thread, and compare in the same way: your checked figures, unrounded, `figures.csv` named on the slide, and the hold answered with section 4.1 quoted (your first rule). If the second slide is no better than the first, tighten the line and try once more. Log the before and after. Amira's Monday pack is ready, and your Worker now keeps the figures straight without being told.
+
+**8. Finish.** First do the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) round on your own, without AI help. Then paste:
+
+```text
+Help me finish step-04-three-deliverables/NOTES.md, in the layout of docs/notes-template.md. Write the three artifacts' names and where their copies are. Then ask me one at a time, push back once on a vague answer, and write my words:
+1. Which reader each deliverable is for, and one thing I changed to suit them. Ask me; don't answer for me.
+2. My Check yourself score in each exam domain, and what I'll re-read for any under 70 percent.
+3. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
+4. What I learned.
+5. What was hard, and how I got past it.
+6. What I'll learn next on my own.
+```
 
 **➕ 9. Optional, on a paid plan: a dashboard through a connector.** Put your checked `figures.csv` (not `copperleaf/invoices.csv`, which is from before last week's payments) in your own Google Drive and open it as a Google Sheet. Connect Google Drive in Claude, and Google Sheets if listed separately ([Skills and connectors](../step-00-readiness-check/README.md#skills-and-connectors)). Ask for the age bands and the five largest balances as a Claude Data dashboard that reads from that sheet. Check it as the book's [Data](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/data/) page says: open the query behind the total owed, answer three questions (what is counted, which dates, what is left out), and check the total is your checked figure. In `work/dashboard-note.md`, write what the query showed, when a connector beats an upload (data that changes every week) and when it doesn't (a one-off job, or data that must not leave your computer).
 
@@ -205,10 +219,10 @@ Now add the line to your project instructions ([Step 00, A7](../step-00-readines
 
 You logged these as you went, so this is one read of `work/my-checks.md`. Every row has your result in your words.
 
-- [ ] **The figures tie out.** Open now equals the sum you selected, and applied plus unallocated equals your step 03 total of last week's payments.
+- [ ] **The figures tie out.** Open now and each band total equal the work-checker skill's totals in `checker-figures.md`, and applied plus unallocated equals your step 03 control total of last week's payments.
 - [ ] **The edges are right.** INV-4197 isn't open, INV-4247 shows only what Rosa's file leaves open, and INV-4199 is on its own line, not in a band.
-- [ ] **One age by hand, and the rule behind the rest.** Your oldest invoice's days and band match, and Claude's one-line rule is the one your prompt gave.
-- [ ] **The sheet uses formulas.** The grand total shows a formula, and Harbourline's total equals your Step 00 C001 total. (On the free route, you added up each band total yourself.)
+- [ ] **Every age, and the rule behind them.** `checker-ages.md` has no exception you haven't looked into, and Claude's one-line rule is the one your prompt gave.
+- [ ] **The sheet uses formulas.** The grand total shows a formula, and Harbourline's total equals your Step 00 C001 total. (On the free route, each band total matches `checker-figures.md`.)
 - [ ] **Each deliverable matches the checked figures,** not each other: the memo's and the slides' total owed and overdue total are your checked figures, with nothing rounded.
 - [ ] **The memo's policy claims hold.** You found each section 5 line, each is the rule in force, and the memo leaves out nothing the lines say and adds nothing they don't.
 - [ ] **All three are still private,** and **the copies match**: each copy shows the checked total owed, and the memo copy has your changes.
@@ -237,7 +251,7 @@ The oldest invoice is INV-4141 (Harbourline), **72** days overdue, in the 61 to 
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Seventeen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all seventeen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Seventeen short work scenarios, written like the exam's: each says how many answers to choose. Work through them with the [practice-questions skill](../docs/practice-questions.md): type `Use the practice-questions skill for my step 04 questions.` in your step's thread. It shows one question at a time, waits for your answer, then tells you whether it is right, why the right answer is right and, if you chose another, why yours isn't. Choose on your own, in about two minutes each, without asking for help. (Or answer all seventeen on paper and check them against the answers at the end.) Want more? Type `Use the practice-questions skill for the book's questions for step 04.`: it runs the *Check yourself* quizzes of the lessons in Learn first, with the book's answers. After those, `Use the practice-questions skill to write 10 more questions for step 04.`: Claude writes them on this step's topics, checks them with code, then takes you through them the same way. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A sales director wants the quarter's pipeline as something she can sort and filter, plus a one-page note for the board. Which pair of deliverables fits each reader? *Choose one.*
 
@@ -399,15 +413,21 @@ The oldest invoice is INV-4141 (Harbourline), **72** days overdue, in the 61 to 
 
 </details>
 
-
 ## Keep it
 
-Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept.
+**Check it first, in the chat.** When the step's work is done, at home or in class, paste in your step's thread:
+
+```text
+Use the work-checker skill to check my step 04 before I commit.
+```
+
+It lists anything missing or not filled in (a file, a log result, an answer in `NOTES.md`, a checker report changed by hand) and looks for the evidence of each item in **Check it** and the submission checklist. The code's report is saved as `work/step-check.md` and Claude's review beside it as `work/step-check-review.md`. Fix what it finds yourself; it never fixes anything for you, and it doesn't grade you.
+
+Do this last, after the checks and your notes. Every step ends this way: you, not the AI, decide what is kept. In a class, one commit at the end of class can hold every step you worked on: name them in its summary. A commit a step asks for before a run is still made at that moment.
 
 1. In GitHub Desktop, open **Changes** and read each changed file. Only files in this step's folder should have changed. Reading `my-checks.md` and `NOTES.md` here is your check that Claude wrote down what you said.
 2. Type the summary `step-04: three deliverables` and click **Commit to main**.
-3. In **History**, right-click that commit, choose **Create Tag…**, type `step-04-done` and click **Create Tag**.
-4. Click **Push origin**. Your work and its tag are now in your fork on GitHub.
+3. Click **Push origin**. Your work is now in your fork on GitHub.
 
 ## Submission checklist
 
@@ -417,13 +437,13 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] **Checked:** the figures tied to your own column sum and your step 03 total, the edges and one age checked by you, and each deliverable compared with the checked figures
 - [ ] Your project instructions have the fourth rule: figures come from the checked file, exactly, with the file named
 - [ ] `NOTES.md`: the name of each artifact and where its copy is, which reader each suits, and how the apps compared (if you did the optional ChatGPT part)
-- [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
+- [ ] `NOTES.md`: your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] Optional: `work/dashboard-note.md`
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with your three answers, in your own words, recorded by Claude as you answered: what you learned, what was hard and how you got past it, and what you will learn next on your own
-- [ ] Committed, tagged `step-04-done` and pushed
+- [ ] Committed and pushed
 
-> 🎉 **Your first win.** When steps 1 to 4 have passed, about 15 to 20 hours in, Step 00 included, you have done something most people who use AI never do: you handed an AI a whole job, checked what came back against its sources instead of trusting it, and turned one set of checked figures into a sheet, a memo and slides for real readers. That skill is useful at work tomorrow, in any job. It is not a level or a certificate, just a good moment to notice how far you have come, and to tell someone. The first finish line, AI Work Practitioner, is at step 12 ([Three finish lines](../README.md#milestones-and-pacing)).
+> 🎉 **Your first win.** When steps 1 to 4 have passed, about 14 to 16 hours in, Step 00 included, you have done something most people who use AI never do: you handed an AI a whole job, checked what came back against its sources instead of trusting it, and turned one set of checked figures into a sheet, a memo and slides for real readers. That skill is useful at work tomorrow, in any job. It is not a level or a certificate, just a good moment to notice how far you have come, and to tell someone. The first finish line, AI Work Practitioner, is at step 12 ([Three finish lines](../README.md#milestones-and-pacing)).
 
 ## References
 
