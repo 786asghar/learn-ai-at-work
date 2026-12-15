@@ -402,11 +402,11 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **Deliverables:** `field-notes.md` and `model-choices.md` (step 1); `credit-policy-summary.md` and `policy-check.md` (step 2).
 
-**Description:** These two short steps come before any whole job on purpose: every later class asks you to check the AI's work, and this class shows you why. In step 1 you find out why an AI said "90 days" when Copperleaf's policy says 60. You ask a question it can't know, put the policy in front of it, push back, start new chats to see that the model is stateless, count with and without a tool (the same model in a different harness), and test a cheaper model instead of guessing. In step 2 you turn the credit policy into one Markdown page, check every rule against the policy yourself, and use the page in a new chat. The checking you learn: every answer has a source, and every rule on the page matches the policy.
+**Description:** These two short steps come before any whole job on purpose: every later class asks you to check the AI's work, and this class shows you why. In step 1 you find out why an AI said "90 days" when Copperleaf's policy says 60. You ask a question it can't know, put the policy in front of it, push back, start new chats to see that the model is stateless, count with and without a tool (the same model in a different harness), and test a cheaper model instead of guessing. In step 2 you turn the credit policy into one Markdown page, check every rule against the policy yourself, and use the page in a new chat. Each step ends with one rule your AI Worker keeps from then on. The checking you learn: every answer has a source, and every rule on the page matches the policy.
 
-**In class:** step 1 instructions 1 to 10, and step 2 instructions 1 to 5.
+**In class:** step 1 instructions 1 to 8, and step 2 instructions 1 to 3.
 
-**At home:** step 1's cheaper-model test (instruction 11); step 2's fix and the new-chat test (instructions 6 and 7). On the core path, skip the instructions marked ➕, and read each step's must-read lesson (in its ⭐ note) before the Check yourself round, then only what you missed.
+**At home:** step 1's cheaper-model test and first rule (instructions 9 and 10); step 2's fix, page-alone test and rule (instructions 4 to 6). On the core path, skip the instructions marked ➕, and read each step's must-read lesson (in its ⭐ note) before the Check yourself round, then only what you missed.
 
 **Claude plan:** free.
 
@@ -431,9 +431,9 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **Deliverables:** `payment-matches.csv`, `summary-for-rosa.md` and `my-checks.md` (step 3); `figures.csv`, the sheet, memo and slides artifacts with their copies `aged-receivables.xlsx`, `overdue-memo.docx` and `monday-slides.pptx`, and `my-checks.md` (step 4).
 
-**Description:** You open Copperleaf's payments and invoices yourself before asking anything, do one short warm-up, then hand over the week's payment matching in one brief and ask for the evidence behind each match. In step 4 you settle and check the figures before anything is made, make the sheet, memo and slides as artifacts, improve the memo yourself and with Claude, and save a copy of each when it is final. The checking you learn: trace each match and figure to the source files, and open every file the job made.
+**Description:** You get to know Copperleaf from its README and a short quiz, check the week's payment count and total once (your control totals), do one short warm-up, then hand over the week's payment matching in one brief that asks for the evidence behind each match. In step 4 you settle and check the figures before anything is made, make the sheet, memo and slides as artifacts, improve the memo yourself and with Claude, and save a copy of each when it is final. The checking you learn: trace each match and figure to the source files, and open every file the job made.
 
-**In class:** all of step 3 (warm-up 5a, the whole job, the checks), and step 4 up to checking the figures (instructions 1 to 4).
+**In class:** all of step 3 (the control totals, warm-up 4, the whole job, the checks), and step 4 up to checking the figures (instructions 1 to 3).
 
 **At home:** step 4's sheet, memo and slides artifacts, improving the memo, saving and opening the copies, and checking them.
 

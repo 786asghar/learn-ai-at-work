@@ -8,7 +8,7 @@ This bootcamp prepares you for the exam; it doesn't replace it. "Main" is the st
 
 | Skill | Main (instr.) | Evidence | Also | How it is assessed |
 | --- | --- | --- | --- | --- |
-| Prompt Construction | 17 (3) | `step-17-four-part-brief/work/brief.md` | 3 (5a, 6), 13 (3), 24 (4) | Step 17 grade; capstone outcome; the prompts you write yourself in steps 21 to 24 |
+| Prompt Construction | 17 (3) | `step-17-four-part-brief/work/brief.md` | 3 (4, 5), 13 (3), 24 (4) | Step 17 grade; capstone outcome; the prompts you write yourself in steps 21 to 24 |
 | Task Decomposition and Sequencing | 17 (4) | The brief's **Stages** with a stop between them | 7 (2), 18 (4), 24 (4) | Step 17 grade; the capstone run stops where the brief says |
 | Prompt Diagnosis and Iteration | 17 (6, 7) | `step-17-four-part-brief/work/iterations.md` | 23 (4), 11 (5) | Step 17 grade; step 23 diagnosis and defence |
 
@@ -19,15 +19,15 @@ This bootcamp prepares you for the exam; it doesn't replace it. "Main" is the st
 | Output Evaluation and Fitness for Purpose | 18 (7) | Verdicts in `step-18-review-contract/work/review.md` | 6 (Check it), 24 (5) | Step 18 grade; capstone evidence criterion |
 | Hallucination Detection and Verification | 18 (6, 8) | `review.md` (four checks) and `work/research-check.md` | 6 (`fact-check.md`), 12 (4, 5), 1 | Steps 6, 12 and 18 grades; every defence traces one claim end to end |
 | Review Depth and Escalation | 18 (2) | `step-18-review-contract/work/review-contract.md`, committed before the run | 5 (4), 22 (6), 24 (3) | The commit order in your history; capstone criterion six |
-| Output Adaptation and Format Selection | 4 (5 to 7) | The sheet, memo and slides in `step-04-three-deliverables/work/` | 2 (2 to 4), 9 (3) | Step 4 grade ("fit for its reader") |
+| Output Adaptation and Format Selection | 4 (4 to 6) | The sheet, memo and slides in `step-04-three-deliverables/work/` | 2 (1), 9 (3) | Step 4 grade ("fit for its reader") |
 
 ## Domain 3: Capability, Model, and Context Selection (15%)
 
 | Skill | Main (instr.) | Evidence | Also | How it is assessed |
 | --- | --- | --- | --- | --- |
 | Capability Selection | 14 (5) | `step-14-role-contract/work/feature-choices.md` | 4, 5, 13 (2), 26 (7, part A) | Step 14 grade |
-| Model and Effort Selection | 1 (8, 9) | `step-01-what-ai-actually-is/work/model-choices.md` | 3 (4) | Step 1 grade; `NOTES.md` in step 3 |
-| Context and Memory Management | 20 (7) | `step-20-knowledge-and-state/work/memory-and-sources.md` | 7 (6), 1 (6), 11 (5), 12 (8) | Step 20 grade and defence |
+| Model and Effort Selection | 1 (8, 9) | `step-01-what-ai-actually-is/work/model-choices.md` | 3 (3, 5) | Step 1 grade; `NOTES.md` in step 3 |
+| Context and Memory Management | 20 (7) | `step-20-knowledge-and-state/work/memory-and-sources.md` | 7 (6), 1 (5), 11 (5), 12 (8) | Step 20 grade and defence |
 
 ## Domain 4: Workflow Design and Integration (18%)
 
@@ -43,7 +43,7 @@ This bootcamp prepares you for the exam; it doesn't replace it. "Main" is the st
 | Skill | Main (instr.) | Evidence | Also | How it is assessed |
 | --- | --- | --- | --- | --- |
 | Project Configuration | 20 (5) | `step-20-knowledge-and-state/work/project-setup.md` | 5 (2 to 4), 9 (7), 26 (7, part B) | Step 20 grade and defence |
-| Connector and Knowledge Management | 20 (3 to 5, 7a, 8) | `work/ksor/`, `project-setup.md` and `memory-and-sources.md` | 4 (10, optional), 16 (3), 26 (7) | Step 20 grade |
+| Connector and Knowledge Management | 20 (3 to 5, 7a, 8) | `work/ksor/`, `project-setup.md` and `memory-and-sources.md` | 4 (9, optional), 16 (3), 26 (7) | Step 20 grade |
 | Persistent-Instruction Design | 5 (4, 6) | Your project instructions and `step-05-behind-the-screen/work/desk-sheet.md` | 8 (4), 20 (5) | Step 5 grade; step 8 "after the rule" results |
 | Configuration Lifecycle and Degradation | 23 (4 to 7) | `step-23-when-it-goes-wrong/work/incident.md` | 20 (8), 26 (7, part B) | Step 23 grade and defence |
 

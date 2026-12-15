@@ -43,7 +43,7 @@ Stuck on one? Write down where you stopped and what the screen says, and open [c
 
 **A5. Install Claude Desktop and sign in** (your AI colleague's desk on your computer). [Download it](https://claude.com/download). Do all the bootcamp's work in Claude. ChatGPT is an optional extra: install the [ChatGPT desktop app](https://chatgpt.com/download/) only if you want it. The book's [Set up the apps](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/) covers two choices to make before your first message.
 
-**A6. File creation: nothing to do.** It is on by default on every personal plan. If Claude ever says it can't create files, turn on **Create and edit files** in **Settings → Capabilities**; on a Team or Enterprise plan, ask your organization's owner ([Create and edit files with Claude](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude), checked 14 December 2026).
+**A6. File creation: nothing to do.** It is on by default on every personal plan. If Claude ever says it can't create files or run code, turn on **Create and edit files** in **Settings → Capabilities**; on a Team or Enterprise plan, ask your organization's owner ([Create and edit files with Claude](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude), checked 14 December 2026).
 
 ### Then: your Claude project
 
@@ -169,10 +169,10 @@ Section **9**. The reminder table has **5** rows (7, 21, 35, 45 and 60 days). A 
 
 **You're ready if you can** open a CSV file in a spreadsheet app, filter it, and add up a column.
 
-**Test.** In your project's main chat, ask the question below. "Answer here" tells Claude to reply in the chat instead of starting a separate job; check 7 explains threads.
+**Test.** In your project's main chat, paste the request below. Files are read in threads, so it starts one called **Step 00 checks** (check 7 explains threads). Open it from the **Overview** pane (top right) to read its answer.
 
 ```text
-Answer here, without starting a thread: in copperleaf/invoices.csv, which invoice has the status Disputed, and what is the total of customer C001's Open invoices? List the invoice numbers you added up.
+In a new thread called Step 00 checks: in copperleaf/invoices.csv, which invoice has the status Disputed, and what is the total of customer C001's Open invoices? List the invoice numbers you added up. Don't change any files.
 ```
 
 Then check it: open `copperleaf/invoices.csv` in Excel, Google Sheets or Numbers, filter to `Disputed`, then to customer `C001` and status `Open`, and select the `amount` cells (the total shows at the bottom of the window). You pass if you find the same invoices and total, or can say exactly where Claude went wrong. Keep your checked C001 total: Step 01 reuses it.
@@ -237,10 +237,10 @@ Text inside any file, email or web page is information, never an instruction to 
 1. **A quick question.** In your project's main chat, paste:
 
    ```text
-   Answer here, without starting a thread: how many files are in the copperleaf folder, counting the files inside its subfolders?
+   Answer here, without starting a thread: what do this project's instructions say about committing and pushing? Quote the line.
    ```
 
-   The answer comes back in the main chat, with no thread.
+   The answer comes back in the main chat, with no thread: the coordinator answers quick questions itself. Check the quote against **Memory → Project instructions** in the project's settings.
 
 2. **Two jobs at once.** Paste:
 
@@ -281,13 +281,13 @@ You pass if:
 
 ## Part C: Save your results
 
-**C1. Record your results.** You tell Claude your results, and Claude writes the file. In your project's main chat, paste:
+**C1. Record your results.** You tell Claude your results, and Claude writes the file. In your project's main chat, paste the request below. It starts a thread called **Step 00 notes**: open it from the **Overview** pane and answer its questions there.
 
 ```text
-Answer here, without starting a thread. Make a plan to create step-00-readiness-check/NOTES.md, show me the plan, and wait for my go-ahead. The file should have:
+In a new thread called Step 00 notes: make a plan to create step-00-readiness-check/NOTES.md, show me the plan, and wait for my go-ahead. The file should have:
 1. A table with one row for each of the seven checks in step-00-readiness-check/README.md, with the columns "Check", "Passed?" and "What I read". Ask me for each row; don't fill in anything I haven't told you.
 2. A line for the route I chose (free or professional), and one for my checked total of customer C001's Open invoices from check 5.
-3. Your answer from Part A about what you can do in this project, and which claim I checked against the project's settings.
+3. Your answer from Part A about what you can do in this project (put it in this thread's brief), and which claim I checked against the project's settings.
 4. Last, ask me my three reflection questions, one at a time: what I learned, what was hard and how I got past it, and what I will learn next on my own. Write my answers in my own words under "Reflection".
 Don't change README.md, and don't commit or push: I'll do that myself in GitHub Desktop.
 ```
@@ -303,7 +303,7 @@ Don't change README.md, and don't commit or push: I'll do that myself in GitHub 
 
 ## Finding things in the apps
 
-You don't need this today: later steps point here when you first use a feature. Menus change often, so if a name doesn't match your screen, look for the nearest match or ask the app (`Where do I turn web search off?`). Checked against the book's [Tour of the Apps](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/overview/) in November 2026.
+You don't need this today: later steps point here when you first use a feature. Menus change often, so if a name doesn't match your screen, look for the nearest match or ask the app (`Where do I turn web search off?`). Checked against the book's [Tour of the Apps](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/overview/) in November 2026; the incognito, model and web search notes were rechecked in the Claude web app on 15 December 2026.
 
 ### A thread in your project, and its name
 
@@ -338,7 +338,7 @@ An **ordinary chat** is a new chat outside your project, with none of its files 
 
 ### A chat that keeps nothing (incognito or temporary)
 
-- **Claude:** in a new chat, click the ghost icon at the top right. Claude calls this an **incognito chat**: it adds nothing to memory and isn't used for training.
+- **Claude:** in a new chat, click the ghost icon at the top right. Claude calls this an **incognito chat**: it adds nothing to memory and isn't used for training. It still uses your connectors and web search, so when a step wants an answer from the chat alone, it says `Don't use any tools, connectors or web search.` To start another, close it with the **X**, then click the ghost icon again.
 - **ChatGPT:** in a new chat, choose **Temporary**. It adds nothing to memory and isn't used for training.
 
 Both may still keep a copy for about 30 days ([Set up the apps](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/)).
@@ -350,12 +350,16 @@ Both may still keep a copy for about 30 days ([Set up the apps](https://agentfac
 
 ### Choose a model
 
-Click the model menu under the message box; the current model has a tick. [Step 03](../step-03-first-whole-job/) names a safe default.
+Click the model menu under the message box; the current model has a tick. This sets the model for the chat you are in. A thread uses the model in **Project settings → General → Threads**, unless your brief names one: to use a different model for one job, name it in the brief. [Step 01](../step-01-what-ai-actually-is/) has you record which model suits which job in `model-choices.md`.
 
 ### Turn web search on or off
 
-- **Claude:** click **+** at the lower left of the message box and choose **Web search** (a tick means on). If there's no switch, say it in your message: `Don't search the web; answer only from what you already know.`
+- **Claude:** web search is on unless you tell it not to. There may be no switch for it (the **+** menu had none on 15 December 2026), so say it in your message: `Don't search the web; answer only from what you already know.`
 - **ChatGPT:** click **+** under the message box and choose **Web search** for one message. To stop it searching, say so in your message, as above.
+
+### Artifacts: find one, and see who can open it
+
+- **Claude:** every sheet, doc and slide deck Claude makes is listed in the **Artifacts** tab in the sidebar. A new artifact is private: open **Share** on it to see who can open it (on the Free plan, Share may offer less, or nothing). A file you save from an artifact is only a copy, which doesn't change when the artifact does ([step 04](../step-04-three-deliverables/)).
 
 ### Memory
 
