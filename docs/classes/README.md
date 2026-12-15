@@ -41,7 +41,7 @@ The [timetable](../semester-edition.md#thirteen-classes-then-two-mock-exams) giv
 
 ## Your two skills
 
-You install both at the start of the semester ([Step 00, A7a](../../step-00-readiness-check/README.md#part-a-set-up)) and use them every week, in the chat tab of Claude Desktop:
+Both come with your fork. They are already installed in `.claude/skills/` for the Code tab and Claude Code. For the chat tab, you upload the zips in `skills/` once at the start of the semester ([Step 00, A7a](../../step-00-readiness-check/README.md#part-a-set-up)). Then you use them every week, in the chat tab of Claude Desktop:
 
 - **work-checker** checks a step's work before you commit it: `Use the work-checker skill to check my step 05 before I commit.` ([how it works](../work-checker.md))
 - **practice-questions** asks you a step's or a class's practice questions one at a time, gives the verdict after you answer, and runs the mocks: `Practice questions for class 4.` ([how it works](../practice-questions.md))

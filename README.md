@@ -215,6 +215,8 @@ You don't need to learn these now. Come back here whenever a word is new.
 
 You will install two free apps in Step 00, with step-by-step help: [Claude Desktop](https://claude.com/download) and [GitHub Desktop](https://desktop.github.com/download/), plus the [ChatGPT desktop app](https://chatgpt.com/download/) if you want the optional ChatGPT practice.
 
+The bootcamp's two skills, the **work-checker** and **practice-questions**, come with the repo. They are already installed in `.claude/skills/`, so Claude Code and the Code tab of Claude Desktop use them in your folder with nothing to set up. For the chat tab, upload the ready-made zips in `skills/` once ([Step 00, A7a](step-00-readiness-check/README.md#then-your-claude-project)).
+
 > **Work in Claude; ChatGPT is optional.** We recommend doing all the bootcamp's work in Claude. Every step ends with an optional part that repeats the job in ChatGPT, for learners who want practice in a second app. It earns no extra points, and you lose nothing by skipping it. Where a step asks for a **second opinion** from another AI, you can use ChatGPT, or a fresh Claude chat that has never seen the work.
 
 ### What it costs: two routes

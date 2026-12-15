@@ -11,7 +11,7 @@ Your class follows the [semester edition](semester-edition.md): **thirteen 3-hou
 ### Set up, before class 1
 
 1. **Get ready:** a laptop you can install apps on, an email address you can open on it, and a decision about Claude Pro: the checklist is in [What you need](#what-you-need). Without Pro, read [The free route, step by step](#the-free-route-step-by-step). If you have never used AI, try the README's [first 15 minutes with AI](../README.md#start-here-your-first-15-minutes-with-ai): you need only a browser.
-2. **Do Step 00's accounts and apps** (Part A, A1 to A6, about an hour), so class 1 starts with your fork and Claude ready: [Step 00](../step-00-readiness-check/README.md#part-a-set-up). Class 1 finishes the setup: your Claude project and the two skills (A7 and A7a).
+2. **Do Step 00's accounts and apps** (Part A, A1 to A6, about an hour), so class 1 starts with your fork and Claude ready: [Step 00](../step-00-readiness-check/README.md#part-a-set-up). Class 1 finishes the setup: your Claude project and the two skills (A7 and A7a). The skills are already installed in your fork's `.claude/skills/` for the Code tab; for the chat tab you upload their zips from `skills/`.
 3. **Read [How every class works](#how-every-class-works)**, the rhythm of every class, and skim [Grading and submission](#grading-and-submission) and the [Rules](#rules).
 4. **Bookmark [Your class, week by week](classes/README.md)** and do the reading for class 1, listed at the top of the [class 1 workspace](classes/class-01.md).
 
