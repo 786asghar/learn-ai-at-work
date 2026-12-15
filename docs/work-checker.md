@@ -15,6 +15,8 @@ You first use it in step 03, to check the count and total of a week's payments: 
 
 The skill comes ready to install: `skills/work-checker-skill.zip` in your bootcamp folder. Don't unzip it.
 
+> 💻 **Already installed in the Code tab.** Your fork also carries both skills ready to use in `.claude/skills/` (a hidden folder; on a Mac press Cmd+Shift+. in Finder to see it). Claude Code, and the **Code** tab of Claude Desktop, load skills from there whenever they work in your folder, so if you use the Code tab you upload nothing: go straight to the test in 4. The chat tab doesn't load skills from that folder, so there upload the zips as in 2.
+
 1. **Turn on code execution**, if it isn't on already: in Claude Desktop, open **Settings → Capabilities** and turn on **Create and edit files** (some versions call it **Code execution and file creation**). Skills need it.
 2. **Upload the skill.** In the Claude Desktop sidebar, click **Plugins**, then **Add**, then **Upload plugin**, and choose `skills/work-checker-skill.zip` from your bootcamp folder. It appears under **Your plugins**.
    - If your sidebar shows **Customize** instead of **Plugins**: open **Customize → Skills**, click **+**, then **Create skill**, then **Upload a skill**, and choose the same zip.
