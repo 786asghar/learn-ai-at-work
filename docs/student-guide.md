@@ -1,6 +1,22 @@
 # Put AI Workers to Work: Student Guide
 
-This guide is for students who take the bootcamp [Put AI Workers to Work](../README.md) in a class with an instructor. It explains how the bootcamp and the classes work, then lists all 13 classes. **For the work of each class, start at the [class home](classes/README.md):** one page with a workspace for every class (the reading before it, the job, today's prompts and the home work), when to submit, and where to get help. You learn by doing: in every class you hand Claude real work for Copperleaf Supply, the bootcamp's client, and check what comes back.
+This guide is for students who take the bootcamp [Put AI Workers to Work](../README.md) in a class with an instructor. Use it once, at the start of the semester: **[Start here](#start-here-at-the-start-of-the-semester)** sets everything up. Each week after that, go to **[Your class, week by week](classes/README.md)**, the page with every class's workspace. This guide then explains how the bootcamp and the classes work, lists all 13 classes, and ends with grading, help and the rules. You learn by doing: in every class you hand Claude real work for Copperleaf Supply, the bootcamp's client, and check what comes back.
+
+## Start here: at the start of the semester
+
+**Two pages, two jobs.** Use this guide **once, at the start of the semester**, to set everything up and to understand how the bootcamp works. After that, go each week to **[Your class, week by week](classes/README.md)**: it has every class's workspace (the reading before it, today's prompts and the home work), when to submit, the two skills and where to get help. Bookmark it.
+
+Your class follows the [semester edition](semester-edition.md): **thirteen 3-hour classes finish every step**, and two optional classes add the mock exams. Studying without a class? The same pages work: read "class N" as your own 3-hour build session N ([On your own](semester-edition.md#on-your-own)).
+
+### Set up, before class 1
+
+1. **Get ready:** a laptop you can install apps on, an email address you can open on it, and a decision about Claude Pro: the checklist is in [What you need](#what-you-need). Without Pro, read [The free route, step by step](#the-free-route-step-by-step). If you have never used AI, try the README's [first 15 minutes with AI](../README.md#start-here-your-first-15-minutes-with-ai): you need only a browser.
+2. **Do Step 00's accounts and apps** (Part A, A1 to A6, about an hour), so class 1 starts with your fork and Claude ready: [Step 00](../step-00-readiness-check/README.md#part-a-set-up). Class 1 finishes the setup: your Claude project and the two skills (A7 and A7a).
+3. **Read [How every class works](#how-every-class-works)**, the rhythm of every class, and skim [Grading and submission](#grading-and-submission) and the [Rules](#rules).
+4. **Bookmark [Your class, week by week](classes/README.md)** and do the reading for class 1, listed at the top of the [class 1 workspace](classes/class-01.md).
+
+**Every class, in one line:** read at home, then in class work down the class's workspace: do the job with Claude, check it against Copperleaf's files, and commit and push before you leave. At home, follow the workspace's home work: finish the step, do the book's Check yourself round and the practice questions (each answered on your own before you see its answer), write your reflection in NOTES.md, and check each step with the work-checker skill before you commit it.
+
 
 ## Competence first; the certificate follows
 
@@ -51,21 +67,10 @@ The 13 classes take you through three levels, so you have a useful skill long be
       Level 3 reached: AI Worker Manager
 ```
 
-## Start here
-
-You don't need to read this whole guide now. Do these five things, and come back to the guide one class at a time.
-
-1. **Open the [class home](classes/README.md) and bookmark it.** It is the page you come back to every week.
-2. **Before class 1:** work through the checklist in [What you need](#what-you-need): a laptop you can install apps on, an email address you can open, and a decision about Claude Pro. Without Pro, read [The free route, step by step](#the-free-route-step-by-step). Then do Step 00's accounts and apps (A1 to A6), as the class home says. If you have never used AI, also try the README's [first 15 minutes with AI](../README.md#start-here-your-first-15-minutes-with-ai): you need only a browser.
-3. **Read [How every class works](#how-every-class-works)**, the one page that explains the rhythm of every class.
-4. **Before each class, open its workspace** from the class home and do the reading at its top. In class you work down the same page; at home you follow its **Home work** section.
-5. **When you are stuck,** follow the steps in [If you get stuck or fall behind](#if-you-get-stuck-or-fall-behind): ask Claude in your thread, then your study buddy, then the instructor.
-
-**Every class, in one line:** read at home, then in class work down the class's workspace: do the job with Claude, check it against Copperleaf's files, and commit and push before you leave. At home, follow the workspace's home work: finish the step, do the book's Check yourself round and the practice questions (each answered on your own before you see its answer), write your reflection in NOTES.md, and check each step with the work-checker skill before you commit it.
-
 **Contents**
 
-- [The class home](classes/README.md): the workspaces for every class
+- [Start here: at the start of the semester](#start-here-at-the-start-of-the-semester)
+- [Your class, week by week](classes/README.md): the page for each week
 - [Part 1: The bootcamp and how classes work](#part-1-the-bootcamp-and-how-classes-work)
 - [How every class works](#how-every-class-works)
 - [Part 2: The 13 classes](#part-2-the-13-classes)
@@ -189,7 +194,7 @@ Your work stays in your own fork. Never open a pull request to the bootcamp's re
 
 ## How every class works
 
-- **Each class has a workspace.** The [class home](classes/README.md) lists them. A workspace is one page for the class: the reading before it, the job, the files, what you'll make, a plan for the 3 hours, every prompt for today, the boxes to tick before you leave, and the home work.
+- **Each class has a workspace.** [Your class, week by week](classes/README.md#the-classes) lists them. A workspace is one page for the class: the reading before it, the job, the files, what you'll make, a plan for the 3 hours, every prompt for today, the boxes to tick before you leave, and the home work.
 - **Read the book at home, before class.** The reading is at the top of each workspace, under **Before class: read in the book**: the must-read lesson for each step. Class time goes on the job, not on reading.
 - **Class opens with a short concept talk.** The instructor asks what you remember from last class, then spends 10 to 15 minutes on the new words and big ideas, with a Copperleaf example.
 - **In class, you do the work.** You do the step's job in your own Claude thread, working down the workspace. The instructor shows how to check it: trace every figure and claim to Copperleaf's files, test a limit instead of trusting it, and write the checks before the run. No class time goes to practice questions.
@@ -301,7 +306,7 @@ The CCAO-F 1.1 exam spreads its questions over six domains:
 
 # Part 2: The 13 classes
 
-Each class below has a workspace with everything for it: open it from the [class home](classes/README.md) or from the link under the class. A Pro mark means some part of the class uses a Pro feature; without Pro, that part is done by hand and marked simulated ([the free route](#the-free-route-step-by-step)).
+Each class below has a workspace with everything for it: open it from [Your class, week by week](classes/README.md#the-classes) or from the link under the class. A Pro mark means some part of the class uses a Pro feature; without Pro, that part is done by hand and marked simulated ([the free route](#the-free-route-step-by-step)).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/class-milestones-dark.png">
@@ -461,7 +466,7 @@ The steps are finished in class 13. Then, at home: [step 25](../step-25-know-the
 
 ## Grading and submission
 
-You commit every step, and tag and submit once at the end of each milestone (after steps 9, 12, 16, 20, 23 and 27; the [class home](classes/README.md#the-classes) shows which class each one follows). Each milestone is graded out of 10 and passes at 7, judged across all its steps: the grader reads every step's work and notes and checks two steps in depth. Six grades in all, against [SUBMITTING.md, section 9](../SUBMITTING.md#9-how-your-work-is-graded):
+You commit every step, and tag and submit once at the end of each milestone (after steps 9, 12, 16, 20, 23 and 27; [Your class, week by week](classes/README.md#the-classes) shows which class each one follows). Each milestone is graded out of 10 and passes at 7, judged across all its steps: the grader reads every step's work and notes and checks two steps in depth. Six grades in all, against [SUBMITTING.md, section 9](../SUBMITTING.md#9-how-your-work-is-graded):
 
 | Criterion | Points | What the grader checks |
 | --- | --- | --- |

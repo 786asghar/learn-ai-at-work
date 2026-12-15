@@ -1,20 +1,10 @@
-# Class home: everything for your class
+# Your class, week by week
 
-If you take this bootcamp in a class, with an instructor, **this is your page.** Bookmark it. Everything you need for each class starts here: what to read before it, what you do in it, what you do at home after it, when you submit, and where to get help.
+> 📘 **Start of the semester? Set up first with the [Student Guide](../student-guide.md#start-here-at-the-start-of-the-semester).** It covers what you need, Step 00, how classes work, the free route, grading and the rules. Come back here every week after that.
 
-Your class follows the [semester edition](../semester-edition.md): **thirteen 3-hour classes finish every step**, and two optional classes add the mock exams. Studying without a class? The same pages work: read "class N" as your own 3-hour build session N ([On your own](../semester-edition.md#on-your-own)).
+**This is the page you come back to every week of the semester.** Bookmark it. Set up once first, at the start of the semester, with the [Student Guide](../student-guide.md#start-here-at-the-start-of-the-semester); after that, everything for each class starts here.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../assets/class-milestones-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="../../assets/class-milestones-light.png">
-  <img src="../../assets/class-milestones-light.png" alt="The 13 classes in six milestones. Milestone 1, classes 1 to 5 (steps 00 to 09); milestone 2, class 6 (steps 10 to 12); milestone 3, classes 7 and 8 (steps 13 to 16); milestone 4, classes 9 and 10 (steps 17 to 20); milestone 5, classes 11 and 12 (steps 21 to 23); milestone 6, class 13 (step 24), then steps 25 to 27 at home and two optional mock classes, 14 and 15. Classes 1, 3, 4, 5, 7, 10, 11 and 13 use Claude Pro for some part; classes 5, 8, 10, 12 and 13 end with a project defence." width="100%">
-</picture>
-
-## Before class 1
-
-1. **Get ready:** a laptop you can install apps on, an email address you can open on it, and a decision about Claude Pro. The checklist is in the Student Guide's [What you need](../student-guide.md#what-you-need). Without Pro, read [The free route, step by step](../student-guide.md#the-free-route-step-by-step).
-2. **Do Step 00's accounts and apps** (Part A, A1 to A6, about an hour), so class 1 starts with your fork and Claude ready: [Step 00](../../step-00-readiness-check/README.md#part-a-set-up).
-3. **Read the reading for class 1,** listed under **Before class** at the top of the [class 1 workspace](class-01.md).
+Each class has a **workspace**: one page you work down in class, with the book lessons to read before it, the job, the files, what you'll make, a time plan for the 3 hours, every prompt for today copied from the steps, the boxes to tick before you leave, and the home work with its exact prompts. The step READMEs stay the reference. The times are a plan, not a rule: if a block runs over, finish its checks and move the next block home.
 
 ## Every week, the same rhythm
 
@@ -51,7 +41,7 @@ The [timetable](../semester-edition.md#thirteen-classes-then-two-mock-exams) giv
 
 ## Your two skills
 
-You install both in class 1 ([Step 00, A7a](../../step-00-readiness-check/README.md#part-a-set-up)) and use them every week, in the chat tab of Claude Desktop:
+You install both at the start of the semester ([Step 00, A7a](../../step-00-readiness-check/README.md#part-a-set-up)) and use them every week, in the chat tab of Claude Desktop:
 
 - **work-checker** checks a step's work before you commit it: `Use the work-checker skill to check my step 05 before I commit.` ([how it works](../work-checker.md))
 - **practice-questions** asks you a step's or a class's practice questions one at a time, gives the verdict after you answer, and runs the mocks: `Practice questions for class 4.` ([how it works](../practice-questions.md))
@@ -66,8 +56,8 @@ You submit six times, once at the end of each milestone, as the table above show
 - **Missed a class:** don't rebuild the missed steps before the next class; finish them at home and tell your instructor ([If you miss a class](../semester-edition.md#if-you-miss-a-class)).
 - **Go straight to your instructor, not Claude,** if a password or other private data may have been exposed, if your setup still fails after a second try, or if something touches grading or the exam rules.
 
-## More about the bootcamp
+**Every class, in one line:** read at home, then in class work down the class's workspace: do the job with Claude, check it against Copperleaf's files, and commit and push before you leave. At home, follow the workspace's home work: finish the step, do the book's Check yourself round and the practice questions (each answered on your own before you see its answer), write your reflection in NOTES.md, and check each step with the work-checker skill before you commit it.
 
-- [The Student Guide](../student-guide.md): why the bootcamp teaches what it does, the three levels you reach, how classes work, the free route, exam practice, grading and the rules.
-- [The semester edition](../semester-edition.md): the timetable with each step's instructions in class and at home, a semester or a quarter, and studying on your own.
-- [The README](../../README.md): the whole bootcamp, its client Copperleaf Supply, and how we work.
+## The Student Guide
+
+For anything that isn't about this week's class, see the [Student Guide](../student-guide.md): [how every class works](../student-guide.md#how-every-class-works), [the free route](../student-guide.md#the-free-route-step-by-step), [exam practice](../student-guide.md#exam-style-practice-scenario-based-mcqs), [a short entry for each class](../student-guide.md#part-2-the-13-classes), [grading and submission](../student-guide.md#grading-and-submission), [the rules](../student-guide.md#rules) and [what you need](../student-guide.md#what-you-need).

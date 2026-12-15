@@ -1,6 +1,6 @@
 # Class 1: Set up, and see why AI can be wrong
 
-**Steps:** [Step 00](../../step-00-readiness-check/README.md), [Step 01](../../step-01-what-ai-actually-is/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 00](../../step-00-readiness-check/README.md), [Step 01](../../step-01-what-ai-actually-is/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** Copperleaf gives every new member of the finance team a day to set up before real work. Then Ben's AI said an account goes on hold "after 90 days" when the policy says 60, and Rosa wants to know how that happened.
 

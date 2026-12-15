@@ -1,6 +1,6 @@
 # Class 12: When the worker goes wrong
 
-**Steps:** [Step 23](../../step-23-when-it-goes-wrong/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 23](../../step-23-when-it-goes-wrong/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** A run used last year's credit-limit sheet and the old 45-day terms. Rosa wants to know exactly why, and what stops it happening again.
 

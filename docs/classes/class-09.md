@@ -1,6 +1,6 @@
 # Class 9: A brief, and checks agreed before the run
 
-**Steps:** [Step 17](../../step-17-four-part-brief/README.md), [Step 18](../../step-18-review-contract/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 17](../../step-17-four-part-brief/README.md), [Step 18](../../step-18-review-contract/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** Rosa wants a brief that gives Ben the same result you get. Then, after a reminder went to a customer who had paid, she wants written checks agreed before the next run.
 

@@ -1,6 +1,6 @@
 # Class 7: From chatbots to a Role Contract
 
-**Steps:** [Step 13](../../step-13-chatbots-to-ai-workers/README.md), [Step 14](../../step-14-role-contract/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 13](../../step-13-chatbots-to-ai-workers/README.md), [Step 14](../../step-14-role-contract/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** Amira wants to know which receivables jobs an AI can really take today. Then Rosa wants the AI Worker's job written down like a job description.
 

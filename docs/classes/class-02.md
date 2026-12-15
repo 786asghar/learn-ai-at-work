@@ -1,6 +1,6 @@
 # Class 2: One page, checked, then your first whole job
 
-**Steps:** [Step 02](../../step-02-markdown/README.md), [Step 03](../../step-03-first-whole-job/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 02](../../step-02-markdown/README.md), [Step 03](../../step-03-first-whole-job/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** Rosa wants a one-page version of the credit policy that says what the full policy says. Then she wants to know whether an AI can take her Monday payment matching, and what she would still check.
 

@@ -1,6 +1,6 @@
 # Class 10: Limits and official knowledge
 
-**Steps:** [Step 19](../../step-19-authority-envelope/README.md), [Step 20](../../step-20-knowledge-and-state/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 19](../../step-19-authority-envelope/README.md), [Step 20](../../step-20-knowledge-and-state/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** An email asks for a refund to a new bank account and calls it pre-approved; Rosa wants the worker never to act on that alone. Then she wants one place where policy is official.
 

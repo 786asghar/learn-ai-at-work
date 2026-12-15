@@ -1,6 +1,6 @@
 # Class 4: A second opinion, then an overnight job
 
-**Steps:** [Step 06](../../step-06-second-opinion/README.md), [Step 07](../../step-07-overnight-client-job/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 06](../../step-06-second-opinion/README.md), [Step 07](../../step-07-overnight-client-job/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** The bank wants a one-page summary before it renews the overdraft, and Rosa will sign it only if every figure is right. Then Rosa wants the quarter-end letters drafted overnight, but not one letter goes out unchecked.
 

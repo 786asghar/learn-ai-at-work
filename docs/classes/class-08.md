@@ -1,6 +1,6 @@
 # Class 8: The operating rhythm and the architecture
 
-**Steps:** [Step 15](../../step-15-operating-rhythm/README.md), [Step 16](../../step-16-architecture/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 15](../../step-15-operating-rhythm/README.md), [Step 16](../../step-16-architecture/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** Rosa wants a routine that makes the good result normal. Then Copperleaf's accountant asks what Copperleaf would lose if the AI company changed its product.
 

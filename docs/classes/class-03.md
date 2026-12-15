@@ -1,6 +1,6 @@
 # Class 3: Three deliverables, and a safe desk
 
-**Steps:** [Step 04](../../step-04-three-deliverables/README.md), [Step 05](../../step-05-behind-the-screen/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 04](../../step-04-three-deliverables/README.md), [Step 05](../../step-05-behind-the-screen/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** Amira wants one sheet, one memo and slides for the bank on what customers owe. Then Rosa wants to know where the AI's work runs, what it can reach, and who signs before anything goes to a customer.
 

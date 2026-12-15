@@ -1,6 +1,6 @@
 # Class 11: Work that runs without you, and governance
 
-**Steps:** [Step 21](../../step-21-recurring-work/README.md), [Step 22](../../step-22-governance/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 21](../../step-21-recurring-work/README.md), [Step 22](../../step-22-governance/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** Rosa doesn't want to remember the Monday report, nor work nobody looks at. Then the bank asks how Copperleaf uses AI with customer data, and Amira wants a policy she can send.
 

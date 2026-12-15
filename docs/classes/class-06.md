@@ -1,6 +1,6 @@
 # Class 6: The big picture, the 4Ds and judgment
 
-**Steps:** [Step 10](../../step-10-the-big-picture/README.md), [Step 11](../../step-11-ai-fluency/README.md), [Step 12](../../step-12-critical-thinking/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 10](../../step-10-the-big-picture/README.md), [Step 11](../../step-11-ai-fluency/README.md), [Step 12](../../step-12-critical-thinking/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** Amira wants a plain one-page answer on what AI changes for Copperleaf. Ben wants to hand the reminder list to an AI, once Rosa has seen a plan. And Rosa must decide whether to put Harbourline on hold.
 

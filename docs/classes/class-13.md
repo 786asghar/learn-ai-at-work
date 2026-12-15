@@ -1,6 +1,6 @@
 # Class 13: The capstone
 
-**Steps:** [Step 24](../../step-24-capstone/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 24](../../step-24-capstone/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** Copperleaf is ready to let the Receivables Worker take the weekly run for real. Before Amira signs off, she wants one complete job she can audit from brief to result.
 

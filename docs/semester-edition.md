@@ -6,7 +6,7 @@ The semester edition is a timetable for this bootcamp: **thirteen classes of 3 h
 
 ## How it works
 
-**Each class has a workspace** ([class workspaces](classes/README.md), listed on the [class home](classes/README.md) page): one page with the job, the files, what you'll make, a time plan for the 3 hours, every prompt for today, the boxes to tick before you leave, and the home work. Start each class from it; the steps stay the reference.
+**Each class has a workspace** ([class workspaces](classes/README.md), listed on [Your class, week by week](classes/README.md)): one page with the job, the files, what you'll make, a time plan for the 3 hours, every prompt for today, the boxes to tick before you leave, and the home work. Start each class from it; the steps stay the reference.
 
 **1. In class you do the job and check it.** Each class opens with a 10 to 15 minute concept talk, then the rest of the class goes on the step's job and its checks, and ends with a commit. No class time goes to practice questions.
 
@@ -40,7 +40,7 @@ Defences are recorded at home in one take, as on every route ([SUBMITTING sectio
 
 **The exam weeks.** The steps are finished in class 13. Then, at home: step 25 (instructions 1 to 4 and 6 to 10, with its two sample exams each in one timed sitting) before Mock A; your exam-day plan (step 27, instruction 2) before Mock A; and step 26 (instructions 1 to 3, the pace drill in instruction 6, and instruction 8) between the two mocks. Classes 14 and 15 are optional: where a class doesn't run them, you sit Mock A and Mock B at home, each in one timed 2-hour sitting without AI, and Mock B supervised if your instructor arranges it. Either way, sit the two mocks at least three days apart, as step 27 asks, and sit them on those dates even if you haven't met the readiness gate yet: they show where you stand. This part takes more than the usual 3 hours a week: plan about 12 to 15 hours at home.
 
-The [Student Guide](student-guide.md) and the [class home](classes/README.md) follow this timetable: the class home is the one page students start from.
+The [Student Guide](student-guide.md) and [Your class, week by week](classes/README.md) follow this timetable: students set up once with the Student Guide at the start of the semester, then go to the weekly page each week.
 
 ## Semester or quarter
 

@@ -1,6 +1,6 @@
 # Class 5: A shared worker and a month-end setup
 
-**Steps:** [Step 08](../../step-08-shared-worker/README.md), [Step 09](../../step-09-month-end-setup/README.md) · **3 hours** · [class home](README.md) · [the semester timetable](../semester-edition.md)
+**Steps:** [Step 08](../../step-08-shared-worker/README.md), [Step 09](../../step-09-month-end-setup/README.md) · **3 hours** · [week by week](README.md) · [the semester timetable](../semester-edition.md)
 
 **The job.** Rosa wants to be sure only she can cause anything to be sent to a customer, whoever asks the shared worker. Then she wants the month-end report built the same way every time, whoever runs it.
 
