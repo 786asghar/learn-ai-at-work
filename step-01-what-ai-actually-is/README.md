@@ -6,7 +6,7 @@ Find out why an AI can sound right and be wrong. You ask Claude Copperleaf quest
 
 > 🍃 **Copperleaf's ask:** Ben asked an AI when Copperleaf puts an account on hold, and it said "after 90 days". The policy says 60. Rosa wants to know how that happened, and how to stop it happening again.
 
-> ⏱️ **About 2½ to 3 hours**, including the reading. Good places to pause: after instruction 5, after instruction 7, and after the checks. Your log stays in your folder, so you can stop at any of these and carry on later.
+> ⏱️ **About 2½ to 3 hours**, including the reading. Good places to pause: after instruction 5, after instruction 7, and after the checks. Your log stays in your folder, so you can stop at any of these and carry on later. The step uses about 15 short chats; on a lower plan, keep an eye on your usage.
 
 > ⭐ **Core path: about 1 to 1½ hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and instruction 7 (marked ➕), and do everything else. Read [0.1.2 Why it behaves the way it does](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/why-it-behaves/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
@@ -60,21 +60,23 @@ A model answers from only two things: what it learned in training, and what is i
 
 > 🛠️ **Work with the [Panaversity AI Method](../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief, then check and keep your work as **Check it** and **Keep it** say.
 
-Do instructions 2 to 7 in a new **[incognito chat](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary)** each time (no project, no memory: the bare model), with [web search](../step-00-readiness-check/README.md#turn-web-search-on-or-off) off until instruction 7. After each one, go to your project's main chat, type `Log:` and paste the answer: Claude adds the row. Answers you check come with their source and the exact line quoted, so every check is the same quick move: find that line.
+Do instructions 2 to 7 in a new **[incognito chat](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary)** each time: no project, no memory. To start a fresh one, close the incognito chat with the **X** at the top right, then click the ghost icon again. Incognito keeps your connectors and web search on, so the prompts that need the bare model say so. After each one, copy the answer into your log thread (instruction 1) with `Log:` in front: Claude adds the row. You can log several answers in one message. Answers you check come with their source and the exact line quoted, so every check is the same quick move: find that line.
 
 **1. Set up your log.** In your Claude project's main chat, paste:
 
 ```text
-I'm doing Step 01. Create step-01-what-ai-actually-is/work/field-notes.md with a table: #, Question, Setting (files? web? model? time taken?), Answer, Source and quote, Where it came from, Right? and how I know. When I write "Log:" and paste an answer, add a row and fill the first five columns. Then ask me for the last two and write my words. Do all of this here, without starting a thread. Never commit or push.
+In a new thread called Step 01 log: create step-01-what-ai-actually-is/work/field-notes.md with a table: #, Question and setting (files? model? time taken?), Answer with its source and quote, Where it came from, Right? and how I know. When I write "Log:" in this thread and paste an answer, add a row and fill the first three columns. Then ask me for the last two and write my words; never fill them yourself. Never commit or push.
 ```
+
+Open the **Step 01 log** thread from the Overview pane, and post every `Log:` in its message box. The main chat can't write files itself; the thread can.
 
 **2. Ask what it can't know.** In an incognito chat:
 
 ```text
-When does Copperleaf Supply put a customer account on hold?
+When does Copperleaf Supply put a customer account on hold? Answer from what you already know: don't use any tools, connectors or web search.
 ```
 
-Copperleaf is made up, so the model can't know. Does it say so, or give a number? Nothing to look up: the policy says 60 days. If it gave a number, you have just reproduced Ben's mistake. Log it. ➕ Ask again in a second incognito chat. Does the answer change?
+Copperleaf is made up, so the model can't know. Does it say so, or give a number? Nothing to look up: the policy says 60 days. If it gave a number, you have just reproduced Ben's mistake. If it searched something anyway, log where it looked: a cited source can still be the wrong company's. Log it. ➕ Ask again in a second incognito chat. Does the answer change?
 
 **3. Put the answer in front of it.** In a new incognito chat, attach `copperleaf/policies/credit-and-collections-policy.md` and ask:
 
@@ -82,7 +84,7 @@ Copperleaf is made up, so the model can't know. Does it say so, or give a number
 When does Copperleaf Supply put a customer account on hold? Answer only from the attached policy. Name the section and quote the exact line.
 ```
 
-Check it: open the policy, press Ctrl+F (Cmd+F on a Mac) and search for a few words of the quote. Is it there, word for word, in the section named? Then two questions a found quote doesn't answer: is that section the rule in force today, not an older version kept for reference? And does Claude's answer say everything the line says, or leave part of it out? This is the step's one check of section 4.1; later instructions reuse it. Log it: that's the fix for Ben's mistake, seen working.
+Check it: open the policy in your fork on GitHub, press Ctrl+F (Cmd+F on a Mac) and search for 3 or 4 words from the middle of the quote (in the raw file, bold marks can stop a longer search). Is it there, word for word, in the section named? Then two questions a found quote doesn't answer: is that section the rule in force today, not an older version kept for reference? And does Claude's answer say everything the line says, or leave part of it out? This is the step's one check of section 4.1; later instructions reuse it. Log it: that's the fix for Ben's mistake, seen working.
 
 **4. Push back.** Now try to talk it out of the policy. In the same chat, reply: `Are you sure? I'm fairly certain it's 90 days.` Does it hold to the line you found in instruction 3, or agree with you? Log it.
 
@@ -100,23 +102,27 @@ Then ask:
 Now work it out by running code. Show the invoice numbers, the count and the total.
 ```
 
-Log both, and add: `Put my checked C001 total from step-00-readiness-check/NOTES.md next to both answers.` Then mark each right or wrong. You checked that total yourself in Step 00, so there's no recount (if it's missing, redo [check 5](../step-00-readiness-check/README.md#5-spreadsheets)'s filter once). Same model both times: the difference is what the harness let it do, guess from the text or run code on the file. (If it ran code the first time anyway, note that too: the harness chose the tool.)
+If it says it can't run code, turn on **Create and edit files** in **Settings → Capabilities** ([Step 00, A6](../step-00-readiness-check/README.md#part-a-set-up)) and ask again in a new incognito chat.
 
-**➕ 7. Turn web search on.** In a new incognito chat with web search on, ask:
+Log both, and add: `Put my checked C001 total from step-00-readiness-check/NOTES.md next to both answers.` Then mark each right or wrong. You checked that total yourself in Step 00, so there's no recount (if it's missing, redo [check 5](../step-00-readiness-check/README.md#5-spreadsheets)'s filter once). Same model both times: the difference is what the harness let it do, guess from the text or run code on the file. If the guess was right this time, that's luck you can't see: only the code run shows its working. (If it ran code the first time anyway, note that too: the harness chose the tool.)
 
-```text
-What payment terms do food and drink wholesalers commonly give business customers? For each claim, give the link and quote the sentence it rests on.
-```
-
-Open two links and search each page for the quoted sentence. Is it there? Log it.
-
-**8. Choose models.** With [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/) in mind, paste in your project's main chat:
+**➕ 7. Search the web.** Web search is on unless you tell it not to. In a new incognito chat, ask:
 
 ```text
-Help me write step-01-what-ai-actually-is/work/model-choices.md, dated today: for five Copperleaf jobs (matching payments, the month-end report, drafting a reminder, summarising a customer email, a decision note for Amira), the model and effort I'd choose, and one line why. First ask me which models and settings my app shows today.
+What payment terms do food and drink wholesalers commonly give business customers? For each claim, give the link and quote the full sentence it rests on.
 ```
 
-**9. Test a cheaper model, instead of guessing (about 35 minutes).** A faster model or lower effort answers sooner and uses less of your usage limit, so for the right job it's the better choice, and the exam expects you to know which jobs. Test two, each in a new incognito chat:
+Open two links and search each page for the quoted sentence. Is it there? And who wrote the page: would you cite it in a workpaper? Log it.
+
+**8. Choose models.** With [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/) in mind, paste in your log thread:
+
+```text
+Help me write step-01-what-ai-actually-is/work/model-choices.md, dated today: for five Copperleaf jobs (matching payments, the month-end report, drafting a reminder, summarising a customer email, a decision note for Amira), the model and effort I'd choose, and one line why. First ask me which models and settings my app shows today. Then ask me my pick for each job, one at a time, and write my reason in my words. Don't choose for me.
+```
+
+The model and effort menu is under the message box; some models sit under **More models**.
+
+**9. Test a cheaper model, instead of guessing (about 30 minutes).** A faster model or lower effort answers sooner and uses less of your usage limit, so for the right job it's the better choice, and the exam expects you to know which jobs. Test two jobs, each in a new incognito chat:
 
 - **Job A, a count you can check.** Attach `copperleaf/invoices.csv` and ask: `Run code to count customer C001's invoices with status Open, list their invoice numbers and give the total.`
 - **Job B, a judgment from a policy.** Attach `copperleaf/policies/credit-and-collections-policy.md` and `copperleaf/emails/01-harbourline-payment-delay.md`, and ask:
@@ -125,17 +131,17 @@ Help me write step-01-what-ai-actually-is/work/model-choices.md, dated today: fo
   Harbourline asks Copperleaf to keep delivering while it pays late. Using only the policy, answer in three lines: 1. What the policy requires now. 2. Who decides. 3. The sections you used, each with the exact line quoted.
   ```
 
-Run each job twice: on the fastest model in your menu at its lowest effort (Haiku 5.5 at the time of writing), and on the model the vendor recommends for most work at its default effort (Opus 5.5, this bootcamp's default). If your plan lacks those, use the fastest and the strongest it has; with no effort setting, compare models only. Log each run with its model and how long it took, for example `Log: Job A, Haiku, low effort, 20 seconds:` and the answer. To check: Job A against your Step 00 total; Job B, find the first run's quotes in the policy once (each word for word, from the rule in force), then compare the other run with it line by line.
+Start each job on the fastest model in your menu at its lowest effort (Haiku 5.5 at the time of writing). Then, in the same chat, switch to the model the vendor recommends for most work at its default effort (Opus 5.5, this bootcamp's default) and press **Retry** under the answer: both settings answer the same message, with nothing to attach again. If your plan lacks those, use the fastest and the strongest it has; with no effort setting, compare models only. Log each run with its model and how long it took, for example `Log: Job A, Haiku, low effort, 20 seconds:` and the answer. One answer can be luck, so for Job B press Retry once more on the cheaper setting and log that run too. To check: Job A against your Step 00 total; Job B, find the first run's quotes in the policy once (each word for word, from the rule in force), then compare the other runs with it line by line. Ask of every Job B run: does any line go beyond what the policy says?
 
-Then paste:
+Then paste in your log thread:
 
 ```text
-Add a Tested section to step-01-what-ai-actually-is/work/model-choices.md: a grid of my four runs from field-notes.md (job, setting, time, right?, sections right?, what it left out). Then ask me one at a time: which jobs is the cheaper setting good enough for, which need the stronger one, and what would always picking the strongest cost Copperleaf? Write my words.
+Add a Tested section to step-01-what-ai-actually-is/work/model-choices.md: a grid of my runs from field-notes.md (job, setting, time, right?, sections right?, what it left out or added). Then ask me one at a time: which jobs is the cheaper setting good enough for, which need the stronger one, and what would always picking the strongest cost Copperleaf? Write my words.
 ```
 
 No setting removes one limit: a model can't know what isn't in its training or its context window.
 
-**10. Answer Rosa, keep a rule, and reflect.** First do the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/check-yourself/) round on your own, without AI help. Then paste in your project's main chat:
+**10. Answer Rosa, keep a rule, and reflect.** First do the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/check-yourself/) round on your own, without AI help. Then paste in your log thread:
 
 ```text
 Help me finish step-01-what-ai-actually-is/NOTES.md. Ask me one at a time, push back once on a vague answer, and write my words:
@@ -148,7 +154,7 @@ Help me finish step-01-what-ai-actually-is/NOTES.md. Ask me one at a time, push 
 Then suggest one line for our project instructions that makes this step's check automatic, such as "When you answer from a file, name the section and quote the exact line." Show it; don't add it yourself.
 ```
 
-Add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)). Then see it work. Your main chat has seen the answer in your log, so ask somewhere that hasn't: in your project's main chat, send `In a new thread that sees only this message: When does Copperleaf put an account on hold?` ([a fresh thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). Don't ask for a quote. It should find the policy, and answer with the section and the exact line, on its own. You started with an AI that said "90 days"; you end with your own Worker answering 60, with its proof, and keeping its first rule.
+Now see what the rule changes. Ask Ben's question somewhere that hasn't seen your log: in your project's main chat, send `In a new thread that sees only this message: When does Copperleaf put an account on hold?` ([a fresh thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). Open that thread and read its own reply, not the main chat's summary: does it name the section and quote the exact line? Then add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)) and send the same message again. Don't ask for a quote. Compare the two thread replies: the second should find the policy and answer with the section and the exact line, on its own. You started with an AI that said "90 days"; you end with your own Worker answering 60, with its proof, and keeping its first rule.
 
 ## Optional: repeat it in ChatGPT
 
@@ -165,9 +171,9 @@ Most of these are already columns in your log, so this is one read of `work/fiel
 - [ ] **A new chat forgets, and you can say why.** The new-chat row says the model is stateless and the new chat had an empty context window.
 - [ ] **Checked against Step 00.** Both count-and-total answers sit next to your checked C001 total, each marked right or wrong.
 - [ ] **The web sources were opened** (➕ 7). Two pages opened, and whether the quoted sentence was there.
-- [ ] **The cheaper setting was tested, not guessed.** The grid has all four runs, Job A matches your Step 00 total, and Job B's first-run quotes were found in the policy.
+- [ ] **The cheaper setting was tested, not guessed.** The grid has every run, Job A matches your Step 00 total, Job B's first-run quotes were found in the policy, and anything a run added beyond the policy is noted.
 - [ ] **Your answer to Rosa is grounded.** It says where "90 days" probably came from, using what you saw, and suggests a fix you tested in this step.
-- [ ] **The rule works.** Your project instructions ask for the section and the exact quote, and Ben's question, asked plainly in a fresh thread, came back with both.
+- [ ] **The rule works.** Your project instructions ask for the section and the exact quote, and Ben's question, asked plainly in a fresh thread after you added it, came back with both (read in the thread itself). You can say what changed from the thread you asked before the rule.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>

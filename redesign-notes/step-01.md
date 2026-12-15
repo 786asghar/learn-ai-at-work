@@ -119,3 +119,24 @@ One idea runs through all of it: **every answer comes in the same shape (answer,
 - **Leaner prompts:** instructions 1, 8, 9 (Tested) and 10 shortened; the ChatGPT column moved to the optional part.
 - **Pride and flow:** the step now has a story arc: reproduce Ben's mistake (2), see the fix (3), try to break it (4), and end with the learner's own Worker answering Ben's question plainly with section and quote (10, "see it work"). Rosa's answer is written as a short reply to Rosa.
 - **Competencies, not words:** each competency was traced to where it is practised and evidenced. One gap closed: a quote found word for word can still be the wrong rule (Appendix A keeps the old 90-day rule) or only half the rule (4.1 has two triggers). Instruction 3, Job B and Check it now ask: is it the rule in force, and does the answer leave anything out? Knowledge cutoff, tokens and emergent abilities stay concepts tested by the practice questions, as before.
+
+## Learner test and fixes (15 December 2026)
+
+Tested as a new learner in claude.ai (web, Chrome). Full report: `step-01-learner-test.md` in the project files. Muhammad said "improve"; these fixes are applied to the README, waiting for his review.
+
+| Instruction | Found in the test | Fix applied |
+| --- | --- | --- |
+| Intro | Incognito keeps connectors and web search on; no New chat button inside incognito | Say so; how to start a fresh one (X, then the ghost icon); log several answers at once |
+| 1 | Main chat can't write files ("can't reach your Mac"); 7-column table too wide | Log lives in one thread, "Step 01 log"; 5 columns; "never fill the last two yourself" |
+| 2 | Answered "15 days" from a connected connector (another company's policy) | Prompt adds "don't use any tools, connectors or web search"; log where it looked if it searched anyway |
+| 3 | Ctrl+F on a long quote fails in the raw .md (bold marks) | Search 3 or 4 words from the middle, in the fork on GitHub |
+| 6 | Right without code; "no code execution available" with code | Fallback: turn on Create and edit files (Step 00 A6); "right this time is luck you can't see" |
+| 7 | No web switch; quotes were fragments from one vendor's blog | "Web search is on unless you tell it not to"; "full sentence"; "who wrote the page?" |
+| 8 | Claude chose all five models itself | Prompt: ask my pick one at a time, write my reason, don't choose for me; paste in the log thread |
+| 9 | Same model gave two different answers; re-attaching is slow; Opus added a payment-plan hint | Switch model and press Retry; Retry the cheap setting once more; "does any line go beyond the policy?"; 35 → 30 min |
+| 10 | A fresh thread already found 60 days before any rule; the main chat's summary dropped the quote | Ask before and after adding the rule; read the thread's own reply |
+| Check it | — | Rule box: after the rule, read in the thread, compare with before; grid has every run |
+
+**Step 00 knock-ons (not applied; Step 00 is final and shared):** "Turn web search on or off" says use + → Web search, but the + menu has no web search switch (15 Dec 2026: Upload, Drive and artifacts, Plugins, Research); "A chat that keeps nothing" should say incognito keeps connectors on and how to start a fresh one; A6 may need "if it says it can't run code" as well as "can't create files". The web app's default model is Sonnet 5.5; Opus 5.5 reads "For complex work and everyday tasks".
+
+**Pattern candidate:** test each step once as a learner in the real app before calling it final; app facts (switches, defaults, what the main chat can do) drift faster than the text.
