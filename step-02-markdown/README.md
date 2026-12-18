@@ -98,7 +98,7 @@ Claude's flag is a pointer, not a check: it can miss a mistake, or flag a line t
 
 - **The four rules that changed in version 4.0** (payment terms, hold trigger, where limits come from, the Finance Manager's credit-note limit): Appendix A names them, but its right-hand column is a short version, so check each against the section it cites. No bullet may use or cite an Appendix A rule.
 - **Who approves what:** match section 11's table.
-- **Already checked:** the hold rule (Step 01) and the reminder days (Step 00). Compare the numbers and both halves of the hold rule; write "checked in Step 01" or "Step 00".
+- **Already checked:** the hold rule, checked in Step 01. Compare the numbers and both halves of the rule; write "checked in Step 01".
 - **Every other row:** open the policy in your fork on GitHub, press Ctrl+F (Cmd+F on a Mac) and search 3 or 4 words from the middle of the quote (bold marks can stop a longer search). Is it in the section named? Does the bullet say all the line says, and nothing more?
 - **Left out:** read the 3 left-out rules. Does the finance team need each one on the page?
 
@@ -161,7 +161,7 @@ Now see what the rule changes. In your project's main chat, send `In a new threa
 
 Most of these are in your check table, so this is one read of `work/policy-check.md`.
 
-- [ ] **Every row has your verdict** and how you know: the section it cites, section 11, Step 00 or 01, or the quote you found. Claude's flag is never the verdict.
+- [ ] **Every row has your verdict** and how you know: the section it cites, section 11, Step 01, or the quote you found. Claude's flag is never the verdict.
 - [ ] **No superseded rule.** The four changed rules match the sections they cite (payment terms are 30 days), and no bullet uses or cites an Appendix A rule.
 - [ ] **Every condition is whole.** Both halves of the hold rule in 4.1 are there.
 - [ ] **Nothing needed is left out.** You read the 3 left-out rules, and the ones the team needs are on the page with their sections.
