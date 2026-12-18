@@ -71,6 +71,8 @@ Create the project and link your folder:
 
 The project opens on its main chat, and your folder is listed under **Context**.
 
+> 🆕 **Do you have the new projects?** You do if you see an **Overview** pane (top right). If you see only a list of separate chats, yours is a **classic project**: **[join the waitlist for the new projects](https://claude.com/form/projects)** (Pro, Max and Ultra), and use the [stand-in for the coordinator](#no-coordinator-yet-the-stand-in) until they reach you.
+
 Add the project instructions (the standing rules on the office wall):
 
 1. Click the gear icon at the top of the project to open its settings.
@@ -98,9 +100,9 @@ Check one claim yourself: is the folder Claude names the one listed under **Cont
 > 💡 **Keep your computer awake.** A long job stops if your computer sleeps. Turn on **Settings → Desktop app → Keep computer awake**, and keep the lid open.
 
 <details>
-<summary>Your project shows a list of separate chats, and no Overview pane?</summary>
+<summary>More about new and classic projects</summary>
 
-That is a **classic project**. This bootcamp uses Claude's **new** projects: one main chat where a **coordinator** starts a **thread** for each job, and an **Overview** pane (top right) that lists the threads. If you see a **Project coordinator** switch, leave it on.
+This bootcamp uses Claude's **new** projects: one main chat where a **coordinator** starts a **thread** for each job, and an **Overview** pane (top right) that lists the threads. If you see a **Project coordinator** switch, leave it on.
 
 The new projects are a beta, rolling out since 17 September 2026 ([Anthropic](https://claude.com/resources/articles/projects-redesigned)). As checked on 11 December 2026 ([What are projects?](https://support.claude.com/en/articles/9517075-what-are-projects)):
 
@@ -108,7 +110,7 @@ The new projects are a beta, rolling out since 17 September 2026 ([Anthropic](ht
 - **Team and Enterprise:** your organization's owner turns them on.
 - **Free:** classic projects only, so use the free route (A9).
 
-Until they reach you, use the [stand-in for the coordinator](#no-coordinator-yet-the-stand-in). Nothing is lost when you switch.
+Nothing is lost when you switch.
 
 </details>
 
