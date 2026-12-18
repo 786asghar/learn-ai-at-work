@@ -35,9 +35,9 @@
 | Start | Do | Where | Done when |
 | --- | --- | --- | --- |
 | 0:00 | Concept talk: what an AI model is, and why it can sound right and be wrong | — | You can say what a context window is |
-| 0:15 | Your Claude project; what a skill is (5 minutes, before anyone installs one); the bootcamp's two skills (A7 and A7a, or A9 on the free plan) | Step 00, A7 and A7a | The project shows your folder, and both skills are installed |
-| 0:35 | The seven checks | Step 00, Part B | Each check passed or noted |
-| 1:20 | Save your results | Step 00, Part C | `NOTES.md` has your seven results |
+| 0:15 | Your Claude project; what a skill is (5 minutes, before anyone installs one); the bootcamp's two skills (A7 and A7a; on the free route, A9 and A7a) | Step 00, A7 and A7a | The project shows your folder, and both skills are installed |
+| 0:35 | Checks 1 and 2 | Step 00, Part B | Each check passed or noted |
+| 1:10 | Save your results, which is check 3 | Step 00, Part C | `NOTES.md` has your results, and your commit and tag are on GitHub |
 | 1:30 | The 90-days answer: ask, show it the policy, push back, new chat, count and total | Step 01, instructions 1 to 6 | Every row of your log has your verdict |
 | 2:45 | Commit Step 00 and what you have of step 01 | Keep it | Pushed in GitHub Desktop |
 
@@ -47,7 +47,7 @@
 
 > 🧩 **First, what is a skill?** A skill is a small folder of instructions, and sometimes code, that teaches Claude one kind of task: a procedure manual a new colleague keeps on the desk. Its heart is a file called `SKILL.md`: a name, a one-line description of when to use it, then the steps. Claude keeps only each skill's name and description in mind, and opens the full steps when a task matches, or when you name the skill ("Use the work-checker skill to…"). Some skills also carry code that Claude runs, which is how the work-checker does arithmetic with no AI in it. A skill can do things on your behalf, so install only ones you trust: these two come with the bootcamp, and you can read every file in `skills/`. In step 08 you write a skill of your own ([Sana's skill](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-3-nishas-firm/sanas-skill/) in the book shows one).
 
-Work through [Step 00](../../step-00-readiness-check/README.md) from [A7, your Claude project](../../step-00-readiness-check/README.md#then-your-claude-project) and A7a, the two skills (or A9 on the free plan), then [the seven checks](../../step-00-readiness-check/README.md#part-b-the-seven-checks) and [Part C](../../step-00-readiness-check/README.md#part-c-save-your-results). Each check says what "ready" looks like and gives its own test, so this page doesn't repeat them.
+Work through [Step 00](../../step-00-readiness-check/README.md) from [A7, your Claude project](../../step-00-readiness-check/README.md#then-your-claude-project) and A7a, the two skills (on the free route, A9 and A7a), then [the three checks](../../step-00-readiness-check/README.md#part-b-the-three-checks) and [Part C](../../step-00-readiness-check/README.md#part-c-save-your-results). Each check says what "ready" looks like and gives its own test, so this page doesn't repeat them.
 
 ### Step 01: What AI Actually Is
 
@@ -99,7 +99,7 @@ Now work it out by running code. Show the invoice numbers, the count and the tot
 
 If it says it can't run code, turn on **Create and edit files** in **Settings → Capabilities** ([Step 00, A6](../../step-00-readiness-check/README.md#part-a-set-up)) and ask again in a new incognito chat.
 
-Log both, and add: `Put my checked C001 total from step-00-readiness-check/NOTES.md next to both answers.` Then mark each right or wrong. You checked that total yourself in Step 00, so there's no recount (if it's missing, redo [check 5](../../step-00-readiness-check/README.md#5-spreadsheets)'s filter once). Same model both times: the difference is what the harness let it do, guess from the text or run code on the file. If the guess was right this time, that's luck you can't see: only the code run shows its working. (If it ran code the first time anyway, note that too: the harness chose the tool.)
+Log both, and add: `Put my checked C001 total from step-00-readiness-check/NOTES.md next to both answers.` Then mark each right or wrong. You checked that total yourself in Step 00, so there's no recount (if it's missing, redo [check 1](../../step-00-readiness-check/README.md#1-ask-claude-then-check-its-answer)'s filter once). Same model both times: the difference is what the harness let it do, guess from the text or run code on the file. If the guess was right this time, that's luck you can't see: only the code run shows its working. (If it ran code the first time anyway, note that too: the harness chose the tool.)
 
 ## Done today when
 
@@ -108,7 +108,7 @@ Tick each box before you leave. A box you can't tick is the first thing you do a
 - [ ] You can say what a context window is
 - [ ] The project shows your folder, and both skills are installed
 - [ ] Each check passed or noted
-- [ ] `NOTES.md` has your seven results
+- [ ] `NOTES.md` has your results, and your commit and tag are on GitHub
 - [ ] Every row of your log has your verdict
 - [ ] Pushed in GitHub Desktop
 - [ ] Step 00: every check you couldn't pass has a note saying what you will read.

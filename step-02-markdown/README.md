@@ -29,7 +29,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 
 ## Why this step matters
 
-You met Markdown's marks in [Step 00](../step-00-readiness-check/README.md#4-reading-markdown) and saw in Step 01 that a sure answer can be wrong. New here: the same reply looks different wherever you paste it, so you ask for the shape the reader needs. And a neat page can still drop a condition or carry an old rule, so every line names its section, and you check it.
+You opened a Markdown file, the credit policy, in [Step 00](../step-00-readiness-check/README.md#2-working-with-your-projects-coordinator) and saw in Step 01 that a sure answer can be wrong. New here: the same reply looks different wherever you paste it, so you ask for the shape the reader needs. And a neat page can still drop a condition or carry an old rule, so every line names its section, and you check it.
 
 ## What you will learn
 
