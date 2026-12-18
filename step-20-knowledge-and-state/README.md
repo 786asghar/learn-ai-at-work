@@ -93,7 +93,14 @@ Open the thread. Paste every prompt below there, unless a prompt says otherwise.
 Using chapter 8.3 of The AI Agent Factory, split copperleaf/policies/credit-and-collections-policy.md (version 4.0) into five KSoR concepts, one topic each, saved in step-20-knowledge-and-state/work/ksor/:
 payment-terms.md, credit-limits-and-holds.md, reminder-schedule.md, disputes-and-credit-notes.md, write-off-approval.md.
 
-Each file starts with a header between --- lines, with: type (Policy), title, status (draft), version (1), source (the policy version and sections), owner (Rosa, Finance Manager), approval (empty for now), effective_from (the policy's effective date), stale_after (the policy's next review), audience (finance-team). Below the header, the rule in plain words, with every number and condition exactly as the policy says and each sentence citing its section. Nothing from Appendix A. Then, below the five files here in this thread, show me a check table for each concept: every number, limit, number of days and "only", "never" or "who approves" in it, with the policy line it comes from, quoted word for word.
+Each file starts with a header between --- lines, with:
+- type (Policy), title, status (draft), version (1)
+- source (the policy version and sections), owner (Rosa, Finance Manager), approval (empty for now)
+- effective_from (the policy's effective date), stale_after (the policy's next review), audience (finance-team)
+
+Below the header: the rule in plain words, with every number and condition exactly as the policy says and each sentence citing its section. Nothing from Appendix A.
+
+Then, below the five files here in this thread, show me a check table for each concept: every number, limit, number of days and "only", "never" or "who approves" in it, with the policy line it comes from, quoted word for word.
 ```
 
 You don't re-read every sentence against the policy. A concept goes wrong at its numbers and conditions, so check those: find each quoted line in the policy with Ctrl+F, and check that the concept says the same number and the same condition. Then check Appendix A, the edge: for each old value in Appendix A (such as 45 days), search each concept with Ctrl+F; none should appear as a rule in force (a line saying what the rule used to be is fine). Read each concept through once: does it cover its topic, and only its topic? `Log:` each concept's result.
@@ -186,7 +193,7 @@ Create step-24-capstone/work/capstone-plan.md. Ask me one at a time, push back o
 - **A.** Give the likeliest answer, checked against what similar employers offer
 - **B.** Search the web for how other companies handle that benefit
 - **C.** Answer from memory of earlier chats where the topic came up
-- **D.** Abstain: say the record doesn't cover it, and name who can answer
+- **D.** Abstain: say the record doesn't cover it, and name the person who can answer
 
 **3.** A manager reviews what Claude has saved in memory for a client project and finds a note about a different client. What should she do? *Choose one.*
 

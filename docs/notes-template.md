@@ -5,7 +5,7 @@ Every step from 1 to 27 ends with a **Finish** instruction: Claude asks you its 
 ```markdown
 # Step NN notes: <the step's title>
 
-Route: Semester edition / Core path / Full route / Fast track   (keep one)
+Route: Semester edition / Core path / Full route / Fast track   (keep one; on a free Claude plan add "(free plan)")
 Hours: in class ___ · at home ___ · total ___   (on your own, "in class" means your build sessions)
 
 ## <one heading for each of the step's Finish questions, in its order>

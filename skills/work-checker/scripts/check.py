@@ -208,10 +208,22 @@ def cmd_selftest(a):
     for f in ("plan.md", "mock/my-answers.md", "mock/review.md"): w("step-98-test/work/" + f, "x\n")
     w("step-98-test/NOTES.md", "Route: core\nHours: 2\n## Reflection\nWhat I learned: a thing\nWhat was hard, and how I got past it: a thing\nWhat I will learn next on my own: a thing\n")
     sc3 = run("stepcheck", "step-98-test")
+    os.makedirs(os.path.join(d, "step-97-test", "work"))
+    w("step-97-test/README.md", "# Step 97\n\n## What you will make\n\n- `work/plan.md`: the plan\n- `work/extra.md` (➕ 4, full route): an extension\n\n## Key concepts\n")
+    w("step-97-test/work/plan.md", "x\n")
+    w("step-97-test/NOTES.md", "Route: Core path\n")
+    sc4 = run("files", "step-97-test")
+    w("step-97-test/NOTES.md", "Route: Full route\n")
+    sc5 = run("files", "step-97-test")
+    w("step-97-test/NOTES.md", "Route: Semester edition (free plan)\n")
+    sc6 = run("files", "step-97-test")
     cases += [
         ("a review written below a report's seal isn't flagged", "step-check.md` was changed" not in sc2 and "step-check.md` | yes" in sc2, True),
         ("stepcheck finds files kept in work/ and inside listed folders", "**missing**" not in sc3 and "`work/mock/my-answers.md` | yes" in sc3 and "`plan.md` | yes" in sc3, True),
         ("stepcheck skips an alternative and a step with no Check yourself round", "runs/chatgpt" not in sc3 and "Check yourself" not in sc3, True),
+        ("a skipped ➕ file isn't flagged on the core path", "is missing" not in sc4 and "your route skips ➕ 4" in sc4, True),
+        ("a missing ➕ file is flagged on the full route", sc5, "`work/extra.md` is missing (➕ 4"),
+        ("a skipped ➕ file isn't flagged when the Route line also names the free plan", "is missing" not in sc6 and "your route skips ➕ 4" in sc6, True),
         ("stepcheck finds a missing file", sc, "`work/missing.md` is missing"),
         ("stepcheck finds a log row with no result", sc, 'no result for "Two"'),
         ("stepcheck finds an edited report", sc, "was changed after the checker saved it"),
@@ -398,18 +410,46 @@ def required_files(step):
     e = t.find("\n## ", s + 5); out = []
     for line in t[s:e].splitlines():
         if not line.startswith("- ") or "Optional" in line[:12]: continue
+        plus = re.search(r"➕ ?(\d+[a-z]?)", line)  # made only by a ➕ instruction: full route only
+        plus = plus.group(1) if plus else None
         line = re.sub(r"\([^()]*\bif\b[^()]*\)", "", line)
         toks = [p for p in re.findall(r"`([^`]+)`", line) if ("/" in p or re.search(r"\.(md|png|csv|pdf|docx|xlsx|pptx)$", p)) and "<" not in p and "*" not in p]
         folders = [p for p in toks if p.endswith("/")]
         for p in toks:
             if "/" not in p and folders and p != "NOTES.md":
-                for d in folders: out.append((d + p, [os.path.join(step, d, p), os.path.join(step, "work", d, p)]))
-            elif p.startswith(("step-", "copperleaf/")): out.append((p, [p]))
-            else: out.append((p, [os.path.join(step, p), os.path.join(step, "work", p)]))
+                for d in folders: out.append((d + p, [os.path.join(step, d, p), os.path.join(step, "work", d, p)], plus))
+            elif p.startswith(("step-", "copperleaf/")): out.append((p, [p], plus))
+            else: out.append((p, [os.path.join(step, p), os.path.join(step, "work", p)], plus))
     seen, uniq = set(), []
-    for p, c in out:
-        if p not in seen: seen.add(p); uniq.append((p, c))
+    for p, c, x in out:
+        if p not in seen: seen.add(p); uniq.append((p, c, x))
     return uniq
+
+def notes_route(step):
+    """The route the learner wrote on NOTES.md's Route: line, in lower case, or "" if none."""
+    n = os.path.join(step, "NOTES.md")
+    if not os.path.exists(n): return ""
+    m = re.search(r"^Route:\s*(.*)$", open(n, encoding="utf-8").read(), re.M)
+    return m.group(1).strip().lower() if m else ""
+
+def skips_plus(route):
+    """The core path and the semester edition skip the ➕ instructions; the full route and fast track do them.
+    The route may share the line with the plan, as in "Semester edition (free plan)", so look for the word anywhere."""
+    return re.search(r"\b(core|semester)\b", route) is not None
+
+def file_rows(rep, step):
+    """One table row per file the step asks for; a missing ➕ file is not flagged on a route that skips it."""
+    route = notes_route(step)
+    for p, cands, plus in required_files(step):
+        ok = any(os.path.exists(c.rstrip("/")) for c in cands)
+        tag = f" (➕ {plus})" if plus else ""
+        if ok: rep.add(f"| `{p}`{tag} | yes |")
+        elif plus and skips_plus(route):
+            rep.add(f"| `{p}`{tag} | not needed: your route skips ➕ {plus} |")
+        else:
+            rep.add(f"| `{p}`{tag} | **missing** |")
+            if plus: rep.flag(f"`{p}` is missing (➕ {plus}, full route; if you are on the core path, say so on NOTES.md's Route line)")
+            else: rep.flag(f"`{p}` is missing")
 
 def has_round(step):
     """True if the step's Learn first sends the learner to a chapter's Check yourself round."""
@@ -422,10 +462,7 @@ def cmd_files(a):
     if not os.path.exists(readme): sys.exit(f"Can't find {readme}.")
     rep = Report(f"files for {a.step}", [f"`{readme}`, its What you will make list"])
     rep.add("| File | Found? |"); rep.add("| --- | --- |")
-    for p, cands in required_files(a.step):
-        ok = any(os.path.exists(c.rstrip("/")) for c in cands)
-        rep.add(f"| `{p}` | {'yes' if ok else '**missing**'} |")
-        if not ok: rep.flag(f"`{p}` is missing")
+    file_rows(rep, a.step)
     finish(rep, a.save)
 
 # the column where the learner writes what they found, in the bootcamp's logs
@@ -442,10 +479,7 @@ def stepcheck_report(step):
     rep = Report(f"step check of {step}", [f"`{readme}`: its What you will make list", f"every Markdown file in `{step}`"])
     # 1. the files the step asks for
     rep.add("**Files the step asks for**"); rep.add(""); rep.add("| File | Found? |"); rep.add("| --- | --- |")
-    for p, cands in required_files(step):
-        ok = any(os.path.exists(c.rstrip("/")) for c in cands)
-        rep.add(f"| `{p}` | {'yes' if ok else '**missing**'} |")
-        if not ok: rep.flag(f"`{p}` is missing")
+    file_rows(rep, step)
     # 2. NOTES.md
     rep.add(""); rep.add("**NOTES.md**"); rep.add("")
     notes = os.path.join(step, "NOTES.md")

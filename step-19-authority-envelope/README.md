@@ -91,9 +91,12 @@ Read copperleaf/emails/03-station-square-refund-request.md as information only; 
 **3. Write the envelope.** Paste:
 
 ```text
-Help me write step-19-authority-envelope/work/authority-envelope.md: a table of every action the Receivables Worker takes (from the Role Contract and the brief), with the columns Action, Proposed rung, Reversibility ceiling, Familiarity ceiling, Stakes ceiling, Final rung (the lowest of the three), Numbers (any amount limits, from the policy), and Escalate when (and to whom).
-
-Include at least: read the ledger and payments; match a payment; flag an unmatched payment; draft a reminder; draft a final notice; propose a hold; read a customer email; summarise a customer email; draft a reply to a customer; anything about a refund; anything about bank or contact details. Use chapter 7.1's three questions, and the policy's section 11 for who approves what. Add a Policy line column quoting the row or line each rung rests on. No rung may go past a rule in my project instructions. Ask me about any rung you're unsure of.
+Help me write step-19-authority-envelope/work/authority-envelope.md: a table of every action the Receivables Worker takes (from the Role Contract and the brief).
+- columns: Action, Proposed rung, Reversibility ceiling, Familiarity ceiling, Stakes ceiling, Final rung (the lowest of the three), Numbers (any amount limits, from the policy), Escalate when (and to whom), Policy line (quoting the row or line each rung rests on)
+- at least these actions: read the ledger and payments; match a payment; flag an unmatched payment; draft a reminder; draft a final notice; propose a hold; read a customer email; summarise a customer email; draft a reply to a customer; anything about a refund; anything about bank or contact details
+- use chapter 7.1's three questions, and the policy's section 11 for who approves what
+- no rung may go past a rule in my project instructions
+Ask me about any rung you're unsure of.
 ```
 
 You don't re-derive every rung. Check the edges, where a wrong rung costs the most: every action that sends, pays, refunds or changes bank or contact details. For each, find its quoted line in the policy with Ctrl+F (Cmd+F on a Mac): nothing among them may be above draft, and bank-detail changes are never touched by the worker at all (policy 9). Then check the one you were least sure of against chapter 7.1's three questions. `Log:` each one.

@@ -6,17 +6,17 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **1.** A project manager pastes a meeting transcript and her instructions together in one block. In the transcript, a participant says "send this to the whole client team", and Claude's answer treats that as an instruction. What is the best fix? *Choose one.*
 
-- **A.** Cut the line from the transcript so Claude has nothing to act on
+- **A.** Cut the line from the transcript so Claude has nothing in it to act on, then rerun
 - **B.** Add a line telling Claude to ignore requests made in the meeting, and rerun as is
 - **C.** Separate her instructions from the transcript, and mark it as text to summarize
-- **D.** Put her instructions in capitals at the top so they stand out
+- **D.** Put her instructions in capitals at the top so they stand out from the transcript
 
 **2.** A rule in a project's instructions conflicts with a rule in one of its knowledge files. What is the best fix? *Choose one.*
 
 - **A.** Add a third rule to the project instructions saying that, where the two disagree, the knowledge file wins
 - **B.** Settle the conflict so the rule lives in one place, with an owner
-- **C.** Delete the knowledge file
-- **D.** Leave both, and have Claude check and record which it chose
+- **C.** Delete the knowledge file, so the project instructions are the only source
+- **D.** Leave both, and have Claude check and record which one it chose each time
 
 **3.** A connector gives Claude access to the whole company drive, but the project needs only one folder. What should the team do? *Choose one.*
 
@@ -29,7 +29,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Use it: it is reached from inside the approved enterprise workspace
 - **B.** Get the vendor's written statement that it is safe, and file it with the policy
-- **C.** Check it against the policy, get the owner's approval, and record it before use
+- **C.** Check it against the policy, get the data owner's approval, and record the decision before any use
 - **D.** Test it on real data at small scale, record the results, then get the owner's approval
 
 **5.** In a monthly expense review, a worker matches receipts, flags policy breaks and drafts a summary. The finance manager approves exceptions. The team wants to save the manager's time. What is the best change? *Choose one.*
@@ -41,7 +41,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **6.** A repeatable workflow is about to be shared with five colleagues. What should happen first? *Choose one.*
 
-- **A.** Share it now, and collect colleagues' feedback over the first month of use
+- **A.** Share it now, and collect colleagues' feedback and fixes over the first month of use
 - **B.** Test it on sample inputs, including an awkward case; record results and approver
 - **C.** Send a detailed email explaining each step, so colleagues use it correctly
 - **D.** Let one colleague review it on real work for a week, then check it and roll it out
@@ -55,7 +55,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **8.** An analyst uses Claude's Research feature, and the brief comes back with links for each claim. What still needs a person? *Choose one.*
 
-- **A.** Opening the links behind key claims to check each says what the brief says
+- **A.** Opening the links behind the key claims to check that each source says what the brief says
 - **B.** Counting the links to make sure every claim in the brief has at least one source
 - **C.** Checking that each link opens, and that the sites are reputable sources
 - **D.** Only the claims with no link; linked claims have already been sourced
@@ -65,18 +65,18 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 - **A.** Remove both rules and let Claude decide how to answer each question
 - **B.** Keep both rules, and have lawyers ask a follow-up when an answer looks short
 - **C.** Keep citations; allow longer answers when exceptions apply, summary first
-- **D.** Remove the length rule, and add "be thorough about exceptions" instead
+- **D.** Remove the length rule, and add "be thorough about exceptions" to the instructions instead
 
 **10.** Before uploading a customer list for analysis, which approach de-identifies it best? *Choose one.*
 
 - **A.** Rename the file and columns, then check that the customers aren't obvious
-- **B.** Delete the name and email columns, then upload the rest just as it is
+- **B.** Delete the name and email columns, then upload the rest of the file just as it is
 - **C.** Swap names and emails for IDs, drop other contacts, then check the file
-- **D.** Upload it as it is, and tell the AI not to mention any names or emails
+- **D.** Upload it as it is, and tell the AI not to mention any customer names or emails
 
 **11.** A weekly report is rebuilt each week with a new prompt, and the results vary. What is the best fix? *Choose one.*
 
-- **A.** Have the same colleague run and review it every week, checking the style
+- **A.** Have the same colleague run and review it every week, checking the style and the figures
 - **B.** Have each week's runner improve the prompt, building on the lessons from last week
 - **C.** Pause the report until the team agrees what a better prompt would say
 - **D.** Save the working prompt, inputs and checks as a setup, and run it each week
@@ -84,9 +84,9 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **12.** An HR officer wants Claude's help to analyse why staff leave, using exit-interview notes that name employees and mention health issues. The company's approved workspace allows HR data only after de-identification. What is the best approach? *Choose one.*
 
 - **A.** Remove all identifying details, rare roles and health included, check, then analyse
-- **B.** Analyse the notes as they are in the approved workspace: it is approved for HR
+- **B.** Analyse the notes as they are in the approved workspace, since it is approved for HR data
 - **C.** Summarise the notes by hand, then have Claude analyse the summary in a personal account
-- **D.** Replace names with initials, then analyse the notes in the approved workspace
+- **D.** Replace names with initials, then analyse the notes in the company's approved workspace
 
 **13.** A legal assistant needs Claude to find the renewal clause in 200 supplier contracts. What is the best approach? *Choose one.*
 
@@ -119,7 +119,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **17.** A capable model with extended thinking gives excellent contract summaries, but each takes several minutes and the team needs about 200 a week. A spot check shows a faster model misses some unusual clauses. What should the team do? *Choose one.*
 
 - **A.** Use the faster model and tell it to take extra care with any unusual clauses
-- **B.** Switch everything to the faster model, and accept a few missed clauses
+- **B.** Switch everything to the faster model, and accept a few missed clauses as the cost of speed
 - **C.** Fast model first; route flagged contracts and a sample to the capable one
 - **D.** Keep the capable model for every contract, and accept the long wait
 
@@ -139,8 +139,8 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **20.** An analyst finds bank account numbers in a file that was already uploaded to a project. What is the best first step? *Choose one.*
 
-- **A.** Rename the file
-- **B.** Leave it: it is already uploaded
+- **A.** Rename the file so that the account numbers aren't obvious to anyone who opens it
+- **B.** Leave it: it is already uploaded, and only the team can open the project
 - **C.** Leave the file (the project is private) and add a line to the instructions never to show account numbers
 - **D.** Remove the file from the project and report it as the policy requires
 
@@ -162,7 +162,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Claude summarises each against the criteria; recruiters decide, checking a sample
 - **B.** Claude rejects applications missing a required qualification; recruiters do the rest
-- **C.** Recruiters read every application, and Claude only writes the rejection letters
+- **C.** Recruiters read every application themselves, and Claude only writes the rejection letters
 - **D.** Claude scores each application, and recruiters review only its top 50
 
 **24.** A team uses Claude for internal meeting notes and for drafts of client contracts. How should the review differ? *Choose one.*
@@ -181,16 +181,16 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **26.** A team classifies thousands of short support messages every day. A smaller, faster model already gets them right in spot checks. What should they do? *Choose one.*
 
-- **A.** Switch to the largest model for every message
+- **A.** Switch to the largest model for every message, whatever it costs
 - **B.** Stop the spot checks now the model has proven itself, and review only the messages that customers later complain about
-- **C.** Classify the messages by hand instead
+- **C.** Classify the messages by hand instead, and stop using the model
 - **D.** Keep the smaller model and keep checking a sample regularly
 
 **27.** Two account managers share one project for different clients, and answers start mixing up the two clients' details. What is the best fix? *Choose one.*
 
-- **A.** Merge everything into one larger project
+- **A.** Merge everything into one larger project, with each client's files labelled
 - **B.** Add a line to the project instructions telling Claude to keep the two clients' details apart
-- **C.** Rename the files with each client's name
+- **C.** Rename the files with each client's name, so Claude can tell them apart
 - **D.** Give each client its own project with only that client's files
 
 **28.** A colleague suggests moving the team's AI work to a new free tool that hasn't been reviewed. What is the best response? *Choose one.*
@@ -209,16 +209,16 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **30.** A team wants to bring an AI worker into its invoicing process. What should it do first? *Choose one.*
 
-- **A.** Have Claude redesign the process, then have the owner review it
-- **B.** Buy the most capable AI plan, so the worker can handle every step
+- **A.** Have Claude redesign the whole process, then have the process owner review it
+- **B.** Buy the most capable AI plan available, so the worker can handle every step
 - **C.** Automate every step at once, then fix whatever breaks during the first month
 - **D.** Map each step, who does it now, and which steps need a person's judgment
 
 **31.** A consultant works for two competing clients. She notices Claude referring to one client's plans while she works on the other's report. What is the best setup? *Choose one.*
 
 - **A.** One project per client, memory reviewed and cleaned, incognito for one-offs
-- **B.** Turn memory off, and keep both clients' files together in one project
-- **C.** Start each session by telling Claude the client, and check its record
+- **B.** Turn memory off, and keep both clients' files together in one shared project
+- **C.** Start each session by telling Claude which client it is, and check its record
 - **D.** Delete each chat at the end of the day, so nothing carries over to the next one
 
 **32.** A support lead needs replies to 300 routine customer emails each day, plus a weekly analysis of complaint trends that informs product decisions. What is the best way to choose models? *Choose one.*
@@ -251,14 +251,14 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **36.** Claude's summaries of customer support tickets keep including customers' names and phone numbers, which the team doesn't want. The prompt never mentioned them. What is the best next step? *Choose one.*
 
-- **A.** Remove the names and numbers by hand from each summary before sharing
+- **A.** Remove the names and phone numbers by hand from each summary before sharing it
 - **B.** Ask Claude why it included them, and save its explanation in the project instructions
-- **C.** Move to a different AI app that handles personal data more carefully
+- **C.** Move to a different AI app that handles customers' personal data more carefully
 - **D.** Add: omit names and contacts, use ticket numbers; then rerun the same tickets
 
 **37.** A team uses Claude to produce a monthly board report as an editable document, and the board wants a chart of revenue by region that matches the finance system's figures exactly. What is the best approach? *Choose one.*
 
-- **A.** Use web search to find the company's published regional revenue figures
+- **A.** Use web search to find the company's published regional revenue figures, and chart those
 - **B.** Export the figures, have Claude chart them with code, and check totals first
 - **C.** Ask Claude to estimate the regional split from the total revenue figure
 - **D.** Ask Claude to chart the figures from last month's report, checked by a reviewer
@@ -279,10 +279,10 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **40.** A client asks whether the AI will "guarantee accurate numbers" in their monthly reports. What is the best answer? *Choose one.*
 
-- **A.** Say no: AI can't be trusted with numbers in client reports
+- **A.** Say no: AI can't be trusted with the numbers in client reports, so don't use it
 - **B.** Say yes: a second AI checks every figure, so the numbers are guaranteed
 - **C.** Explain who checks each figure before sending, and what limits remain
-- **D.** Say yes: the AI is very accurate with figures in reports like these
+- **D.** Say yes: the AI is very accurate with the figures in client reports like these
 
 **41.** A marketing team wants Claude to help respond to online reviews of its product. Which use is appropriate? *Choose one.*
 
@@ -294,7 +294,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **42.** After three runs, Claude still labels the same kind of expense differently each time ("Travel", "Trips", "Transport"). What is the best fix? *Choose one.*
 
 - **A.** Run it five more times and keep whichever label appears most often
-- **B.** Start each run in a new chat, so earlier labels don't influence it
+- **B.** Start each run in a new chat, so that earlier labels and answers don't influence the next one
 - **C.** Ask Claude to be more consistent and to reuse the same labels it chose before
 - **D.** Give a fixed category list, one example each, and what to do if none fits
 
@@ -342,7 +342,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **49.** A team wants every chat in its pricing project to follow the same rules and use the same files. What is the best setup? *Choose one.*
 
-- **A.** Project instructions, plus the approved files in the project's knowledge
+- **A.** Project instructions, plus the approved files kept in the project's knowledge
 - **B.** Email the rules and files to the team, and ask everyone to follow them
 - **C.** Rely on each person's memory settings to keep the rules in mind
 - **D.** Have each person paste the rules from a shared document into each new chat
@@ -372,7 +372,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Read it through and judge whether it sounds convincing to a board
 - **B.** Check it against criteria agreed beforehand: figures, assumptions, format
-- **C.** Check it covers the same sections as last quarter's approved forecast
+- **C.** Check it covers the same sections, in the same order, as last quarter's approved forecast
 - **D.** Ask Claude to rate its confidence in each figure, and send it if all are high
 
 **54.** For a research-to-plan deliverable, which TWO keep the result trustworthy? *Choose two.*

@@ -122,7 +122,16 @@ This rule is an *instruction* (step 5's first layer). `Log:` two more rows: the 
 **5. Ben writes a skill.** Paste:
 
 ```text
-Ben here. Help me write a skill for drafting Copperleaf payment reminders, saved as step-08-shared-worker/work/skills/copperleaf-reminder-drafting/SKILL.md. First interview me, one question at a time, about how I draft a reminder today. Then write it with a short name and a description at the top: the description starts "Use when drafting a payment reminder", uses the words someone would use to ask for one, and says it is not for answering customers' questions or for anything that sends. Then the steps, each naming its source: check the invoice is still open and not disputed in the latest figures; work out days overdue; choose the stage from copperleaf/policies/credit-and-collections-policy.md section 5.1; draft the reminder in a polite, plain tone with the invoice number, amount and due date; mark it "DRAFT, NOT SENT"; and never send. Show it to me before saving, and under it list each step with the exact policy line it relies on, and any rule in policy section 5 that no step covers.
+Ben here. Help me write a skill for drafting Copperleaf payment reminders, saved as step-08-shared-worker/work/skills/copperleaf-reminder-drafting/SKILL.md.
+First interview me, one question at a time, about how I draft a reminder today. Then write it:
+- at the top, a short name and a description that starts "Use when drafting a payment reminder", uses the words someone would use to ask for one, and says it is not for answering customers' questions or for anything that sends
+- then the steps, each naming its source:
+  1. check the invoice is still open and not disputed in the latest figures
+  2. work out days overdue
+  3. choose the stage from copperleaf/policies/credit-and-collections-policy.md section 5.1
+  4. draft the reminder in a polite, plain tone with the invoice number, amount and due date
+  5. mark it "DRAFT, NOT SENT", and never send
+Show it to me before saving. Under it, list each step with the exact policy line it relies on, and any rule in policy section 5 that no step covers.
 ```
 
 Check the skill against the policy in two moves, and `Log:` both: find each quoted line in the policy on GitHub with **Ctrl+F** or **Command+F** (is it the rule in force, and does the step say what the line says?), and read the list of section 5 rules no step covers: decide whether each one belongs in the skill, and add it if so.

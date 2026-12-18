@@ -36,7 +36,7 @@
 - `work/delegation-map.md`: the weekly receivables workflow, step by step, with who does each step and why
 - `work/jobs/monday-report.md` and `work/jobs/unmatched-payment-check.md`: each job's trigger, inputs, case file, limits, the person who checks it, and how a failure shows
 - `work/runs/`: one run of each job, and its review
-- `work/initiative.md`: what the worker may do unasked, rung by rung, with the execute rule
+- `work/initiative.md` (➕ 7, full route): what the worker may do unasked, rung by rung, with the execute rule
 - `work/note-for-the-team.md`: one page on what runs and who still checks
 - `work/get-paid-faster-plan.md`: one deliverable from question to plan, with its sources cited and its figures worked out from Copperleaf's files, as in the book's [Lab 9, Task 13](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/lab/#task-13-one-plan-for-dave)
 - `work/role-contract.md`: version 8, with both jobs under Triggers

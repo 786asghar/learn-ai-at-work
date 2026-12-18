@@ -96,7 +96,12 @@ Correct anything that isn't what happened. Then check the rungs in one move: ope
 **4. Draft the briefing for Amira.** Paste:
 
 ```text
-Draft step-10-the-big-picture/work/briefing-for-amira.md, one page for Copperleaf's owner, in plain words. Sections: "What is changing" (the ladder of interaction and the five horizons, as the book's Preface and Five Horizons pages describe them; quote no more than one short line); "Where Copperleaf is today" (based on what we did in steps 3 to 9 of this bootcamp: which rungs the work is on now); "What the next rung would ask of Copperleaf" (the briefing, limits, checking and an accountable person it would need); and "Claims with a date" (every statement about a specific product's features, price or availability, each with the date, the source's link and the exact line it relies on, or removed). After the page, under "Sources for Copperleaf today", list each thing the page says Copperleaf does now, with the step and file of this bootcamp that shows it. Keep the page itself to one page.
+Draft step-10-the-big-picture/work/briefing-for-amira.md: one page for Copperleaf's owner, in plain words, with these sections.
+- "What is changing": the ladder of interaction and the five horizons, as the book's Preface and Five Horizons pages describe them; quote no more than one short line
+- "Where Copperleaf is today": based on what we did in steps 3 to 9 of this bootcamp, which rungs the work is on now
+- "What the next rung would ask of Copperleaf": the briefing, limits, checking and an accountable person it would need
+- "Claims with a date": every statement about a specific product's features, price or availability, each with the date, the source's link and the exact line it relies on, or removed
+After the page, under "Sources for Copperleaf today", list each thing the page says Copperleaf does now, with the step and file of this bootcamp that shows it. Keep the page itself to one page.
 ```
 
 **5. Check the claims, quote by quote.** You don't research each claim: you check that the quote is where Claude says it is. `Log:` each move.
@@ -233,7 +238,7 @@ You logged these as you went, so this is one read of `work/my-checks.md`. Every 
 
 **12.** Why does the book start with one AI Worker rather than a whole AI workforce? *Choose one.*
 
-- **A.** Managing one worker well is the foundation for coordinating a workforce
+- **A.** Managing one worker well is the foundation for coordinating a whole workforce
 - **B.** No product can run more than one AI Worker at a time for a company
 - **C.** One worker is always cheaper to run than several working on the same job
 - **D.** The vendors sell AI Workers only one at a time, under a single licence

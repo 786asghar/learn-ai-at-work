@@ -138,7 +138,16 @@ Update step-15-operating-rhythm/work/role-contract.md to Draft 2: add the remind
 First, in your Step 15 thread, write your guess without looking at any plan: `Log: my guess`, then which jobs you would start first, and why. A guess made first keeps your check honest. Then, in the main chat, paste:
 
 ```text
-Rosa's Monday has five jobs: (1) match last week's payments in copperleaf/payments-week-44.csv to invoices, (2) bring the aged-receivables figures up to date, (3) draft this week's payment reminders, (4) check every customer against their credit limit, and (5) read the emails in copperleaf/emails/ and list what each one asks for. Before you start anything, propose how you will split them: which jobs become threads now, side by side, and which wait, and for which other job's result. For each job, say what it reads, what it produces, and how I will know its result is right. Save the proposal as step-15-operating-rhythm/work/split-plan.md and wait for my approval.
+Rosa's Monday has five jobs:
+1. match last week's payments in copperleaf/payments-week-44.csv to invoices
+2. bring the aged-receivables figures up to date
+3. draft this week's payment reminders
+4. check every customer against their credit limit
+5. read the emails in copperleaf/emails/ and list what each one asks for
+Before you start anything, write step-15-operating-rhythm/work/split-plan.md, proposing how you will split them:
+- which jobs become threads now, side by side, and which wait, and for which other job's result
+- for each job: what it reads, what it produces, and how I will know its result is right
+Then wait for my approval.
 ```
 
 Check the proposal before you approve it. For each job it puts in the first wave, ask: does it need anything another job produces? For each job it holds back, ask: what exactly is it waiting for? For every job, ask: does it read everything it needs, including any file its name doesn't mention? And: is its "how I will know it's right" a check you could actually do? Open the files if you aren't sure. Add a line to `split-plan.md`: approved, or corrected (and what you changed and why), by you, with the date. Then reply, changing the brackets if you corrected the plan:

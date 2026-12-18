@@ -61,6 +61,7 @@ You don't need to read code. You check a script the way an accountant checks a c
 - `NOTES.md`: your answers to the four final-assessment questions and the discussion questions
 - A recorded project defence, because this step ends milestone 1
 - `work/checker-report.md`: the checker's report on the October report, unedited, with Claude's review beside it
+- `work/checker-balances.md`: the checker's totals by customer, unedited, for checking the report's five largest balances
 
 ## Key concepts
 
@@ -121,6 +122,7 @@ Run build_report.py with the run date 2026-11-02, the first working morning of N
 1. **The roll-forward.** Ask the thread to use the [work-checker skill](../docs/work-checker.md) to run `figures` command on `october-report.md` against your checked `figures.csv` and `copperleaf/payments-week-44.csv`, saved as `work/checker-report.md`: every figure it can't place is an exception you look into. Then the control totals should tie to your step 04 checks: open before **minus** applied equals open now, and applied **plus** unallocated equals your step 03 total of last week's payments. Open now must be your checked total from step 04's `my-checks.md`.
 2. **The bands.** The checker's report shows where each band total and the disputed total come from; any it marks "not found" is one to compare with your checked step 04 figures. If any differ, find out which one is right before going on.
 3. **The hold list, at its edges.** For each account on the list, find the 4.1 line it quotes in the policy on GitHub (**Ctrl+F** or **Command+F**). Then look at the two "closest" accounts the report names: sort your checked `figures.csv` by `days_overdue` to confirm the oldest invoice under 60 days, and check the share of its limit against 4.1's "more than 10 percent over". Neither should be on hold.
+4. **The five largest balances.** The script chose them, so check the choice. Ask the thread to use the work-checker skill for the total of `amount_open` by `customer_name` in your checked `figures.csv`, saved as `work/checker-balances.md`. Find the five largest yourself: are they the report's five, in the same order? Then check each one's limit against `copperleaf/customers.csv` with **Ctrl+F** or **Command+F**.
 
 **6. Fix it by hand, then run again.** Riverside Deli's payment with the reference "OCT STATEMENT" was unallocated. Pretend Ben has now phoned Riverside, and they confirmed it pays INV-4220. Add one row to `work/month-end/corrections.csv` by asking Claude:
 
@@ -164,6 +166,7 @@ You logged these as you went, so this is one read of `work/test-and-approval.md`
 - [ ] **The corrections file** has one row for each invoice a payment Rosa approved pays, and nothing else.
 - [ ] **The roll-forward ties** to your step 04 and step 03 checked totals, and every band and the disputed total match your checked figures.
 - [ ] **The hold list is right at its edges.** Each listed account's 4.1 line found, and neither "closest" account meets 4.1.
+- [ ] **The five largest are the five largest.** You picked them yourself from `checker-balances.md`, and each limit matches `customers.csv`.
 - [ ] **The correction worked, and only it.** Three totals fell by exactly 495.46, and nothing else changed.
 - [ ] **Same result, fresh thread.** The skill's run matches your corrected run line by line.
 - [ ] **The run says what it used,** at the top, and **nothing else changed** outside this step's folder.
@@ -239,7 +242,7 @@ These examples are made up and show no Copperleaf figures. Compare your own file
 
 - **A.** Use the real result: the script passed every test it was given
 - **B.** Rewrite the script from scratch, with a different approach to the sums
-- **C.** Find how the real data differs, such as a new column, then test again
+- **C.** Find how the real data differs, such as a new column, then test it again
 - **D.** Ask Claude to re-run the script on the real data with more effort
 
 **7.** Why keep a client's files in one place for the month-end? *Choose one.*

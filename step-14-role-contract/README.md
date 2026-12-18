@@ -92,7 +92,12 @@ From everything in steps 1 to 13 of this bootcamp (the work folders in my repo) 
 ```text
 Now help me write step-14-role-contract/work/role-contract.md, Draft 1, using the template in chapter 2.6 of The AI Agent Factory, with its six headings: Who it is, What it owes, What it works with, What bounds it, How it runs and is reached, Open questions.
 
-Go one heading at a time. For each, propose the lines, then ask me to confirm or change them before you go on. Use what we found in this thread. The worker is "Copperleaf Receivables Worker"; its owner is Rosa, Finance Manager. In "What bounds it", give every action one of: observe, recommend, draft, execute, escalate or never, with the policy line it rests on, and carry over every rule in my project instructions. Leave the Change log empty. Keep it to one page.
+Go one heading at a time. For each, propose the lines, then ask me to confirm or change them before you go on.
+- use what we found in this thread
+- the worker is "Copperleaf Receivables Worker"; its owner is Rosa, Finance Manager
+- in "What bounds it", give every action one of: observe, recommend, draft, execute, escalate or never, with the policy line it rests on, and carry over every rule in my project instructions
+- leave the Change log empty
+- keep it to one page
 ```
 
 Answer each heading in your own words. If you don't know something yet (how it will be evaluated, for example), put it under Open questions; later steps answer them.

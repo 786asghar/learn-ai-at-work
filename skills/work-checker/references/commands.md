@@ -14,7 +14,7 @@ Files can be CSV, or Markdown with tables: `--table N` picks a document's Nth ta
 | `allocations MATCHES` | No payment used twice, used for more than it is, or applied to an unknown invoice; no invoice overpaid | `--payments FILE`, `--invoices FILE` (defaults: Copperleaf's week-44 payments and invoices), `--payment-col`, `--invoice-col`, `--applied-col` |
 | `figures DOCUMENT` | Where each amount in a document comes from: a value, a column total, a group total, or several groups together | `--against FILE` (repeatable), `--also AMOUNT` (a figure checked earlier) |
 | `stepcheck STEP-FOLDER` | Before a step is committed: missing files, empty parts of `NOTES.md` (route, hours, Check yourself scores, the three Reflection lines), log rows with no result, checker reports edited after saving | none |
-| `files STEP-FOLDER` | Which files the step's *What you will make* list asks for, and which are missing | none |
+| `files STEP-FOLDER` | Which files the step's *What you will make* list asks for, and which are missing (a ➕ file is not missing when `NOTES.md`'s Route line says core path or semester edition) | none |
 
 ## Examples (Copperleaf)
 
