@@ -51,7 +51,7 @@ A choose-two answer is written `**N. A, D.**`.
 
 - **Scenarios from many kinds of work** (a clinic, a school office, a bakery, a sales team, a law firm), not only Copperleaf, so the idea transfers.
 - **Four options, one right** (two for "Choose two"), and every wrong option a mistake a learner could really make: checking AI with AI, trusting a confident tone, fixing the output instead of the brief, a rule in a prompt instead of a permission. No joke options, and none that argue against themselves.
-- **No giveaways.** The right answer is the longest option in no more than about a quarter of the questions, and not the shortest much more often. "Always", "never" or a two-part "X, and Y" shape must not mark the right or wrong options. Spread the right letters across A to D.
+- **No giveaways.** The right answer is the longest option in no more than about a quarter of the questions, and not the shortest much more often; nor should it be the second-longest in much more than a quarter (vary the length rank of the right answer). "Always", "never" or a two-part "X, and Y" shape must not mark the right or wrong options. Spread the right letters across A to D.
 - **Plain English,** short sentences, for learners who may read English as a second language.
 - **Never invent a URL.** Every **Read:** link is copied from a step README.
 - **Never copy** a question from the book's sample exams, the two mocks or the steps.

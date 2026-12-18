@@ -33,6 +33,8 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 - [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/): the limits and the second signature you set.
 - [Projects: one coordinator, many desks](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/projects-one-team-lead-many-desks/): the project you set up for receivables.
 - [Setting up the desk: keys, buildings and badges](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/setting-up-the-desk-keys-buildings-and-badges/): deciding what the desk may reach.
+- [Claude and ChatGPT: the same idea](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/claude-and-chatgpt-the-same-idea/): why both apps arrived at the same team behind the screen, and what is confirmed for each.
+- [From helper to AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/from-helper-to-ai-worker/): what is ready today, and the four things a business adds before an AI Worker touches money, customers or important records.
 - [The Architecture](https://agentfactory.panaversity.org/claude-and-chatgpt-2/architecture/overview/): optional and more technical: how the apps are built.
 - [Brightline's payment run, behind the screen](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/brightlines-payment-run-behind-the-screen/): one real job traced through everything above.
 - [Practice: what would you do?](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/practice-what-would-you-do/): short situations to test your choices before you set up Copperleaf's desk.
@@ -138,7 +140,14 @@ Check it in two moves. **What it can reach:** compare that section with what you
 ```text
 Create a project task that runs hourly, with exactly the instructions below.
 
-Prepare a draft list of payment reminders for Copperleaf Supply as of Monday 2 November 2026. Use step-04-three-deliverables/work/claude/figures.csv for what is still open and copperleaf/policies/credit-and-collections-policy.md section 5 for the schedule: for each overdue invoice, the highest stage it has reached (7, 21, 35, 45 or 60 days overdue), the action, and who does it. Leave out disputed invoices (section 6.2). Save the list as step-05-behind-the-screen/work/reminder-list-run-1.md, with a line at the top saying the files and policy version you used. Draft only. Use the linked folder to access files.
+Prepare a draft list of payment reminders for Copperleaf Supply as of Monday 2 November 2026.
+- what is still open: step-04-three-deliverables/work/claude/figures.csv
+- the schedule: copperleaf/policies/credit-and-collections-policy.md section 5
+- for each overdue invoice: the highest stage it has reached (7, 21, 35, 45 or 60 days overdue), the action, and who does it
+- leave out disputed invoices (section 6.2)
+- save it as step-05-behind-the-screen/work/reminder-list-run-1.md, with a line at the top saying the files and policy version you used
+- draft only
+- use the linked folder to access files
 ```
 
 Confirm it yourself: open **Scheduled** in the sidebar, or click the **+** icon in your project and select **Scheduled**. You should see the task there, with its instruction and the time of its next run. Hourly is the shortest schedule a scheduled task in a project can have, so you wait an hour at most for the first run: you stop the task in instruction 8.
@@ -222,22 +231,22 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 **1.** A Claude project is told in its instructions: "Never email customers." The connected email tool still allows sending. A colleague says the instruction makes it safe. What is true? *Choose one.*
 
 - **A.** The instruction is enough once a person reviews it and checks it is worded clearly
-- **B.** The instruction plus a strong model is enough: newer models obey rules
+- **B.** The instruction plus a strong model is enough, since newer models obey their rules
 - **C.** A permission (the tool unable to send) prevents it; a later check verifies it
-- **D.** The instruction is enough if it is repeated in every message sent to Claude
+- **D.** The instruction is enough if it is repeated in every single message sent to Claude
 
 **2.** A scheduled task runs every Monday to list overdue invoices. In week two it repeats a reminder that a person had already cancelled. Why is this likely? *Choose one.*
 
 - **A.** Each run starts fresh, and the cancellation was never saved where it reads
-- **B.** The scheduled task kept last week's output and repeated it this week
+- **B.** The scheduled task kept last week's output and simply repeated it this week
 - **C.** The cancellation was made in a chat, which the task reads but sometimes skips
-- **D.** The model behind the task was updated between the two weekly runs
+- **D.** The model behind the task was updated by Anthropic between the two weekly runs
 
 **3.** A cloud job produced a report, but when the analyst returned the next day the file was gone. What is the most likely cause? *Choose one.*
 
 - **A.** Claude removed the file after the job ended, as it does with draft output
-- **B.** The report was too large for the cloud job to keep after it ended
-- **C.** The connector to her drive was disconnected overnight by an admin
+- **B.** The report was too large for the cloud job to keep once the job ended
+- **C.** The connector to her drive was disconnected overnight by her company's admin
 - **D.** The job's workspace was cleared and the report never saved elsewhere
 
 **4.** A finance team sets up a Claude project to prepare payment runs. Which TWO settings best limit the damage if something goes wrong? *Choose two.*
@@ -272,8 +281,8 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 
 - **A.** Your latest message, plus a summary of the chat that Claude keeps updated
 - **B.** The chat, the project's instructions and files, and its tool results
-- **C.** Every chat in the project, plus every file you have ever uploaded
-- **D.** The project's files, plus whatever is open on your computer's screen
+- **C.** Every chat in the project, plus every file that you have ever uploaded to it
+- **D.** The project's files, plus whatever is open on your computer's screen at the time
 
 **9.** Which TWO actions should need a second signature from a person? *Choose two.*
 
@@ -307,7 +316,7 @@ The highest stage each overdue invoice has reached on 2 November 2026 (policy 5.
 
 - **A.** The model runs inside the session's computer and keeps its own notes on that desk
 - **B.** The model keeps what it learned in each call, so later calls already know it
-- **C.** It is stateless: it keeps nothing between calls, only what its context holds
+- **C.** It is stateless: it keeps nothing between calls, only what its context window holds
 - **D.** The model forgets between calls only when memory is turned off in Settings
 
 ### Answers

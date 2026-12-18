@@ -27,7 +27,7 @@ The skill comes ready to install: `skills/work-checker-skill.zip` in your bootca
    Use the work-checker skill to run its self-test, and tell me how many tests passed.
    ```
 
-   Claude runs the code on made-up files with planted mistakes. All 18 tests should pass. If any fails, or Claude says it can't run code, check step 1 and try again; if it still fails, ask in an issue.
+   Claude runs the code on made-up files with planted mistakes. All 20 tests should pass. If any fails, or Claude says it can't run code, check step 1 and try again; if it still fails, ask in an issue.
 
 On a **Team or Enterprise** plan, the organization's owner may need to allow skills and code execution first. Skills work on the **free plan** too.
 

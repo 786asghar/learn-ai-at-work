@@ -148,7 +148,12 @@ Use the work-checker skill's figures command on step-06-second-opinion/work/bank
 Every figure the [work-checker skill](../docs/work-checker.md) can't place is a line to look into first. Then, for the claims, in your main chat, paste:
 
 ```text
-Ask the Step 06 writer thread to make step-06-second-opinion/work/fact-check.md from the final bank-summary.md: every figure and every policy claim, one per line, each with exactly where it comes from (the row or band in figures.csv, the row in customers.csv, or the policy section and the exact line), and an empty column "Confirmed by me". Then list any sentence of the summary that has no line, and any policy section 4 or 5 rule that the summary leaves out. When I tell you what I found for a line, write my words in "Confirmed by me". Never fill it in yourself.
+Ask the Step 06 writer thread to make step-06-second-opinion/work/fact-check.md from the final bank-summary.md:
+- every figure and every policy claim, one per line
+- for each, exactly where it comes from: the row or band in figures.csv, the row in customers.csv, or the policy section and the exact line
+- an empty column "Confirmed by me"
+- below it, any sentence of the summary that has no line, and any policy section 4 or 5 rule that the summary leaves out
+When I tell you what I found for a line, write my words in "Confirmed by me". Never fill it in yourself.
 ```
 
 Then confirm, line by line, and tell the thread what you found for each:
@@ -221,7 +226,7 @@ The figures come from step 04: **36,878.25** owed in all, **17,765.64** overdue 
 **1.** Claude drafts a client proposal and then grades it 9/10 against the goal. The manager asks whether that grade means it's ready. What is the best answer? *Choose one.*
 
 - **A.** Yes, once Claude reviews its own draft again and records the checks it ran
-- **B.** No: a self-grade is an opinion; get an independent review and check the facts
+- **B.** No: a self-grade is only an opinion; get an independent review and check the facts
 - **C.** Yes: 9/10 is above the team's usual bar and the goal was written first
 - **D.** Only if a second, stronger model reviews it and gives the same grade or higher
 
@@ -277,15 +282,15 @@ The figures come from step 04: **36,878.25** owed in all, **17,765.64** overdue 
 **9.** After five rounds a draft reaches 9.5/10, but one quoted statistic can't be found in any source. What should happen? *Choose one.*
 
 - **A.** Correct or remove it, or mark it unverified, before it goes out
-- **B.** Run a sixth round: more rounds will fix the statistic too
-- **C.** Keep it: a 9.5 grade shows the rest of the draft is sound
+- **B.** Run a sixth round of review: more rounds will fix the statistic too
+- **C.** Keep it as it is: a 9.5 grade shows the rest of the draft is sound
 - **D.** Ask the reviewer whether the statistic sounds plausible for the field
 
 **10.** Why use one thread to write and a separate thread to grade? *Choose one.*
 
-- **A.** It costs less, because each thread uses a smaller context window
+- **A.** It costs less, because each thread then uses a smaller context window
 - **B.** So that each thread can run on a different model and its own effort level
-- **C.** Because one thread can't hold both the draft and the grading notes
+- **C.** Because one thread can't hold both the draft and all the grading notes
 - **D.** So the grader isn't marking its own work, which keeps the grade fair
 
 **11.** A writer has run three rounds. The grade went 7, 8.5 and 8.5, and every fact checks out against its source. What should happen next? *Choose one.*
@@ -298,9 +303,9 @@ The figures come from step 04: **36,878.25** owed in all, **17,765.64** overdue 
 **12.** A writer thread drafts a policy brief, and Claude adds a table listing every fact with its source and a column for the writer to tick. Which facts must the writer confirm herself before the brief is used? *Choose one.*
 
 - **A.** Only the facts that the reviewer thread flagged as weak or as unsourced
-- **B.** Only the facts whose source is a web page rather than a company file
+- **B.** Only the facts whose source is a public web page rather than a company file
 - **C.** Every fact the brief depends on, by opening the source the table names
-- **D.** None, as long as the writer and reviewer threads agree on the table
+- **D.** None, as long as the writer and the reviewer threads agree on the table
 
 ### Answers
 
