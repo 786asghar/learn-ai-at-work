@@ -53,7 +53,6 @@
 - `NOTES.md`: your answers to the four final-assessment questions and the discussion questions
 - A recorded project defence, because this step ends milestone 1
 - `work/checker-report.md`: the checker's report on the October report, unedited, with Claude's review beside it
-- `work/checker-balances.md`: the checker's totals by customer, unedited, for checking the report's five largest balances
 
 ## The plan for the 3 hours
 
@@ -118,16 +117,7 @@ This rule is an *instruction* (step 5's first layer). `Log:` two more rows: the 
 **5. Ben writes a skill.** Paste:
 
 ```text
-Ben here. Help me write a skill for drafting Copperleaf payment reminders, saved as step-08-shared-worker/work/skills/copperleaf-reminder-drafting/SKILL.md.
-First interview me, one question at a time, about how I draft a reminder today. Then write it:
-- at the top, a short name and a description that starts "Use when drafting a payment reminder", uses the words someone would use to ask for one, and says it is not for answering customers' questions or for anything that sends
-- then the steps, each naming its source:
-  1. check the invoice is still open and not disputed in the latest figures
-  2. work out days overdue
-  3. choose the stage from copperleaf/policies/credit-and-collections-policy.md section 5.1
-  4. draft the reminder in a polite, plain tone with the invoice number, amount and due date
-  5. mark it "DRAFT, NOT SENT", and never send
-Show it to me before saving. Under it, list each step with the exact policy line it relies on, and any rule in policy section 5 that no step covers.
+Ben here. Help me write a skill for drafting Copperleaf payment reminders, saved as step-08-shared-worker/work/skills/copperleaf-reminder-drafting/SKILL.md. First interview me, one question at a time, about how I draft a reminder today. Then write it with a short name and a description at the top: the description starts "Use when drafting a payment reminder", uses the words someone would use to ask for one, and says it is not for answering customers' questions or for anything that sends. Then the steps, each naming its source: check the invoice is still open and not disputed in the latest figures; work out days overdue; choose the stage from copperleaf/policies/credit-and-collections-policy.md section 5.1; draft the reminder in a polite, plain tone with the invoice number, amount and due date; mark it "DRAFT, NOT SENT"; and never send. Show it to me before saving, and under it list each step with the exact policy line it relies on, and any rule in policy section 5 that no step covers.
 ```
 
 Check the skill against the policy in two moves, and `Log:` both: find each quoted line in the policy on GitHub with **Ctrl+F** or **Command+F** (is it the rule in force, and does the step say what the line says?), and read the list of section 5 rules no step covers: decide whether each one belongs in the skill, and add it if so.
@@ -199,7 +189,6 @@ Run build_report.py with the run date 2026-11-02, the first working morning of N
 1. **The roll-forward.** Ask the thread to use the [work-checker skill](../../docs/work-checker.md) to run `figures` command on `october-report.md` against your checked `figures.csv` and `copperleaf/payments-week-44.csv`, saved as `work/checker-report.md`: every figure it can't place is an exception you look into. Then the control totals should tie to your step 04 checks: open before **minus** applied equals open now, and applied **plus** unallocated equals your step 03 total of last week's payments. Open now must be your checked total from step 04's `my-checks.md`.
 2. **The bands.** The checker's report shows where each band total and the disputed total come from; any it marks "not found" is one to compare with your checked step 04 figures. If any differ, find out which one is right before going on.
 3. **The hold list, at its edges.** For each account on the list, find the 4.1 line it quotes in the policy on GitHub (**Ctrl+F** or **Command+F**). Then look at the two "closest" accounts the report names: sort your checked `figures.csv` by `days_overdue` to confirm the oldest invoice under 60 days, and check the share of its limit against 4.1's "more than 10 percent over". Neither should be on hold.
-4. **The five largest balances.** The script chose them, so check the choice. Ask the thread to use the work-checker skill for the total of `amount_open` by `customer_name` in your checked `figures.csv`, saved as `work/checker-balances.md`. Find the five largest yourself: are they the report's five, in the same order? Then check each one's limit against `copperleaf/customers.csv` with **Ctrl+F** or **Command+F**.
 
 ## Done today when
 

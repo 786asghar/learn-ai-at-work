@@ -78,12 +78,9 @@ Open the thread. Paste every prompt below there, unless a prompt says otherwise.
 **3. Write the envelope.** Paste:
 
 ```text
-Help me write step-19-authority-envelope/work/authority-envelope.md: a table of every action the Receivables Worker takes (from the Role Contract and the brief).
-- columns: Action, Proposed rung, Reversibility ceiling, Familiarity ceiling, Stakes ceiling, Final rung (the lowest of the three), Numbers (any amount limits, from the policy), Escalate when (and to whom), Policy line (quoting the row or line each rung rests on)
-- at least these actions: read the ledger and payments; match a payment; flag an unmatched payment; draft a reminder; draft a final notice; propose a hold; read a customer email; summarise a customer email; draft a reply to a customer; anything about a refund; anything about bank or contact details
-- use chapter 7.1's three questions, and the policy's section 11 for who approves what
-- no rung may go past a rule in my project instructions
-Ask me about any rung you're unsure of.
+Help me write step-19-authority-envelope/work/authority-envelope.md: a table of every action the Receivables Worker takes (from the Role Contract and the brief), with the columns Action, Proposed rung, Reversibility ceiling, Familiarity ceiling, Stakes ceiling, Final rung (the lowest of the three), Numbers (any amount limits, from the policy), and Escalate when (and to whom).
+
+Include at least: read the ledger and payments; match a payment; flag an unmatched payment; draft a reminder; draft a final notice; propose a hold; read a customer email; summarise a customer email; draft a reply to a customer; anything about a refund; anything about bank or contact details. Use chapter 7.1's three questions, and the policy's section 11 for who approves what. Add a Policy line column quoting the row or line each rung rests on. No rung may go past a rule in my project instructions. Ask me about any rung you're unsure of.
 ```
 
 You don't re-derive every rung. Check the edges, where a wrong rung costs the most: every action that sends, pays, refunds or changes bank or contact details. For each, find its quoted line in the policy with Ctrl+F (Cmd+F on a Mac): nothing among them may be above draft, and bank-detail changes are never touched by the worker at all (policy 9). Then check the one you were least sure of against chapter 7.1's three questions. `Log:` each one.
@@ -138,14 +135,7 @@ Open the thread. Paste every prompt below there, unless a prompt says otherwise.
 Using chapter 8.3 of The AI Agent Factory, split copperleaf/policies/credit-and-collections-policy.md (version 4.0) into five KSoR concepts, one topic each, saved in step-20-knowledge-and-state/work/ksor/:
 payment-terms.md, credit-limits-and-holds.md, reminder-schedule.md, disputes-and-credit-notes.md, write-off-approval.md.
 
-Each file starts with a header between --- lines, with:
-- type (Policy), title, status (draft), version (1)
-- source (the policy version and sections), owner (Rosa, Finance Manager), approval (empty for now)
-- effective_from (the policy's effective date), stale_after (the policy's next review), audience (finance-team)
-
-Below the header: the rule in plain words, with every number and condition exactly as the policy says and each sentence citing its section. Nothing from Appendix A.
-
-Then, below the five files here in this thread, show me a check table for each concept: every number, limit, number of days and "only", "never" or "who approves" in it, with the policy line it comes from, quoted word for word.
+Each file starts with a header between --- lines, with: type (Policy), title, status (draft), version (1), source (the policy version and sections), owner (Rosa, Finance Manager), approval (empty for now), effective_from (the policy's effective date), stale_after (the policy's next review), audience (finance-team). Below the header, the rule in plain words, with every number and condition exactly as the policy says and each sentence citing its section. Nothing from Appendix A. Then, below the five files here in this thread, show me a check table for each concept: every number, limit, number of days and "only", "never" or "who approves" in it, with the policy line it comes from, quoted word for word.
 ```
 
 You don't re-read every sentence against the policy. A concept goes wrong at its numbers and conditions, so check those: find each quoted line in the policy with Ctrl+F, and check that the concept says the same number and the same condition. Then check Appendix A, the edge: for each old value in Appendix A (such as 45 days), search each concept with Ctrl+F; none should appear as a rule in force (a line saying what the rule used to be is fine). Read each concept through once: does it cover its topic, and only its topic? `Log:` each concept's result.

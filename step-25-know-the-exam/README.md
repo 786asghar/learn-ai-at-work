@@ -52,7 +52,7 @@ All in this step's `work/` folder:
 - `work/exam-facts.md`: the facts of the three exams in your own words, which ones you will take, and the book's five-step route matched to your bootcamp steps
 - `work/readiness.md`: your Check yourself scores from steps 1 to 23, by domain
 - `work/practice-in-claude.md`: the guide's eight practice tasks, each with the step and file where you did it in Claude, or what you did about it now
-- `work/patterns.md` (➕ 5, full route): the five patterns, each in your own words with a moment from your own bootcamp work where you used it
+- `work/patterns.md`: the five patterns, each in your own words with a moment from your own bootcamp work where you used it
 - `work/words.md`: the exam's words and the book's words, with where in the bootcamp you did each one
 - `work/basic-resit.png` and `work/sitting-1.png`: the results pages of the two sample exams you sat
 - `work/missed.md`: for every question you missed in sitting 1, the book section the results page names, and the domain
@@ -142,7 +142,7 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 - [ ] **The facts are right.** Every figure in `exam-facts.md` (questions, minutes, pass mark, unscored questions, fee, retakes) matches the Appendix C page.
 - [ ] **No score was invented.** The highest, the lowest and one missing score in `readiness.md` were found by you in their `NOTES.md` files, and missing scores say "missing".
 - [ ] **The practice is real.** Every row of `practice-in-claude.md` names a file that exists, and says live or simulated truthfully.
-- [ ] **The patterns are yours.** (➕ 5) Every pattern in `patterns.md` names a real step and file from your own work.
+- [ ] **The patterns are yours.** Every pattern in `patterns.md` names a real step and file from your own work.
 - [ ] **The sittings were honest.** Both were timed, in one sitting each, with no AI app open, and their screenshots are in `work/`.
 - [ ] **No exam question left the exam.** `missed.md` holds book sections and domains only, and no prompt in `prompts.md` contains a sample exam question.
 - [ ] **The weakest domains follow the evidence.** `baseline.md` uses all three sources, and its choice of two domains is explained.

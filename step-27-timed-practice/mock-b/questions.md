@@ -7,14 +7,14 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **1.** Claude's research brief quotes a regulator saying a rule "will take effect in June". The link goes to the regulator's site, but the page doesn't contain that sentence. What should the analyst do? *Choose one.*
 
 - **A.** Rephrase it as a paraphrase, so it no longer claims to be an exact quote
-- **B.** Ask Claude to check its sources again and verify the quote with a new link
+- **B.** Ask Claude to check its sources and verify the quote with a new link
 - **C.** Keep it: the link goes to the right regulator's official site
 - **D.** Treat the quote as unsupported: remove it or find the real source first
 
 **2.** A bank wants Claude to decide which loan applications to approve. How should this use be rated? *Choose one.*
 
 - **A.** Appropriate with review, if a sample of its decisions is checked monthly
-- **B.** Appropriate, if the model is tested as accurate on the bank's past applications
+- **B.** Appropriate, if the model is tested as accurate on past applications
 - **C.** Inappropriate for the AI to decide; it may summarise for a loan officer
 - **D.** Appropriate: the bank's loan rules are clear and written down
 
@@ -41,17 +41,17 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **6.** A Claude analysis of staff turnover will be presented to the leadership team in a 10-minute meeting and kept for HR's records. What output fits best? *Choose one.*
 
-- **A.** A single slide holding all the key numbers, with the full report filed later
+- **A.** A single slide holding all the key numbers, with the report filed later
 - **B.** A few slides with the findings and decision, plus a full report for the file
-- **C.** A spreadsheet of the raw data, so leaders can explore it themselves in the meeting
+- **C.** A spreadsheet of the raw data, so leaders can explore it in the meeting
 - **D.** A detailed report with every finding, shown on screen and then filed with HR later
 
 **7.** A team member suspects a Claude-drafted policy summary given to staff misstates a legal requirement. What should the team do first? *Choose one.*
 
 - **A.** Quietly replace the summary with a corrected version, so staff aren't confused
-- **B.** Ask Claude to check it against the source law, and to record any fix that it makes
+- **B.** Ask Claude to check it against the source law and record any fix
 - **C.** Check it against the source; if wrong, correct it, tell recipients, record it
-- **D.** Wait for a complaint: the summary may well turn out to be right, and nothing is lost
+- **D.** Wait for a complaint: the summary may well turn out to be right
 
 **8.** Which TWO steps in a customer-refund workflow should stay with a person? *Choose two.*
 
@@ -77,14 +77,14 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **11.** In a research-to-report workflow, a reviewer finds that one key source is a vendor's marketing page. What is the best response? *Choose one.*
 
 - **A.** Flag the claims that rely on it, seek an independent source, or say none exists
-- **B.** Drop the page from the sources but keep its claims, since other vendors say the same
-- **C.** Keep it: the vendor is the best source of facts about its own product and its features
+- **B.** Drop the page from the sources but keep the claims, as other vendors agree
+- **C.** Keep it: the vendor is the best source of facts about its own product
 - **D.** Replace it with a source Claude suggests, and move on to the next section of the brief
 
 **12.** A sales manager wants to upload a CRM export to Claude to find churn patterns. The export includes names, emails, phone numbers and purchase history. The approved workspace allows only de-identified customer data. What should be uploaded? *Choose one.*
 
 - **A.** Names and emails with purchase totals: contact details aren't sensitive
-- **B.** Purchase history under coded IDs, with identifiers removed and the file checked
+- **B.** Purchase history under coded IDs, identifiers removed, the file checked
 - **C.** The export with names removed but emails kept, to match patterns back later
 - **D.** The full export: the workspace itself is approved for business data
 
@@ -119,7 +119,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **17.** Claude summarizes a 60-page tender and says the bid deadline is 14 March. The team is about to plan around that date. What is the best check? *Choose one.*
 
 - **A.** Check the date against the team's calendar for any planning clashes
-- **B.** Ask Claude how confident it is in the date, and double-check it if under 90%
+- **B.** Ask Claude how confident it is in the date, and check it if under 90%
 - **C.** Re-summarise in a new chat and accept the date if both of the summaries agree
 - **D.** Find the deadline in the tender itself, and check for later amendments
 
@@ -135,7 +135,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 - **A.** Before journal entries are posted, once each difference is explained
 - **B.** After the reconciliation, before Claude explains any of the differences
 - **C.** At the start, before Claude reads any of the bank statements
-- **D.** At month end, once all of the journal entries have been posted and closed
+- **D.** At month end, once all of the entries have been posted and closed
 
 **20.** Which TWO are good reasons to start a fresh chat rather than continue a long one? *Choose two.*
 
@@ -148,14 +148,14 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Use a newer model, which is less likely to copy figures from an example it's given
 - **B.** Say the example shows style only, and this year's data is the only figure source
-- **C.** Remove the example entirely, and describe in words the style the report should follow
-- **D.** Keep the example, and ask Claude to double-check that every figure in the draft is current
+- **C.** Remove the example, and describe the style it should follow in words
+- **D.** Keep the example, and ask Claude to double-check that every figure is current
 
 **22.** A consultant must produce a 20-page report with charts as an editable file for a client. Which approach fits best? *Choose one.*
 
 - **A.** Ask for the full report in one long chat message, then review it closely
 - **B.** Get the text in chat, paste it into a word processor, and build the charts by hand
-- **C.** Have Claude create the document as a file, with charts built with code, then review it
+- **C.** Have Claude create the document as a file, charts built with code, then review it
 - **D.** Ask Claude to describe each chart, so the client's team can draw them
 
 **23.** A support project's instructions say "Never discuss refunds". Customers who ask about refunds get no help at all. What is the best rewrite? *Choose one.*
@@ -169,8 +169,8 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Workflows should be rebuilt from scratch every month, so they keep up with change
 - **B.** Workflows depend on their inputs, so upstream changes need a retest and an owner
-- **C.** The model has changed since testing, so have a reviewer check the output and retest it
-- **D.** The workflow was never properly tested, or the upstream change wouldn't have broken it
+- **C.** The model has changed since testing, so have a reviewer check and retest it
+- **D.** The workflow was never properly tested, or the change wouldn't have broken it
 
 **25.** Which TWO details should each knowledge file in a team project carry? *Choose two.*
 
@@ -195,7 +195,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **28.** A project's answers keep citing a policy that was withdrawn last month. The file is still in the project's knowledge. What should be done? *Choose one.*
 
-- **A.** Rename the old file "OLD", so Claude can tell it is no longer the policy in force
+- **A.** Rename the old file "OLD", so Claude can tell it is no longer in force
 - **B.** Remove the withdrawn file, add any replacement, note the change, and test it
 - **C.** Keep it for reference, and tell Claude in the project instructions never to quote it
 - **D.** Leave it, and tell users to check a policy's date before relying on it
@@ -230,10 +230,10 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **33.** A compliance officer asks Claude for a checklist that branch staff will tick through during audits. Which format is best? *Choose one.*
 
-- **A.** A table of every regulation, with the full text of each one printed beside it
+- **A.** A table of every regulation, with the full text beside each one
 - **B.** A short numbered checklist, one check per line, with space for the result
 - **C.** A narrative explaining the audit rules in full, section by section, for staff
-- **D.** A slide deck that explains each audit check and why the reviewers need to check it
+- **D.** A slide deck that explains each audit check and why reviewers check it
 
 **34.** Which TWO signs suggest a task needs a more capable model or more thinking effort? *Choose two.*
 
@@ -272,9 +272,9 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 **39.** A vendor updates its AI service terms, allowing it to use customer inputs for training unless a setting is turned off. What does diligence require? *Choose one.*
 
-- **A.** Nothing new: the vendor was approved after a recorded review last year, so it still is
+- **A.** Nothing new: the vendor was approved after a recorded review last year
 - **B.** Keep using it, and ask staff to stop entering customer data, just in case
-- **C.** Stop all AI use across the whole team at once until legal has reviewed the change
+- **C.** Stop all AI use across the team at once until legal has reviewed it
 - **D.** Review the terms against policy, check the setting, record the decision
 
 **40.** A manager asks Claude to weigh three office locations against cost, commute times and lease terms, with trade-offs explained for the board. Which choice fits best? *Choose one.*
@@ -287,7 +287,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **41.** A monthly board pack is built with Claude by whoever is free, and quality varies. What is the best way to make it repeatable? *Choose one.*
 
 - **A.** A shared folder of the best past packs, so builders copy what the board liked
-- **B.** More time each month for whoever builds the pack, so they can work more carefully
+- **B.** More time each month for whoever builds it, so they can work carefully
 - **C.** A saved setup: brief, inputs, checks and a good example, tested and owned
 - **D.** A rule that the most senior person available always builds the pack
 
@@ -301,8 +301,8 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **43.** Two Claude drafts of a policy summary are both accurate. One is two pages, the other one page. The readers are field staff who check it on their phones. How should the reviewer decide? *Choose one.*
 
 - **A.** By the readers' criteria: one page, if it covers what field staff need
-- **B.** Whichever one Claude produced with less effort, since it is simpler for everyone
-- **C.** Ask Claude which version better suits field staff, and use whichever it picks
+- **B.** Whichever one Claude produced with less effort: it is simpler
+- **C.** Ask Claude which version better suits field staff, and use that
 - **D.** The two-page version: more detail is safer, and field staff can always scroll
 
 **44.** A marketing team wants Claude to draft social posts that follow its brand rules every time, across many chats and team members. Which TWO help most? *Choose two.*
@@ -330,8 +330,8 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Remove or tighten the new background, then rerun on the same input
 - **B.** Have Claude review and rate the whole brief, and rewrite the weak parts
-- **C.** Start again with a brand-new brief, written from scratch this week by the team
-- **D.** Switch to a different model, in case the current one has changed since last week
+- **C.** Start again with a brand-new brief, written from scratch this week
+- **D.** Switch to a different model, in case the current one has changed
 
 **48.** A user notices that Claude's memory has stored a client's confidential pricing from an earlier chat. What should she do? *Choose one.*
 
@@ -364,9 +364,9 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 **52.** A team iterates on a prompt by changing the role, the format and the examples at the same time, and the output improves. Why is this a weak way to iterate? *Choose one.*
 
 - **A.** Changing several things at once only wastes tokens on longer prompts
-- **B.** Prompts should be left alone once a first version has worked well enough
+- **B.** Prompts should be left alone once a first version has worked
 - **C.** They can't tell which change helped, so may keep ones that hurt
-- **D.** The output can't really have improved if three things changed at the same time
+- **D.** The output can't really have improved if three things changed
 
 **53.** A firm sets up a project for its HR team, with policies in knowledge and instructions on tone. A manager outside HR asks to be added to look up one policy. What is the best response? *Choose one.*
 
@@ -463,7 +463,7 @@ This mock follows the CCAO-F 1.1 exam guide's blueprint: 11 questions on domain 
 
 - **A.** Ask Claude for a recommendation on day one, then find evidence to support it
 - **B.** Agree the question and criteria, gather and check evidence, analyse, draft
-- **C.** Gather as much research as possible first, then decide what question it answers
+- **C.** Gather as much research as possible, then decide what question it answers
 - **D.** Draft the slides first, then review the evidence behind each one
 
 **67.** Which TWO data items are hardest to de-identify safely in a small company's staff survey? *Choose two.*

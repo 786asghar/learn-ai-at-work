@@ -47,10 +47,10 @@ It also trains a habit the exam itself tests: don't trust an answer key, includi
 All in this step's `work/` folder:
 
 - `work/revision-plan.md`: your weak skills, from the Appendix C map, with what you did for each and your Check yourself scores before and after
-- `work/explain-it.md` (➕ 4, full route): each weak skill explained in your own words, with the questions a skeptical examiner asked you and how you answered
-- `work/practice-questions.md` (➕ 5, full route): twelve scenario questions on your two weakest domains, each with your answer, why each wrong choice is wrong, the pattern the right one follows, and the book section you checked the key against
+- `work/explain-it.md`: each weak skill explained in your own words, with the questions a skeptical examiner asked you and how you answered
+- `work/practice-questions.md`: twelve scenario questions on your two weakest domains, each with your answer, why each wrong choice is wrong, the pattern the right one follows, and the book section you checked the key against
 - `work/pace-drill.md`: a timed drill of twenty questions, with your time for each block of five
-- `work/feature-drill.md` (➕ 7, full route): six jobs done live with the feature you chose and why, and your layer-by-layer table from the `Layer lab` project
+- `work/feature-drill.md`: six jobs done live with the feature you chose and why, and your layer-by-layer table from the `Layer lab` project
 - `work/prompts.md`: every prompt you wrote for this step
 - `work/my-checks.md`: your log of every check, with your results in your own words
 - `NOTES.md`: what moved, what didn't, and what you will watch for in step 27
@@ -104,7 +104,7 @@ Answer all twelve on paper first, with a timer. Then open the key. Under each qu
 
 **6. Drill the pace.** Ask Claude, in a fresh chat, for twenty new scenario questions spread across all six domains in their exam weights, with the key hidden in a separate reply that you ask for only when you have finished, each with its book section and deciding sentence quoted. Answer all twenty in one go in 35 minutes, noting the time at every fifth question. In `work/pace-drill.md`, record your time for each block of five, your score, and which kind of question slowed you down. Check the key against the book as in instruction 5 before you count your score. If any block took more than 9 minutes, write one change you will make in step 27 (for example: read the question line before the scene, or flag and move on at two minutes).
 
-**➕ 7. Prove you can choose and configure Claude's features (full route, about 2 to 3 hours).** Domains 3 and 5 test what you can do with Claude itself, not only what you know, so the full route does this whatever its weakest domains. On the core path it is optional, but do it if Domain 3 or 5 is one of your two weakest.
+**➕ 7. Prove you can choose and configure Claude's features (everyone, about 2 to 3 hours).** Domains 3 and 5 test what you can do with Claude itself, not only what you know, so everyone does this, whatever their weakest domains.
 
 *Part A: choose the capability.* For each of these six jobs, choose how you would do it in Claude: in a project, with a skill, with research, through a connector, as an artifact, with code execution, with memory on or off, or in an incognito chat. Then **do it, live**, and in `work/feature-drill.md` write what you chose and why it beats two of the alternatives.
 
@@ -144,7 +144,7 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 - [ ] **Every practice key was checked.** Each of the twelve questions, and each drill question you counted, names the book section you checked its key against, and any key you disagree with is marked, with why.
 - [ ] **Every wrong choice is explained.** Each practice question says why each wrong choice is wrong, in your own words.
 - [ ] **The drill was timed.** `pace-drill.md` has a time for every block of five.
-- [ ] **The features were used, not described.** (➕ 7) Each of the six jobs in `feature-drill.md` was done live (or is marked *simulated*), and the layer table records what you actually saw after each change.
+- [ ] **The features were used, not described.** Each of the six jobs in `feature-drill.md` was done live (or is marked *simulated*), and the layer table records what you actually saw after each change.
 - [ ] **No exam question left the exam.** No prompt in `prompts.md` contains a sample exam question.
 
 ## Practice questions
@@ -232,7 +232,7 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 
 - **A.** Reread all three chapters in order, from the first page to the last
 - **B.** Redo the four missed questions until each answer is remembered
-- **C.** Group the misses by the guide's skill, then revise, practise and retest
+- **C.** Group the misses by the guide's skill, revise, practise, retest
 - **D.** Move on to other domains, since four misses is a small number
 
 ### Answers
@@ -285,10 +285,10 @@ Do this last, after your notes. Every step ends this way: you, not the AI, decid
 ## Submission checklist
 
 - [ ] `work/revision-plan.md`: each weak skill, what you did, and Check yourself scores before and after
-- [ ] `work/explain-it.md` (➕ 4)
-- [ ] `work/practice-questions.md` (➕ 5): twelve questions, your answers, every wrong choice explained, and each key checked against the book
+- [ ] `work/explain-it.md`
+- [ ] `work/practice-questions.md`: twelve questions, your answers, every wrong choice explained, and each key checked against the book
 - [ ] `work/pace-drill.md`: twenty questions, timed in blocks of five
-- [ ] `work/feature-drill.md` (➕ 7): the six jobs, each with your choice and why, and the layer table
+- [ ] `work/feature-drill.md`: the six jobs, each with your choice and why, and the layer table
 - [ ] `work/prompts.md`: every prompt you wrote for this step
 - [ ] `work/my-checks.md`: every check you made, with your result in your own words
 - [ ] **Checked:** every grouping's quoted map line found by you, and every answer key you counted checked by finding its deciding sentence in the book section

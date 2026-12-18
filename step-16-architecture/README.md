@@ -242,23 +242,23 @@ Help me finish step-16-architecture/NOTES.md, in the layout of docs/notes-templa
 **11.** A colleague says an AI Worker needs an always-on machine to keep its history. What is the book's answer? *Choose one.*
 
 - **A.** Yes: without a standing machine, the worker loses its history after each run
-- **B.** Yes, but only for workers that run more than once a day on a fixed schedule
+- **B.** Yes, but only for workers that run more than once a day on a schedule
 - **C.** No: what must last lives in its records, which each fresh run reads first
-- **D.** No: the model itself keeps the history, so no standing machine is needed at all
+- **D.** No: the model itself keeps the history, so no machine is needed at all
 
 **12.** Which is a real cost of a worker that has no permanent machine? *Choose one.*
 
 - **A.** Each run rebuilds the context it needs, costing tokens and startup time
 - **B.** Its work can't be audited afterwards, because the machine that did it is gone
-- **C.** Its history is lost each night, when the borrowed machine it ran on is cleared
-- **D.** It can't be handed to a new owner, since nothing about it persists between runs
+- **C.** Its history is lost each night, when the borrowed machine is cleared
+- **D.** It can't be handed to a new owner, since nothing about it persists
 
 **13.** Until now a worker has served its owner alone. Now the whole team will ask it for things. What should change? *Choose one.*
 
 - **A.** It now acts for every team member, each one a principal with their own authority
 - **B.** Its authority grows to cover whatever each new team member is allowed to do
 - **C.** Nothing: it keeps running under the owner's personal login, as it does today
-- **D.** Rows on who may ask for what, and a login of its own; it still serves its one owner
+- **D.** Rows on who may ask for what, and a login of its own; it still serves its owner
 
 **14.** A supplier company wants a page where its staff can ask the worker about their own invoices. What does that move need? *Choose one.*
 

@@ -90,7 +90,7 @@ Learners do much of each step at home, in the Claude Desktop chat tab, and check
 
 When the learner asks you to check a step, their home work or "my step before I commit":
 
-1. Run `stepcheck` on the step folder and save it as `work/step-check.md` in that step. It finds missing files (a file made only by a ➕ instruction is not counted as missing when `NOTES.md`'s Route line says core path or semester edition), `NOTES.md` parts left empty, log rows with no result, and any checker report edited after it was saved (each report carries a seal).
+1. Run `stepcheck` on the step folder and save it as `work/step-check.md` in that step. It finds missing files, `NOTES.md` parts left empty, log rows with no result, and any checker report edited after it was saved (each report carries a seal).
 2. Read the step's README: its **Check it** list and its **Submission checklist**. For each item, find the evidence in the learner's files (a log row, a report, a line in `NOTES.md`, a file) and quote it with its place. Follow `references/review-guide.md`, "A finished step".
 3. Save your review beside it as `work/step-check-review.md` (never inside the code's report, which stays as the code wrote it), headed `## Claude's review: leads to check yourself`, one box per checklist item: **evidence found** (with the quote), **evidence missing**, or **can't tell from the files** (a video, a screenshot, something done in an app). Don't tick a box for the learner.
 4. In the chat, give the short summary below, with what is missing or weak in the order the learner should fix it. Never fix it yourself, never write a log result or a NOTES answer for them, and never grade the step: the grade belongs to the grader and the rubric.

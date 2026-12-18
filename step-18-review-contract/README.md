@@ -203,8 +203,8 @@ These examples use a made-up customer, "Example Deli" (`C099`), that is **not in
 
 **1.** A manager receives a worker's sales forecast that looks polished and cites no sources. What is the first warning sign? *Choose one.*
 
-- **A.** It is longer than the forecasts that the team usually receives
-- **B.** It was produced overnight, with no one watching it while it ran
+- **A.** It is longer than the forecasts the team usually receives
+- **B.** It was produced overnight, with no one watching it run
 - **C.** Its tables are neater than the ones in last month's forecast
 - **D.** Its claims cite nothing, so none of them can be traced back
 
@@ -296,12 +296,12 @@ These examples use a made-up customer, "Example Deli" (`C099`), that is **not in
 
 - **A.** The same full contract for both, so the team keeps one standard for all work
 - **B.** A light check for the draft; full contract and a named signer for payments
-- **C.** A sample check on both, since both drafts come from the same worker and brief
-- **D.** The full contract on the draft, because written words are harder to check than sums
+- **C.** A sample check on both, since both come from the same worker and brief
+- **D.** The full contract on the draft, because written words are harder to check
 
 **15.** A research report from Claude cites six sources for a rule on charging interest on late payments, and a manager will rely on it. What should the reviewer do with the citations? *Choose one.*
 
-- **A.** Accept each one that has a link and a date, since those two show a real source
+- **A.** Accept each one that has a link and a date, since those show a real source
 - **B.** Ask Claude whether each citation supports the claim, and keep those it backs
 - **C.** Open two at random, and accept the rest if both of those two hold up
 - **D.** Open every one and mark it confirmed, wrong or not found before it is used
