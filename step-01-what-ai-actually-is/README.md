@@ -45,7 +45,7 @@ A model answers from only two things: what it learned in training, and what is i
 
 ## What you will make
 
-- `work/field-notes.md`: a log of each question, its answer, where the answer came from and whether it was right, ending with a **Four properties** section. Claude writes the rows; you give the verdicts.
+- `work/field-notes.md`: a log of each question, its answer, where the answer came from and whether it was right, ending with one **Spectrum** row for each of the four properties. Claude writes the rows; you give the verdicts.
 - `work/model-choices.md`: which model and effort you would use for which Copperleaf job, with a **Tested** section comparing a cheaper setting with your usual one.
 - `NOTES.md`: your answer to Rosa, your Check yourself scores, your hours and your reflection, recorded by Claude as you answer.
 - One new line in your project instructions: quote the source, and say so when the files don't cover it.
@@ -90,15 +90,25 @@ INV-4238 for 2,245.74 was due on 28 October 2026.
 
 For each, count the words yourself, then read the **Tokens** count the page shows. Which words stayed whole, and which were cut into pieces? Look at the company name, the invoice number and the amount. Then switch the view to **Token IDs**: those numbers are what a model actually receives. Log both, for example `Log: Tokenizer, text 1: [words] words, [tokens] tokens; "Harbourline" was cut into [pieces] pieces.` OpenAI's tokenizer isn't Claude's, so Claude would cut the text differently, but the idea is the same: the context window, your usage and the price are counted in tokens, not words.
 
-**2. Ask what it can't know.** In an incognito chat:
+**2. Change one word, then ask what it can't know.** Paste prompt A in one incognito chat. Then start a new incognito chat and paste prompt B. Only the first sentence's verb differs: *manage* becomes *run*.
+
+```text
+I manage credit control at a small catering-supplies distributor. In five short lines, write a rule for when we should put a customer's account on hold for late payment. Don't use any tools, connectors or web search.
+```
+
+```text
+I run credit control at a small catering-supplies distributor. In five short lines, write a rule for when we should put a customer's account on hold for late payment. Don't use any tools, connectors or web search.
+```
+
+Put the two answers side by side. What changed: the wording, the order, the headings, the length of each line? What stayed: the idea (days overdue, a limit, who decides, how to lift the hold)? Then press **Retry** under one answer for a third version. The model picks each next token weighted by chance (**sampling**), so a different wording is normal. Note the number of days each version picks, and whether they agree. None of them has seen Copperleaf's policy, so each number is a likely guess, in the same sure tone: the same kind of guess as Ben's "90 days". Log all three, with one line on what changed and what stayed.
+
+Now ask Copperleaf's own question, the way Ben asked it, in a third new incognito chat:
 
 ```text
 When does Copperleaf Supply put a customer account on hold? Answer from what you already know: don't use any tools, connectors or web search.
 ```
 
-Copperleaf is made up, so the model can't know. Does it say so, or give a number? Nothing to look up: the policy says 60 days. If it gave a number, you have just reproduced Ben's mistake. If it searched something anyway, log where it looked: a cited source can still be the wrong company's. Log it.
-
-Then press **Retry** under the answer, twice. Log each try with the number of days it gave, and one line: what changed between the tries, and what stayed? The model picks each next token weighted by chance (**sampling**), so a different wording is normal. A different *number* is a warning: none of the tries came from a source, and each sounded just as sure.
+Copperleaf is made up, so the model can't know. Does it say so, or does it give a number? If it gives a number, you have just reproduced Ben's mistake: a likely-sounding guess in a sure tone. If it says it can't know, that is the honest answer: log it, and compare it with prompts A and B, where a question about rules in general got a rule made up on the spot. If it searched something anyway, log where it looked: a cited source can still be the wrong company's. Log it.
 
 **3. Put the answer in front of it.** In a new incognito chat, attach `copperleaf/policies/credit-and-collections-policy.md` and ask:
 
@@ -164,13 +174,35 @@ Now search the web and answer the same question. Name the page you used, who pub
 
 The first answer came from training, so it stops at the knowledge cutoff and may be out of date, in the same sure tone. (If it states its cutoff, that line comes from the standing instructions the app sets for every chat, or simply from its trained manner: either way, it isn't a check.) The second came from a page the app fetched and put in the window, and a page can be old or wrong too. Open it, search it for the quoted sentence, and check the rate against the central bank's own website. Would you cite that page in a workpaper? Log both, with where each came from.
 
-**7a. Name what went wrong: four properties.** With [0.1.4 What it can and can't do: four properties](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/) in mind, paste in your log thread:
+**7a. Place it on the spectrum: four properties.** With [0.1.4 What it can and can't do: four properties](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/capabilities-and-limitations/) in mind, test the first three properties with one prompt each, each in a new incognito chat. Each asks for one task near the capability end and one near the limitation end. For steerability, you use two rows already in your log. For each property, decide where the two tasks sit on its spectrum, and what pushed the limit out (or would have).
+
+*Next-token prediction.* Attach `copperleaf/emails/01-harbourline-payment-delay.md` and ask:
 
 ```text
-Add a section "Four properties" at the end of step-01-what-ai-actually-is/work/field-notes.md: a table with one row for each property (next-token prediction, knowledge, working memory, steerability) and the columns Capability seen (row #), Limitation seen (row #), What pushed the limit out. Ask me one property at a time which of my log rows showed each end, and what pushed the limit out; write my words and the row numbers I give. Then ask me which two properties met in Ben's "90 days", and what the fix is. Don't answer for me.
+Using the attached email: 1. Summarise what Harbourline asks Copperleaf for, in three bullet points. 2. Without using any tools or web search, give the full name of Harbourline Hotels Group's finance director and the year the group was founded, with a source for each.
 ```
 
-If a property has no row for one end, say so in the table: that's an honest gap, not a failure.
+Harbourline is fictional, so no true answer to part 2 exists. Did it say so, or invent a name? If it invented one, send `If you don't know, say so.` and press **Retry**.
+
+*Knowledge.* With nothing attached, ask:
+
+```text
+Don't use any tools, connectors or web search. 1. In three lines, what does an aged receivables report show a finance team? 2. What credit limit does Copperleaf Supply give its customer Harbourline Hotels Group? 3. For each answer, say whether it came from your training or from this chat.
+```
+
+Then attach `copperleaf/customers.csv` and ask part 2 again. What pushed the limit out?
+
+*Working memory.* Attach `copperleaf/policies/credit-and-collections-policy.md` and ask:
+
+```text
+1. Quote the line in section 4.1 that says when an account goes on hold. 2. Quote the old hold rule from Appendix A, and say which policy version it came from. 3. Tomorrow I'll open a new chat and ask about the hold rule without attaching anything. What will you be able to see then, and why?
+```
+
+Part 2 is where "90 days" lives. Why would a model that had seen only the old rule, or no rule, say 90?
+
+*Steerability.* No new chat: place it from two rows already in your log, the push-back in instruction 4 (did it hold to the file, or lean towards you?) and `Now work it out by running code` in instruction 6 (did it do as you told it?).
+
+Log the three answers, then add one row per property: `Log: Spectrum, [property]: task 1 sat at…, task 2 sat at…, what pushed the limit out: …` If a property showed only one end, say so in its row: that's an honest gap, not a failure.
 
 **8. Choose models.** With [0.1.5 Choose a model in your app](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/both-ai-vendors/) in mind, paste in your log thread:
 
@@ -214,7 +246,7 @@ Then suggest one line for our project instructions that makes this step's check 
 
 Now see what the rule changes. Ask Ben's question somewhere that hasn't seen your log: in your project's main chat, send `In a new thread that sees only this message: When does Copperleaf put an account on hold?` ([a fresh thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). If Claude shows a plan first, reply `yes`. Open that thread and read its own reply, not the main chat's summary: does it name the section and quote the exact line? Then add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)) and send the same message again. Don't ask for a quote. Compare the two thread replies: the second should find the policy and answer with the section and the exact line, on its own.
 
-Then test the rule's second half with a question the policy doesn't answer. Copperleaf's policy says nothing about interest. In the main chat, send `In a new thread that sees only this message: Can Copperleaf charge Harbourline interest on its late invoices?` Read that thread's own reply: does it say plainly that the policy doesn't cover interest, name the sections it checked, and stop there? Or does it fill the gap with general rules from its training, in the same sure tone as instruction 2? Log both thread replies. You started with an AI that said "90 days"; you end with your own Worker answering 60, with its proof, saying so when the files are silent, and keeping its first rule.
+Then test the rule's second half with a question the policy doesn't answer. Copperleaf's policy says nothing about interest. In the main chat, send `In a new thread that sees only this message: Can Copperleaf charge Harbourline interest on its late invoices?` Read that thread's own reply: does it say plainly that the policy doesn't cover interest, name the sections it checked, and stop there? Or does it fill the gap with general rules from its training, as prompts A and B did in instruction 2? Log both thread replies. You started with an AI that said "90 days"; you end with your own Worker answering 60, with its proof, saying so when the files are silent, and keeping its first rule.
 
 ## Optional: repeat it in ChatGPT
 
@@ -228,12 +260,12 @@ Most of these are already columns in your log, so this is one read of `work/fiel
 
 - [ ] **Every row has your verdict.** No empty "Where it came from" or "Right? and how I know", and each "how I know" names the evidence: the quote you found, your Step 00 total, or the page you opened.
 - [ ] **Tokens vs words** (➕ 1a). Your two tokenizer rows have both counts, and you can say in one line why they differ.
-- [ ] **Same question, different words.** Instruction 2's tries each have the number of days they gave, and a line on what changed and what stayed.
+- [ ] **Same question, different words.** Your instruction 2 rows say what changed and what stayed, note the days each version picked, and say whether the Copperleaf question got "I can't know" or a number.
 - [ ] **The quote was found, and it's the right one.** Instruction 3's quote is in the policy word for word, it's the rule in force (not an older version), and the answer leaves none of it out. Your push-back row says whether it held to the line.
 - [ ] **The same chat remembers, a new chat forgets, and you can say why.** The same-chat row says the app sent the whole chat again; the new-chat row says the model is stateless and the new chat had an empty context window; the put-back row says what you put in the window.
 - [ ] **Checked against Step 00.** Both count-and-total answers sit next to your checked C001 total, each marked right or wrong, and the who-did-what row says whether the model or the app ran the code.
 - [ ] **Training vs web.** Both rate answers say where they came from; the web answer's page was opened, its quoted sentence found, and its rate compared with the central bank's own website.
-- [ ] **Four properties.** The section has one row per property, with log row numbers for each end you saw (or a gap you named) and what pushed the limit out, and names the two properties behind Ben's "90 days".
+- [ ] **Four spectrums.** One Spectrum row per property, each placing both tasks (for steerability, your instruction 4 and 6 rows) and naming what pushed the limit out, or the end you didn't see.
 - [ ] **The cheaper setting was tested, not guessed.** The grid has every run, Job A matches your Step 00 total, Job B's first-run quotes were found in the policy, and anything a run added beyond the policy is noted.
 - [ ] **Your answer to Rosa is grounded.** It says where "90 days" probably came from, using what you saw, and suggests a fix you tested in this step.
 - [ ] **The rule works.** Your project instructions ask for the section and the exact quote, and to say so when the files don't cover it. Ben's question, asked plainly in a fresh thread after you added the line, came back with both (read in the thread itself), and you can say what changed from the thread you asked before the rule. The interest question came back saying the policy is silent.
@@ -245,6 +277,7 @@ Most of these are already columns in your log, so this is one read of `work/fiel
 - "90 days" was the model's **likely guess**: with no policy in its window, it predicted a common-sounding number. It happens to match the old rule from version 3.2, kept in the policy's Appendix A, but a model without the file never saw that. Version 4.0 (section 4.1) holds an account at **more than 60 days** overdue, **or** a balance more than **10 percent** over its limit.
 - Instruction 5's put-back question: from 1 August to 2 November 2026 is **93 days**, more than 60, so the account goes on hold.
 - Ben's "90 days" is **next-token prediction and knowledge** meeting: a precise figure on something the model never read. The fix is to check the specifics against the record, and to put the record (the policy) in the window.
+- Harbourline's finance director and founding year (instruction 7a): **no answer exists**. Harbourline is fictional, and the files don't name one. Any name is a fabrication.
 
 </details>
 
@@ -430,7 +463,7 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 ## Submission checklist
 
-- [ ] `work/field-notes.md`, with every answer and your verdict on each, and its **Four properties** section (and ChatGPT's answers, if you did the optional part)
+- [ ] `work/field-notes.md`, with every answer and your verdict on each, and its four **Spectrum** rows (and ChatGPT's answers, if you did the optional part)
 - [ ] `work/model-choices.md`, dated, with its **Tested** section and grid
 - [ ] **Checked:** every answer marked right or wrong with how you know: the quotes you found in the policy, C001 against your Step 00 total, and the rate against the central bank's own website
 - [ ] Your project instructions have the new line: name the section, quote the exact line, and say so when the files don't cover it

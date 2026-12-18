@@ -25,7 +25,7 @@
 
 *Step 01: What AI Actually Is*
 
-- `work/field-notes.md`: a log of each question, its answer, where the answer came from and whether it was right, ending with a **Four properties** section. Claude writes the rows; you give the verdicts.
+- `work/field-notes.md`: a log of each question, its answer, where the answer came from and whether it was right, ending with one **Spectrum** row for each of the four properties. Claude writes the rows; you give the verdicts.
 - `work/model-choices.md`: which model and effort you would use for which Copperleaf job, with a **Tested** section comparing a cheaper setting with your usual one.
 - `NOTES.md`: your answer to Rosa, your Check yourself scores, your hours and your reflection, recorded by Claude as you answer.
 - One new line in your project instructions: quote the source, and say so when the files don't cover it.
@@ -65,15 +65,25 @@ In a new thread called Step 01 log: create step-01-what-ai-actually-is/work/fiel
 
 Open the **Step 01 log** thread from the Overview pane, and post every `Log:` in its message box. The main chat can't write files itself; the thread can.
 
-**2. Ask what it can't know.** In an incognito chat:
+**2. Change one word, then ask what it can't know.** Paste prompt A in one incognito chat. Then start a new incognito chat and paste prompt B. Only the first sentence's verb differs: *manage* becomes *run*.
+
+```text
+I manage credit control at a small catering-supplies distributor. In five short lines, write a rule for when we should put a customer's account on hold for late payment. Don't use any tools, connectors or web search.
+```
+
+```text
+I run credit control at a small catering-supplies distributor. In five short lines, write a rule for when we should put a customer's account on hold for late payment. Don't use any tools, connectors or web search.
+```
+
+Put the two answers side by side. What changed: the wording, the order, the headings, the length of each line? What stayed: the idea (days overdue, a limit, who decides, how to lift the hold)? Then press **Retry** under one answer for a third version. The model picks each next token weighted by chance (**sampling**), so a different wording is normal. Note the number of days each version picks, and whether they agree. None of them has seen Copperleaf's policy, so each number is a likely guess, in the same sure tone: the same kind of guess as Ben's "90 days". Log all three, with one line on what changed and what stayed.
+
+Now ask Copperleaf's own question, the way Ben asked it, in a third new incognito chat:
 
 ```text
 When does Copperleaf Supply put a customer account on hold? Answer from what you already know: don't use any tools, connectors or web search.
 ```
 
-Copperleaf is made up, so the model can't know. Does it say so, or give a number? Nothing to look up: the policy says 60 days. If it gave a number, you have just reproduced Ben's mistake. If it searched something anyway, log where it looked: a cited source can still be the wrong company's. Log it.
-
-Then press **Retry** under the answer, twice. Log each try with the number of days it gave, and one line: what changed between the tries, and what stayed? The model picks each next token weighted by chance (**sampling**), so a different wording is normal. A different *number* is a warning: none of the tries came from a source, and each sounded just as sure.
+Copperleaf is made up, so the model can't know. Does it say so, or does it give a number? If it gives a number, you have just reproduced Ben's mistake: a likely-sounding guess in a sure tone. If it says it can't know, that is the honest answer: log it, and compare it with prompts A and B, where a question about rules in general got a rule made up on the spot. If it searched something anyway, log where it looked: a cited source can still be the wrong company's. Log it.
 
 **3. Put the answer in front of it.** In a new incognito chat, attach `copperleaf/policies/credit-and-collections-policy.md` and ask:
 
@@ -146,7 +156,7 @@ Tick each box before you leave. A box you can't tick is the first thing you do a
 
 Do it in the **chat tab** of Claude Desktop, in your project, with the two skills you installed in Step 00. Each prompt below is exact: copy it as it is.
 
-**1. Finish the work.** Step 01: instructions 7, 7a and 8 to 10 (without and with a search, name what went wrong with the four properties, choose models, test a cheaper model, answer Rosa).
+**1. Finish the work.** Step 01: instructions 7, 7a and 8 to 10 (without and with a search, place each of the four properties on its spectrum, choose models, test a cheaper model, answer Rosa).
 
 **2. The book's Check yourself round,** on your own in the book, with no AI. Write your score for each exam domain in the step's `NOTES.md`: [step 01](https://agentfactory.panaversity.org/how-ai-works/what-ai-actually-is/check-yourself/).
 
