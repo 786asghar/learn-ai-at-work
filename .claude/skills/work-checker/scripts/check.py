@@ -215,12 +215,15 @@ def cmd_selftest(a):
     sc4 = run("files", "step-97-test")
     w("step-97-test/NOTES.md", "Route: Full route\n")
     sc5 = run("files", "step-97-test")
+    w("step-97-test/NOTES.md", "Route: Semester edition (free plan)\n")
+    sc6 = run("files", "step-97-test")
     cases += [
         ("a review written below a report's seal isn't flagged", "step-check.md` was changed" not in sc2 and "step-check.md` | yes" in sc2, True),
         ("stepcheck finds files kept in work/ and inside listed folders", "**missing**" not in sc3 and "`work/mock/my-answers.md` | yes" in sc3 and "`plan.md` | yes" in sc3, True),
         ("stepcheck skips an alternative and a step with no Check yourself round", "runs/chatgpt" not in sc3 and "Check yourself" not in sc3, True),
         ("a skipped ➕ file isn't flagged on the core path", "is missing" not in sc4 and "your route skips ➕ 4" in sc4, True),
         ("a missing ➕ file is flagged on the full route", sc5, "`work/extra.md` is missing (➕ 4"),
+        ("a skipped ➕ file isn't flagged when the Route line also names the free plan", "is missing" not in sc6 and "your route skips ➕ 4" in sc6, True),
         ("stepcheck finds a missing file", sc, "`work/missing.md` is missing"),
         ("stepcheck finds a log row with no result", sc, 'no result for "Two"'),
         ("stepcheck finds an edited report", sc, "was changed after the checker saved it"),
@@ -430,8 +433,9 @@ def notes_route(step):
     return m.group(1).strip().lower() if m else ""
 
 def skips_plus(route):
-    """The core path and the semester edition skip the ➕ instructions; the full route and fast track do them."""
-    return route.startswith(("core", "semester"))
+    """The core path and the semester edition skip the ➕ instructions; the full route and fast track do them.
+    The route may share the line with the plan, as in "Semester edition (free plan)", so look for the word anywhere."""
+    return re.search(r"\b(core|semester)\b", route) is not None
 
 def file_rows(rep, step):
     """One table row per file the step asks for; a missing ➕ file is not flagged on a route that skips it."""

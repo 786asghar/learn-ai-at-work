@@ -226,7 +226,7 @@ Without Pro, Claude can't work in your folder, and that affects every class from
 
 This section explains exactly how to do the bootcamp on a free Claude account, and how to **simulate** a Pro feature you don't have. Simulating means doing the same job by hand, at the time the feature would have done it, and saying honestly that you did. You learn the same skills; only the evidence is weaker, because a simulation can't prove the job really ran without you.
 
-**1. Set up once, in class 1.** Follow Step 00 as everyone else does, but skip A7 (the Claude project) and do A9 instead ([Step 00, A9](../step-00-readiness-check/README.md#part-a-set-up)). You still fork, clone and use GitHub Desktop: only the Claude part changes. In Step 00's results table, write "free route, no project" for check 2, and write "Route: free" at the top of `NOTES.md`.
+**1. Set up once, in class 1.** Follow Step 00 as everyone else does, but skip A7 (the Claude project) and do A9 instead ([Step 00, A9](../step-00-readiness-check/README.md#part-a-set-up)). You still fork, clone and use GitHub Desktop: only the Claude part changes. In Step 00's results table, write "free route, no project" for check 2, and add "free plan" to the Route line at the top of `NOTES.md`: "Route: Semester edition (free plan)". Keep the route name first, because the work-checker reads it to know which ➕ files you skip.
 
 **2. In every step, work in an ordinary chat.** Claude can't open your folder on a free account, so you carry the files to it and carry its work back:
 

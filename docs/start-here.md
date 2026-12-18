@@ -15,7 +15,7 @@ You will learn to hand an AI a whole piece of work, check what comes back, and t
 | Study on your own and can do it all | The **full route**: every instruction | 135½ to 170½ hours |
 | Already use AI at work every week | The **fast track** ([README](../README.md#fast-track-for-experienced-professionals)) | 110 to 135 hours |
 
-You can switch at any step. Write your route on the `Route:` line at the top of each step's `NOTES.md`, so the work-checker and the grader know which instructions apply to you.
+You can switch at any step. Write your route on the `Route:` line at the top of each step's `NOTES.md` (in a class, that is "Semester edition"), so the work-checker and the grader know which instructions apply to you.
 
 ## Your first day
 
