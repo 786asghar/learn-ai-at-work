@@ -38,7 +38,7 @@
 | 0:15 | Your Claude project; what a skill is (5 minutes, before anyone installs one); the bootcamp's two skills (A7 and A7a; on the free route, A9 and A7a) | Step 00, A7 and A7a | The project shows your folder, and both skills are installed |
 | 0:35 | Checks 1 and 2 | Step 00, Part B | Each check passed or noted |
 | 1:10 | Save your results, which is check 3 | Step 00, Part C | `NOTES.md` has your results, and your commit and tag are on GitHub |
-| 1:30 | The 90-days answer: ask and retry, show it the policy, push back, the same chat and a new chat, put it back yourself, count and total, who ran the tool | Step 01, instructions 1 to 6 | Every row of your log has your verdict |
+| 1:30 | The 90-days answer: change one word and retry, ask what it can't know, show it the policy, push back, the same chat and a new chat, put it back yourself, count and total, who ran the tool | Step 01, instructions 1 to 6 | Every row of your log has your verdict |
 | 2:45 | Commit Step 00 and what you have of step 01 | Keep it | Pushed in GitHub Desktop |
 
 ## Today, step by step
