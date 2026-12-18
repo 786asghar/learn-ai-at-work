@@ -30,7 +30,7 @@ Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) befo
 
 ## Why this step matters
 
-You have already seen that an AI can sound sure and be wrong, and that it doesn't know Copperleaf's rules unless you give them to it ([your first 15 minutes](../README.md#start-here-your-first-15-minutes-with-ai), [how checking works](../step-00-readiness-check/README.md#part-b-the-seven-checks)). This step shows why.
+You have already seen that an AI can sound sure and be wrong, and that it doesn't know Copperleaf's rules unless you give them to it ([your first 15 minutes](../README.md#start-here-your-first-15-minutes-with-ai), [how checking works](../step-00-readiness-check/README.md#part-b-the-three-checks)). This step shows why.
 
 A model answers from only two things: what it learned in training, and what is in front of it now (its **context window**). It doesn't look facts up. It predicts a likely answer, in the same sure style whether it knows or not. With no policy in front of it, "90 days" was a likely-sounding guess. You test the two fixes: put the source in front of it and ask for the quote, and for a count or a sum, make it use a tool.
 
@@ -150,7 +150,7 @@ Now work it out by running code. Show the invoice numbers, the count and the tot
 
 If it says it can't run code, turn on **Create and edit files** in **Settings → Capabilities** ([Step 00, A6](../step-00-readiness-check/README.md#part-a-set-up)) and ask again in a new incognito chat.
 
-Log both, and add: `Put my checked C001 total from step-00-readiness-check/NOTES.md next to both answers.` Then mark each right or wrong. You checked that total yourself in Step 00, so there's no recount (if it's missing, redo [check 5](../step-00-readiness-check/README.md#5-spreadsheets)'s filter once). Same model both times: the difference is what the harness let it do, guess from the text or run code on the file. If the guess was right this time, that's luck you can't see: only the code run shows its working. (If it ran code the first time anyway, note that too: the harness chose the tool.)
+Log both, and add: `Put my checked C001 total from step-00-readiness-check/NOTES.md next to both answers.` Then mark each right or wrong. You checked that total yourself in Step 00, so there's no recount (if it's missing, redo [check 1](../step-00-readiness-check/README.md#1-ask-claude-then-check-its-answer)'s filter once). Same model both times: the difference is what the harness let it do, guess from the text or run code on the file. If the guess was right this time, that's luck you can't see: only the code run shows its working. (If it ran code the first time anyway, note that too: the harness chose the tool.)
 
 Then see who did what. In the same chat, ask:
 
