@@ -1,0 +1,12 @@
+invoice_no,customer_id,customer_name,contact_email,open_amount,days_overdue,action_due,who_sends,template
+INV-4141,C001,Harbourline Hotels Group,accounts@harbourlinehotelsgroup.example.com,1414.76,72,final notice,Finance Manager,final-notice
+INV-4161,C001,Harbourline Hotels Group,accounts@harbourlinehotelsgroup.example.com,1115.12,58,final notice,Finance Manager,final-notice
+INV-4193,C001,Harbourline Hotels Group,accounts@harbourlinehotelsgroup.example.com,2583.78,38,phone call,Credit Controller,phone-call-script
+INV-4196,C009,Pocket Espresso Bar,accounts@pocketespressobar.example.com,210.07,37,phone call,Credit Controller,phone-call-script
+INV-4206,C009,Pocket Espresso Bar,accounts@pocketespressobar.example.com,129.15,29,second reminder with statement,Credit Controller,second-reminder-statement
+INV-4207,C001,Harbourline Hotels Group,accounts@harbourlinehotelsgroup.example.com,2852.39,29,second reminder with statement,Credit Controller,second-reminder-statement
+INV-4217,C030,Seven Bridges Hostel,accounts@sevenbridgeshostel.example.com,341.14,19,friendly reminder,Credit Controller,friendly-reminder
+INV-4221,C024,Maple Court Care Home,accounts@maplecourtcarehome.example.com,1487.44,16,friendly reminder,Credit Controller,friendly-reminder
+INV-4224,C019,Westgate College Catering,accounts@westgatecollegecatering.example.com,3037.99,15,friendly reminder,Credit Controller,friendly-reminder
+INV-4231,C019,Westgate College Catering,accounts@westgatecollegecatering.example.com,941.00,9,friendly reminder,Credit Controller,friendly-reminder
+INV-4234,C025,Fig & Honey Patisserie,accounts@figandhoneypatisserie.example.com,187.61,8,friendly reminder,Credit Controller,friendly-reminder

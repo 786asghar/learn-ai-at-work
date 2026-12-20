@@ -1,0 +1,2 @@
+customer_id,customer_name,trigger,evidence,policy_section
+C001,Harbourline Hotels Group,more than 60 days overdue,"INV-4141 due 2026-08-22, 72 days overdue, 1414.76 open. Balance 10211.79 against a limit of 25000.00: not over",4.1; 4.3
