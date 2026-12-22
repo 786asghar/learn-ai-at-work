@@ -40,3 +40,5 @@ As of Monday 2 November 2026. What is known, with the date of each fact - the la
 ## Run history
 
 *(Runs add a line here, marked proposed until a person confirms it.)*
+
+- 2026-11-02 - Monday report run: open 36,382.79 (disputed 1,084.06), bands re-added and reconciled, unallocated 1,917.76; hold trigger: Harbourline (INV-4141, 72 days); final notices: INV-4161, INV-4141. No new matter. *Proposed, to be confirmed by Rosa.*

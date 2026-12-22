@@ -1,0 +1,2 @@
+"customer_id","customer_name","trigger","balance","credit_limit"
+"C001","Harbourline Hotels Group","an invoice 72 days overdue (more than 60)","10211.79","25000"
